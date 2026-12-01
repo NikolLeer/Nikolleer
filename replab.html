@@ -100,11 +100,12 @@ p{margin:0 0 14px}
 
 /* 02 Marke */
 .brand{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.brand__logo{background:radial-gradient(100% 100% at 50% 30%,var(--rl-light),var(--rl-vanilla));border-radius:var(--radius);display:grid;place-items:center;padding:50px 30px;min-height:300px}
-.brand__logo img{width:min(100%,360px);filter:drop-shadow(0 16px 26px rgba(90,55,15,.22))}
+.brand__logo{position:relative;background-color:#fff;background-image:linear-gradient(rgba(14,14,16,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(14,14,16,.07) 1px,transparent 1px);background-size:24px 24px;background-position:center;border-radius:var(--radius);box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;padding:50px 30px;min-height:300px}
+.brand__logo img{width:min(100%,360px);filter:drop-shadow(0 14px 22px rgba(0,0,0,.18))}
+.brand__logo .label{position:absolute;left:18px;bottom:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .brand__info{background:var(--paper);border-radius:var(--radius);padding:30px}
 .brand__info h3{font-size:20px;margin-bottom:10px}
-.palette{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0 24px}
+.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 24px}
 .swatch{border:0;padding:0;text-align:left;cursor:pointer;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s}
 .swatch:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
 .swatch i{display:block;height:62px}
@@ -115,6 +116,12 @@ p{margin:0 0 14px}
 .type{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .type li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font-size:15px}
 .type li span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+
+.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.reason{background:var(--rl-black);color:#fff;border-radius:18px;padding:22px}
+.reason__who{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:4px 10px;border-radius:999px;margin-bottom:12px;font-weight:700}
+.reason h3{font-size:18px;margin-bottom:6px}
+.reason p{font-size:14.5px;color:#c9c9d1;margin:0}
 
 /* 03 KI-Workflow */
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:28px}
@@ -201,7 +208,7 @@ p{margin:0 0 14px}
   .hero__grid,.brand,.ba,.banner-row{grid-template-columns:1fr}
   .hero__phone{order:-1}
   .hero .phone{width:min(70%,260px)}
-  .steps{grid-template-columns:1fr 1fr}
+  .steps,.reasons{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
   :root{--wrap:min(1180px, 100% - 32px)}
@@ -215,8 +222,7 @@ p{margin:0 0 14px}
   .ad{flex:0 0 74%;scroll-snap-align:center}
   .ad__btn:hover{transform:none}
   .swipe{display:block}
-  .palette{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr}
+  .steps,.reasons{grid-template-columns:1fr}
   .motion{grid-template-columns:1fr;gap:50px}
   .target{flex-direction:column}
 }
@@ -288,17 +294,16 @@ p{margin:0 0 14px}
     <div class="sec-head reveal">
       <span class="sec-num">02 — DIE MARKE</span>
       <h2 class="sec-title">REP + LAB<span class="hl">.</span></h2>
-      <p class="sec-intro">„REP“ wie die Wiederholung im Training, „LAB“ wie Labor: Leistung trifft auf durchdachte Rezepturen. Schwarz und Neongelb stehen für Energie und Sport, die warmen Vanilletöne für Genuss.</p>
+      <p class="sec-intro">„REP“ wie die Wiederholung im Training, „LAB“ wie Labor: Leistung trifft auf durchdachte Rezepturen. Im Logo wird „LAB“ in Neongelb hervorgehoben, denn das Labor steht für das Versprechen der Marke.</p>
     </div>
     <div class="brand">
-      <div class="brand__logo reveal"><img src="replab-logo.webp" width="885" height="288" alt="REPLAB Logo: REP in Weiß, LAB in Neongelb auf schwarzem Grund"></div>
+      <div class="brand__logo reveal"><img src="replab-logo.webp" width="885" height="288" alt="REPLAB Logo: REP in Weiß, LAB in Neongelb auf schwarzem Grund"><span class="label">Logo · Primärversion</span></div>
       <div class="brand__info reveal" style="--d:.1s">
         <h3>Farben</h3>
         <div class="palette">
           <button class="swatch" type="button" data-hex="#0E0E10"><i style="background:#0e0e10"></i><span><b>Schwarz</b><code>#0E0E10</code></span></button>
-          <button class="swatch" type="button" data-hex="#D4FF3A"><i style="background:#d4ff3a"></i><span><b>Neon</b><code>#D4FF3A</code></span></button>
-          <button class="swatch" type="button" data-hex="#F2CEA0"><i style="background:#f2cea0"></i><span><b>Vanille</b><code>#F2CEA0</code></span></button>
-          <button class="swatch" type="button" data-hex="#FEF3DA"><i style="background:#fef3da"></i><span><b>Creme</b><code>#FEF3DA</code></span></button>
+          <button class="swatch" type="button" data-hex="#D4FF3A"><i style="background:#d4ff3a"></i><span><b>Neongelb</b><code>#D4FF3A</code></span></button>
+          <button class="swatch" type="button" data-hex="#FFFFFF"><i style="background:#fff;box-shadow:inset 0 -1px 0 var(--line)"></i><span><b>Weiß</b><code>#FFFFFF</code></span></button>
         </div>
         <h3>Typografie</h3>
         <ul class="type">
@@ -307,6 +312,12 @@ p{margin:0 0 14px}
           <li>Montserrat ExtraBold <span>CTA &amp; Claims</span></li>
         </ul>
       </div>
+    </div>
+    <div class="reasons">
+      <div class="reason reveal"><span class="reason__who">Grafik</span><h3>Maximaler Kontrast</h3><p>Neongelb auf Schwarz erreicht ein Kontrastverhältnis von 16,7&nbsp;:&nbsp;1. Das Logo bleibt dadurch auch winzig lesbar: im Feed, auf der Tüte, im Shop.</p></div>
+      <div class="reason reveal" style="--d:.08s"><span class="reason__who">Psychologie</span><h3>Kraft trifft Energie</h3><p>Schwarz wirkt stark, hochwertig und fokussiert. Neongelb ist eine Signalfarbe: Sie zieht den Blick an und steht für Tempo und Energie. Zusammen fühlt sich das an wie ein gutes Training.</p></div>
+      <div class="reason reveal" style="--d:.16s"><span class="reason__who">Marketing</span><h3>Eine Farbe als Erkennungszeichen</h3><p>Neongelb wird sparsam, aber konsequent eingesetzt: im Logo, auf jedem Button, in der Pointe jeder Ad. So wird die Farbe selbst zum Absender, noch bevor man den Namen liest.</p></div>
+      <div class="reason reveal" style="--d:.24s"><span class="reason__who">Typo</span><h3>Kursiv nach vorn</h3><p>Die fette, nach rechts geneigte Schrift wirkt wie in Bewegung. Das passt zu einer Marke, die für Leistung und Fortschritt steht.</p></div>
     </div>
   </div>
 </section>
