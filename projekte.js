@@ -93,15 +93,13 @@ window.PROJEKTE = [
     vorschau: "knetae-vorschau.webp"
   },
   {
-    titel: "Business Secrets",
+    titel: "Buchcover · Jürgen Höller Academy",
     kategorie: "Print",
-    kurz: "Buchcover für einen Coach",
-    ziel: "Ansprechendes Cover für Coaches designen – im Fokus der Referent mit Bild und Titel.",
-    werkzeuge: "InDesign, Photoshop",
-    spassfaktor: "12/10",
-    facts: ["3 Stunden", "1 L Tee"],
-    bild: "business-secrets.webp",
-    vorschau: "business-secrets-vorschau.webp"
+    badge: "Kundenauftrag",
+    seite: "buecher.html",
+    kurz: "Zwei Buchumschläge vom Speaker-Foto bis zur druckfertigen Datei",
+    bild: "buecher.webp",
+    vorschau: "buecher-vorschau.webp"
   },
   {
     titel: "altes eichamt",
