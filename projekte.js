@@ -31,7 +31,9 @@ window.PROJEKTE = [
   {
     titel: "LIMO⁺",
     kategorie: "Kampagne",
-    kurz: "Launch-Kampagne für eine Limo in der Dose – Plakat & Social Ads",
+    badge: "Fiktive Marke",
+    seite: "limo-plus.html",
+    kurz: "Launch-Kampagne für eine fiktive Limo – Dose, Plakat, Social Ads & A/B/C-Tests",
     bild: "limo-plus.webp",
     vorschau: "limo-plus-vorschau.webp"
   },
