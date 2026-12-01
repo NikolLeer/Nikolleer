@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REPLAB – Neukunden-Kampagne | Nikol Leer</title>
+<meta name="description" content="REPLAB: fiktive Sportnahrungsmarke und Neukunden-Kampagne für ein Protein-Probierset – Story-Ads, A/B-Varianten, Motion und Webshop-Banner von Nikol Leer.">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e10'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='40' fill='%23d4ff3a'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Poppins";src:url("poppins-bold.woff") format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"Poppins";src:url("poppins-medium.woff") format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("dmsans.woff") format("woff");font-weight:100 1000;font-display:swap}
+@font-face{font-family:"Typewriter";src:url("libmono-bold.woff") format("woff");font-weight:700;font-display:swap}
+
+:root{
+  --ink:#0e0e10; --ink-2:#17171c; --paper:#f6f4f0; --paper-2:#ece8e1;
+  --text:#18181b; --muted:#6b6b73; --line:rgba(0,0,0,.1);
+  --accent:#8c60e8; --accent-soft:#e9e1fb; --lime:#d6f26a;
+  /* REPLAB Markenfarben */
+  --rl-black:#0e0e10; --rl-neon:#d4ff3a; --rl-vanilla:#f2cea0; --rl-cream:#fae0c1; --rl-light:#fef3da;
+  --radius:22px; --ease:cubic-bezier(.2,.8,.2,1);
+  --wrap:min(1180px, 100% - 48px);
+  --mono:"Typewriter","Courier New",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:var(--wrap);margin-inline:auto}
+h1,h2,h3,h4{font-family:"Poppins",sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0}
+p{margin:0 0 14px}
+.hl{color:var(--accent)}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset:16px 0 auto;z-index:50;pointer-events:none}
+.nav__inner{width:var(--wrap);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 22px;border-radius:999px;pointer-events:auto;background:rgba(246,244,240,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.logo{font-family:"Poppins",sans-serif;font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.03em}
+.logo .k,.logo .dot{color:var(--accent)}
+.nav__links{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav__links a{display:block;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;transition:background .25s}
+.nav__links a:hover{background:rgba(140,96,232,.15)}
+.nav__links a.back{background:var(--ink);color:#fff}
+.nav__links a.back:hover{background:var(--accent)}
+
+/* ---------- Hero ---------- */
+.hero{background:radial-gradient(110% 90% at 70% 30%,var(--rl-light) 0%,var(--rl-cream) 45%,var(--rl-vanilla) 100%);padding:150px 0 80px;position:relative;overflow:hidden}
+.hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.hero__tag{display:inline-flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1.5px solid var(--rl-black);color:var(--rl-black);background:rgba(255,255,255,.5)}
+.chip--fill{background:var(--rl-black);color:var(--rl-neon)}
+.chip--neon{background:var(--rl-neon);border-color:var(--rl-neon)}
+.hero__brand{width:min(100%,300px);margin-bottom:22px}
+.hero h1{font-size:clamp(40px,5.6vw,72px);letter-spacing:-.04em;color:var(--rl-black)}
+.hero h1 em{font-style:normal;background:var(--rl-black);color:var(--rl-neon);padding:0 .18em;border-radius:.12em;display:inline-block}
+.hero__lead{font-size:clamp(18px,1.6vw,21px);color:#3d3326;max-width:44ch;margin:22px 0 28px}
+.meta{display:grid;grid-template-columns:repeat(3,auto);gap:14px 34px;justify-content:start;margin:0}
+.meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7a6650}
+.meta dd{margin:2px 0 0;font-weight:600;color:var(--rl-black)}
+.hero__phone{display:grid;place-items:center}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:46px;position:relative;z-index:1}
+.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid rgba(14,14,16,.15);color:var(--rl-black);transition:all .25s var(--ease)}
+.toc a:hover{background:var(--rl-black);color:var(--rl-neon);transform:translateY(-2px)}
+
+/* Handy-Rahmen */
+.phone{position:relative;width:min(100%,300px);aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 0 0 9px var(--rl-black),0 40px 80px rgba(90,55,15,.28)}
+.phone img,.phone video{width:100%;height:100%;object-fit:cover}
+.hero .phone{transform:rotate(3deg);animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:rotate(1.5deg) translateY(-10px)}}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(80px,10vw,130px) 0;position:relative}
+.section--white{background:#fff}
+.section--dark{background:var(--ink);color:#e9e9ee}
+.section--dark .sec-intro,.section--dark p{color:#c3c3cc}
+.section--dark .sec-num{color:var(--rl-neon)}
+.sec-head{margin-bottom:44px;max-width:760px}
+.sec-num{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.1em}
+.sec-title{font-size:clamp(34px,5vw,58px);margin:10px 0 16px}
+.sec-intro{font-size:18px;color:#3c3c44}
+.why{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin-top:26px;font-size:16px}
+.why b{font-family:"Poppins",sans-serif;display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.why p:last-child{margin:0}
+.section--dark .why{background:rgba(212,255,58,.08);border-left-color:var(--rl-neon);color:#e9e9ee}
+.section--dark .why b{color:var(--rl-neon)}
+
+/* 01 Idee */
+.idea{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.idea__card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.04);transition:transform .35s var(--ease),box-shadow .35s}
+.idea__card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.08)}
+.idea__card .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--rl-black);color:var(--rl-neon);font-family:"Poppins",sans-serif;font-weight:700;margin-bottom:16px}
+.idea__card h3{font-size:21px;margin-bottom:8px}
+.idea__card p{margin:0;color:#3c3c44;font-size:16px}
+.target{display:flex;gap:14px;align-items:flex-start;margin-top:18px;background:var(--rl-black);color:#fff;border-radius:var(--radius);padding:22px 26px}
+.target b{flex:none;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:6px 12px;border-radius:999px;margin-top:2px}
+.target p{margin:0;color:#e9e9ee}
+
+/* 02 Marke */
+.brand{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.brand__logo{position:relative;background-color:#fff;background-image:linear-gradient(rgba(14,14,16,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(14,14,16,.07) 1px,transparent 1px);background-size:24px 24px;background-position:center;border-radius:var(--radius);box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;padding:50px 30px;min-height:300px}
+.brand__logo img{width:min(100%,360px);filter:drop-shadow(0 14px 22px rgba(0,0,0,.18))}
+.brand__logo .label{position:absolute;left:18px;bottom:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.brand__info{background:var(--paper);border-radius:var(--radius);padding:30px}
+.brand__info h3{font-size:20px;margin-bottom:10px}
+.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 24px}
+.swatch{border:0;padding:0;text-align:left;cursor:pointer;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s}
+.swatch:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.swatch i{display:block;height:62px}
+.swatch span{display:block;padding:8px 10px 10px}
+.swatch b{display:block;font-size:13px}
+.swatch code{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.swatch.copied code::after{content:" ✓";color:var(--accent)}
+.type{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.type li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font-size:15px}
+.type li span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+
+.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.reason{background:var(--rl-black);color:#fff;border-radius:18px;padding:22px}
+.reason__who{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:4px 10px;border-radius:999px;margin-bottom:12px;font-weight:700}
+.reason h3{font-size:18px;margin-bottom:6px}
+.reason p{font-size:14.5px;color:#c9c9d1;margin:0}
+
+/* 03 KI-Workflow */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ba__pair{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:22px}
+.ba__pair h3{font-size:18px;color:#fff;margin-bottom:14px}
+.ba__imgs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}
+.ba__imgs figure{margin:0}
+.ba__imgs img{border-radius:14px;aspect-ratio:9/16;object-fit:cover;width:100%;cursor:zoom-in}
+.ba__imgs figcaption{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--rl-neon);margin-top:8px;text-align:center}
+.ba__arrow{font-size:26px;color:var(--rl-neon)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;counter-reset:s}
+.step{border:1.5px dashed rgba(255,255,255,.22);border-radius:16px;padding:20px;transition:border-color .3s,background .3s}
+.step:hover{border-color:var(--rl-neon);background:rgba(212,255,58,.05)}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:var(--mono);font-size:12px;color:var(--rl-neon);margin-bottom:8px}
+.step h4{font-size:16px;color:#fff;margin-bottom:6px}
+.step p{font-size:14px;margin:0}
+
+/* 04 Ads */
+.motif{margin-top:10px}
+.motif + .motif{margin-top:60px}
+.motif__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:22px}
+.motif__head h3{font-size:24px}
+.motif__head span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ad{margin:0}
+.ad__btn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;border-radius:22px;overflow:hidden;box-shadow:0 0 0 7px var(--rl-black),0 24px 50px rgba(0,0,0,.18);transition:transform .45s var(--ease)}
+.ad__btn:hover{transform:translateY(-8px) rotate(-1deg)}
+.ad__btn img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.ad figcaption{margin-top:22px}
+.ad .tag{display:inline-block;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:var(--rl-neon);color:var(--rl-black);padding:5px 11px;border-radius:999px;font-weight:700}
+.ad .tag i{font-style:normal;opacity:.6;margin-right:6px}
+.ad h4{font-size:18px;margin:10px 0 6px}
+.ad p{font-size:15px;color:#3c3c44;margin:0}
+.ad p b{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);display:block;margin-bottom:2px}
+.swipe{display:none;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:-8px 0 12px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:60px}
+.kpi{background:var(--paper);border-radius:18px;padding:20px 22px}
+.kpi b{display:block;font-family:"Poppins",sans-serif;font-size:20px;color:var(--rl-black)}
+.kpi small{color:var(--muted);font-size:14px}
+
+/* 05 Motion */
+.motion{display:grid;grid-template-columns:1fr 1fr;gap:40px;justify-items:center}
+.motion figure{margin:0;display:grid;justify-items:center;gap:22px}
+.motion .phone{width:min(100%,320px);box-shadow:0 0 0 9px #2a2a31,0 30px 70px rgba(0,0,0,.5)}
+.motion figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--rl-neon);text-align:center}
+.timeline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:44px}
+.timeline span{font-family:var(--mono);font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 12px;color:#e9e9ee}
+.timeline span b{color:var(--rl-neon);margin-right:6px}
+
+/* 06 Banner */
+.banner{margin:0}
+.banner + .banner{margin-top:28px}
+.banner img{width:100%;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.12);cursor:zoom-in}
+.banner figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:12px}
+.banner-row{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:center;margin-top:28px}
+.banner-row .banner + .banner{margin-top:0}
+.banner-row .note{background:#fff;border-radius:var(--radius);padding:28px}
+.banner-row .note h3{font-size:20px;margin-bottom:8px}
+.banner-row .note p:last-child{margin:0}
+
+/* Abschluss */
+.back-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:40px 0 70px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;background:var(--ink);color:#fff;transition:transform .3s var(--ease),background .3s}
+.btn:hover{transform:translateY(-2px);background:var(--accent)}
+.btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn--ghost:hover{color:#fff}
+.footer{background:var(--ink);color:rgba(255,255,255,.5);font-size:14px}
+.footer .wrap{display:flex;justify-content:space-between;gap:12px;padding:26px 0;flex-wrap:wrap}
+.footer a{text-decoration:none}.footer a:hover{color:#fff}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,18,.9);display:none;place-items:center;padding:24px}
+.lb.is-open{display:grid}
+.lb img{max-width:min(100%,1600px);max-height:90vh;width:auto;border-radius:14px}
+.lb__close{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+
+.hero__grid>*,.brand>*,.ba>*,.motion>*,.banner-row>*{min-width:0}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.is-visible{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1000px){
+  .hero__grid,.brand,.ba,.banner-row{grid-template-columns:1fr}
+  .hero__phone{order:-1}
+  .hero .phone{width:min(70%,260px)}
+  .steps,.reasons{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  :root{--wrap:min(1180px, 100% - 32px)}
+  body{font-size:16px}
+  .nav__links li:not(:last-child){display:none}
+  .hero{padding-top:120px}
+  .meta{grid-template-columns:1fr 1fr}
+  .idea,.kpis{grid-template-columns:1fr}
+  .ads{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 16px 18px;margin:0 -16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .ads::-webkit-scrollbar{display:none}
+  .ad{flex:0 0 74%;scroll-snap-align:center}
+  .ad__btn:hover{transform:none}
+  .swipe{display:block}
+  .steps,.reasons{grid-template-columns:1fr}
+  .motion{grid-template-columns:1fr;gap:50px}
+  .target{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="logo" aria-label="Nikol Leer – Startseite">ni<span class="k">k</span>ol<span class="dot">.</span></a>
+    <ul class="nav__links">
+      <li><a href="#ads">Ads</a></li>
+      <li><a href="#motion">Motion</a></li>
+      <li><a href="index.html#projekte" class="back">← Alle Projekte</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="reveal">
+      <div class="hero__tag"><span class="chip chip--fill">Kampagne</span><span class="chip chip--neon">Fiktive Marke</span><span class="chip">Social Ads</span><span class="chip">Motion</span><span class="chip">KI-Bildgenerierung</span></div>
+      <img class="hero__brand" src="replab-logo.webp" width="885" height="288" alt="REPLAB Performance Nutrition – Logo">
+      <h1>Erst probieren.<br><em>Dann lieben.</em></h1>
+      <p class="hero__lead">Eine fiktive Sportnahrungsmarke und eine Kampagne mit einem klaren Ziel: Menschen, die den Geschmack noch nicht kennen, über ein Probierset zum ersten Kauf bringen.</p>
+      <dl class="meta">
+        <div><dt>Projekt</dt><dd>Neukunden-Kampagne</dd></div>
+        <div><dt>Meine Rolle</dt><dd>Konzept, Bildidee, Ad-Design</dd></div>
+        <div><dt>Formate</dt><dd>Story, Motion, Banner</dd></div>
+      </dl>
+    </div>
+    <div class="hero__phone reveal" style="--d:.15s">
+      <div class="phone"><video src="replab-motion-a.mp4" poster="replab-motion-a-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animierte Story-Ad: Schmeckt wie Dessert. 25 g Protein."></video></div>
+    </div>
+  </div>
+  <nav class="wrap toc" aria-label="Inhalt">
+    <a href="#idee">01 Idee</a><a href="#marke">02 Marke</a><a href="#ki">03 KI-Workflow</a><a href="#ads">04 Story-Ads &amp; Tests</a><a href="#motion">05 Motion</a><a href="#banner">06 Webshop-Banner</a>
+  </nav>
+</section>
+
+<!-- ===== 01 IDEE ===== -->
+<section class="section" id="idee">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">01 — DIE IDEE</span>
+      <h2 class="sec-title">Die Hürde heißt Geschmack<span class="hl">.</span></h2>
+      <p class="sec-intro">Bei Proteinpulver kauft niemand gern eine ganze Packung einer Sorte, die er noch nie probiert hat. Genau hier setzt die Kampagne an.</p>
+    </div>
+    <div class="idea">
+      <div class="idea__card reveal"><span class="n">1</span><h3>Das Problem</h3><p>Neue Sorte, unbekannter Geschmack: Für Neukund:innen ist eine große Packung ein Risiko. Viele kaufen deshalb gar nicht erst.</p></div>
+      <div class="idea__card reveal" style="--d:.08s"><span class="n">2</span><h3>Die Lösung</h3><p>Ein Probierset mit drei Portionen à 30&nbsp;g. Kleiner Einstieg, kleines Risiko und trotzdem ein echter Geschmackseindruck.</p></div>
+      <div class="idea__card reveal" style="--d:.16s"><span class="n">3</span><h3>Das Ziel</h3><p>Neukund:innen gewinnen und den ersten Kauf auslösen. Wer überzeugt ist, greift danach zur großen Packung.</p></div>
+    </div>
+    <div class="target reveal"><b>Zielgruppe</b><p>Sportbegeisterte Menschen, die Lust auf Süßes haben und ihren Proteinshake nicht als Pflichtprogramm sehen wollen.</p></div>
+    <div class="why reveal"><b>Warum Vanilla Sprinkle?</b><p>Die Sorte verkauft ein Gefühl: Dessert, Geburtstagskuchen, Belohnung nach dem Training. Das macht neugierig und bricht mit dem Bild vom langweiligen Eiweißshake.</p></div>
+  </div>
+</section>
+
+<!-- ===== 02 MARKE ===== -->
+<section class="section section--white" id="marke">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">02 — DIE MARKE</span>
+      <h2 class="sec-title">REP + LAB<span class="hl">.</span></h2>
+      <p class="sec-intro">„REP“ wie die Wiederholung im Training, „LAB“ wie Labor: Leistung trifft auf durchdachte Rezepturen. Im Logo wird „LAB“ in Neongelb hervorgehoben, denn das Labor steht für das Versprechen der Marke.</p>
+    </div>
+    <div class="brand">
+      <div class="brand__logo reveal"><img src="replab-logo.webp" width="885" height="288" alt="REPLAB Logo: REP in Weiß, LAB in Neongelb auf schwarzem Grund"><span class="label">Logo · Primärversion</span></div>
+      <div class="brand__info reveal" style="--d:.1s">
+        <h3>Farben</h3>
+        <div class="palette">
+          <button class="swatch" type="button" data-hex="#0E0E10"><i style="background:#0e0e10"></i><span><b>Schwarz</b><code>#0E0E10</code></span></button>
+          <button class="swatch" type="button" data-hex="#D4FF3A"><i style="background:#d4ff3a"></i><span><b>Neongelb</b><code>#D4FF3A</code></span></button>
+          <button class="swatch" type="button" data-hex="#FFFFFF"><i style="background:#fff;box-shadow:inset 0 -1px 0 var(--line)"></i><span><b>Weiß</b><code>#FFFFFF</code></span></button>
+        </div>
+        <h3>Typografie</h3>
+        <ul class="type">
+          <li>Anton <span>Headlines</span></li>
+          <li>Inter Display Black Italic <span>Logo</span></li>
+          <li>Montserrat ExtraBold <span>CTA &amp; Claims</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="reasons">
+      <div class="reason reveal"><span class="reason__who">Grafik</span><h3>Maximaler Kontrast</h3><p>Neongelb auf Schwarz erreicht ein Kontrastverhältnis von 16,7&nbsp;:&nbsp;1. Das Logo bleibt dadurch auch winzig lesbar: im Feed, auf der Tüte, im Shop.</p></div>
+      <div class="reason reveal" style="--d:.08s"><span class="reason__who">Psychologie</span><h3>Kraft trifft Energie</h3><p>Schwarz wirkt stark, hochwertig und fokussiert. Neongelb ist eine Signalfarbe: Sie zieht den Blick an und steht für Tempo und Energie. Zusammen fühlt sich das an wie ein gutes Training.</p></div>
+      <div class="reason reveal" style="--d:.16s"><span class="reason__who">Marketing</span><h3>Eine Farbe als Erkennungszeichen</h3><p>Neongelb wird sparsam, aber konsequent eingesetzt: im Logo, auf jedem Button, in der Pointe jeder Ad. So wird die Farbe selbst zum Absender, noch bevor man den Namen liest.</p></div>
+      <div class="reason reveal" style="--d:.24s"><span class="reason__who">Typo</span><h3>Kursiv nach vorn</h3><p>Die fette, nach rechts geneigte Schrift wirkt wie in Bewegung. Das passt zu einer Marke, die für Leistung und Fortschritt steht.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 KI-WORKFLOW ===== -->
+<section class="section section--dark" id="ki">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">03 — VOM PROMPT ZUM MOTIV</span>
+      <h2 class="sec-title">Fotoshooting per Prompt<span class="hl">.</span></h2>
+      <p class="sec-intro">Die Produktbilder sind mit KI-Bildgenerierung entstanden. Statt eines Shootings: präzise Prompts und mehrere Runden Feinschliff, bis Perspektive, Licht, Verpackung und Food-Styling gepasst haben.</p>
+    </div>
+    <div class="ba">
+      <div class="ba__pair reveal">
+        <h3>Motiv 1: Shake</h3>
+        <div class="ba__imgs">
+          <figure><img src="replab-ki-shake.webp" width="720" height="1279" alt="KI-generiertes Rohbild: Vanilla-Sprinkle-Shake mit drei Probiertüten" data-zoom loading="lazy"><figcaption>KI-Rohbild</figcaption></figure>
+          <span class="ba__arrow" aria-hidden="true">→</span>
+          <figure><img src="replab-ad-a.webp" width="720" height="1280" alt="Fertige Story-Ad mit Logo, Headline und Button" data-zoom loading="lazy"><figcaption>Fertige Ad</figcaption></figure>
+        </div>
+      </div>
+      <div class="ba__pair reveal" style="--d:.1s">
+        <h3>Motiv 2: Swirl</h3>
+        <div class="ba__imgs">
+          <figure><img src="replab-ki-swirl.webp" width="720" height="1279" alt="KI-generiertes Rohbild: Vanillecreme-Swirl von oben mit Probiertüten" data-zoom loading="lazy"><figcaption>KI-Rohbild</figcaption></figure>
+          <span class="ba__arrow" aria-hidden="true">→</span>
+          <figure><img src="replab-ad-d.webp" width="720" height="1280" alt="Fertige Story-Ad: Dessert oder Protein? Beides." data-zoom loading="lazy"><figcaption>Fertige Ad</figcaption></figure>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h4>Prompt &amp; Iteration</h4><p>Sorte, Glas, Streusel, Probiertüten, Licht und Kamera-Perspektive Schritt für Schritt geschärft.</p></div>
+      <div class="step reveal" style="--d:.06s"><h4>Composing &amp; Format</h4><p>Bild auf das Story-Format 9:16 erweitert und ruhige Fläche für den Text geschaffen.</p></div>
+      <div class="step reveal" style="--d:.12s"><h4>Typo, CTA, Logo</h4><p>Klare Hierarchie: Headline zuerst, dann der Button als stärkster Kontrast im Bild.</p></div>
+      <div class="step reveal" style="--d:.18s"><h4>Safe Zones</h4><p>Text und Button liegen außerhalb der Bereiche, die Instagram mit Profil, Antwortfeld &amp; Co. überdeckt.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 STORY-ADS ===== -->
+<section class="section section--white" id="ads">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04 — STORY-ADS &amp; A/B-TESTS</span>
+      <h2 class="sec-title">Sechs Varianten. Zwei Tests<span class="hl">.</span></h2>
+      <p class="sec-intro">Im Performance-Marketing wird nicht geraten, sondern getestet: gleiche Zielgruppe, gleiches Budget, und pro Test ändert sich nur eine Sache, zum Beispiel die Headline. Die Variante mit den besten Zahlen bekommt danach das Budget. Jede Variante hier steht für eine eigene Hypothese.</p>
+    </div>
+
+    <div class="motif">
+      <div class="motif__head reveal"><h3>Motiv 1: Shake</h3><span>Test: Welche Botschaft zieht?</span></div>
+      <p class="swipe" aria-hidden="true">← wischen →</p>
+      <div class="ads">
+        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="replab-ad-a.webp" aria-label="Variante A vergrößern"><img src="replab-ad-a.webp" width="720" height="1280" alt="Story-Ad A: Schmeckt wie Dessert. 25 g Protein. – Probierset sichern" loading="lazy"></button>
+          <figcaption><span class="tag"><i>A</i>Genuss + Fakt</span><h4>„Schmeckt wie Dessert. 25 g Protein.“</h4><p><b>Hypothese</b>Dessert-Gefühl plus harter Fakt überzeugt am schnellsten: Genuss ohne schlechtes Gewissen.</p></figcaption></figure>
+        <figure class="ad reveal" style="--d:.08s"><button class="ad__btn" type="button" data-src="replab-ad-b.webp" aria-label="Variante B vergrößern"><img src="replab-ad-b.webp" width="720" height="1280" alt="Story-Ad B: 3x probieren. 1x verlieben. – Jetzt probieren" loading="lazy"></button>
+          <figcaption><span class="tag"><i>B</i>Probier-Hook</span><h4>„3x probieren. 1x verlieben.“</h4><p><b>Hypothese</b>Der Fokus aufs Probieren senkt die Hemmschwelle am stärksten, weil das Risiko klein wirkt.</p></figcaption></figure>
+        <figure class="ad reveal" style="--d:.16s"><button class="ad__btn" type="button" data-src="replab-ad-c.webp" aria-label="Variante C vergrößern"><img src="replab-ad-c.webp" width="720" height="1280" alt="Story-Ad C: 25 g Protein in jedem Vanilla-Sprinkle-Shake – Zum Probierset" loading="lazy"></button>
+          <figcaption><span class="tag"><i>C</i>Zahl im Fokus</span><h4>„25 g Protein“</h4><p><b>Hypothese</b>Wer auf Nährwerte achtet, reagiert auf die große Zahl schneller als auf jedes Wortspiel.</p></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="motif">
+      <div class="motif__head reveal"><h3>Motiv 2: Swirl</h3><span>Test: Welcher Einstieg stoppt den Daumen?</span></div>
+      <p class="swipe" aria-hidden="true">← wischen →</p>
+      <div class="ads">
+        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="replab-ad-d.webp" aria-label="Variante D vergrößern"><img src="replab-ad-d.webp" width="720" height="1280" alt="Story-Ad D: Dessert oder Protein? Beides. – 3 Shakes testen" loading="lazy"></button>
+          <figcaption><span class="tag"><i>D</i>Frage</span><h4>„Dessert oder Protein? Beides.“</h4><p><b>Hypothese</b>Eine Frage stoppt beim Scrollen, die Antwort im Neon-Kasten liefert sofort die Pointe.</p></figcaption></figure>
+        <figure class="ad reveal" style="--d:.08s"><button class="ad__btn" type="button" data-src="replab-ad-e.webp" aria-label="Variante E vergrößern"><img src="replab-ad-e.webp" width="720" height="1280" alt="Story-Ad E: Sieht aus wie Eis. Ist Protein. – Probierset bestellen" loading="lazy"></button>
+          <figcaption><span class="tag"><i>E</i>Überraschung</span><h4>„Sieht aus wie Eis. Ist Protein.“</h4><p><b>Hypothese</b>Der Widerspruch zwischen Bild und Aussage macht neugierig und bleibt im Kopf.</p></figcaption></figure>
+        <figure class="ad reveal" style="--d:.16s"><button class="ad__btn" type="button" data-src="replab-ad-f.webp" aria-label="Variante F vergrößern"><img src="replab-ad-f.webp" width="720" height="1280" alt="Story-Ad F: Neu im Probierset – Vanilla Sprinkle – 20 % auf dein erstes Probierset" loading="lazy"></button>
+          <figcaption><span class="tag"><i>F</i>Angebot</span><h4>„−20 % auf dein erstes Probierset“</h4><p><b>Hypothese</b>Ein konkreter Rabatt gibt Unentschlossenen den letzten Anstoß zum Kauf.</p></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="why reveal"><b>Zwei Motive, ein Produkt</b><p>Shake und Swirl zeigen dasselbe Produkt in unterschiedlicher Bildsprache. So lässt sich zusätzlich testen, welches Bild besser performt: das klassische Produktfoto oder die Textur von oben.</p></div>
+
+    <div class="kpis">
+      <div class="kpi reveal"><b>Klickrate (CTR)</b><small>Welche Variante macht neugierig genug für den Klick?</small></div>
+      <div class="kpi reveal" style="--d:.08s"><b>Kosten pro Klick</b><small>Was kostet ein interessierter Besuch im Shop?</small></div>
+      <div class="kpi reveal" style="--d:.16s"><b>Conversion-Rate</b><small>Wie viele kaufen am Ende wirklich das Probierset?</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 MOTION ===== -->
+<section class="section section--dark" id="motion">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">05 — MOTION</span>
+      <h2 class="sec-title">Bewegung stoppt den Daumen<span class="hl">.</span></h2>
+      <p class="sec-intro">Im Feed zieht Bewegung zuerst die Aufmerksamkeit. Beide Motive gibt es deshalb auch animiert: sieben Sekunden, klare Reihenfolge, am Ende pulsiert der Button.</p>
+    </div>
+    <div class="motion">
+      <figure class="reveal"><div class="phone"><video src="replab-motion-a.mp4" poster="replab-motion-a-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animierte Story-Ad Motiv Shake"></video></div><figcaption>Motiv Shake · 7 s · 9:16</figcaption></figure>
+      <figure class="reveal" style="--d:.1s"><div class="phone"><video src="replab-motion-d.mp4" poster="replab-motion-d-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animierte Story-Ad Motiv Swirl"></video></div><figcaption>Motiv Swirl · 7 s · 9:16</figcaption></figure>
+    </div>
+    <div class="timeline reveal">
+      <span><b>0,3 s</b>Logo</span><span><b>0,75 s</b>Headline</span><span><b>1,7 s</b>Pointe</span><span><b>2,5 s</b>Button</span><span><b>ab 3,3 s</b>Button pulsiert</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 BANNER ===== -->
+<section class="section" id="banner">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">06 — WEBSHOP-BANNER</span>
+      <h2 class="sec-title">Ein Motiv, alle Formate<span class="hl">.</span></h2>
+      <p class="sec-intro">Die Kampagne endet nicht in der Story. Wer klickt, landet im Shop, und dort soll sie wiedererkannt werden. Deshalb gibt es das Motiv auch als Banner für die Shop-Startseite.</p>
+    </div>
+    <figure class="banner reveal"><img src="replab-banner-desktop.webp" width="1920" height="640" alt="Webshop-Banner Desktop: Schmeckt wie Dessert. 25 g Protein. Neu: Vanilla Sprinkle im Probierset" data-zoom loading="lazy"><figcaption>Desktop · 1920 × 640 px</figcaption></figure>
+    <div class="banner-row">
+      <figure class="banner reveal"><img src="replab-banner-mobile.webp" width="1080" height="1350" alt="Webshop-Banner Mobile: gleiche Botschaft im Hochformat" data-zoom loading="lazy"><figcaption>Mobile · 1080 × 1350 px</figcaption></figure>
+      <div class="note reveal" style="--d:.1s"><h3>Wiedererkennung von der Ad bis zum Shop</h3><p>Gleiche Headline, gleicher Button, gleiche Farben: Wer auf die Story klickt, findet im Shop sofort wieder, was ihn neugierig gemacht hat. Für Mobile ist das Motiv neu aufgebaut, nicht einfach verkleinert.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap back-cta">
+  <a class="btn btn--ghost" href="index.html#projekte">← Alle Projekte</a>
+  <a class="btn" href="index.html#kontakt">Kontakt aufnehmen →</a>
+</div>
+
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Großansicht"><button class="lb__close" type="button" aria-label="Schließen">×</button><img alt=""></div>
+
+<footer class="footer"><div class="wrap"><span>© <span id="year"></span> Nikol Leer</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">nach oben ↑</a></div></footer>
+
+<script>
+(function () {
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* Farbcodes kopieren */
+  document.querySelectorAll(".swatch").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var hex = b.getAttribute("data-hex");
+      function done() { b.classList.add("copied"); setTimeout(function () { b.classList.remove("copied"); }, 1600); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(hex).then(done, done); else done();
+    });
+  });
+
+  /* Großansicht */
+  var lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lastFocus = null;
+  function openLb(src, alt) { lastFocus = document.activeElement; lbImg.src = src; lbImg.alt = alt || ""; lb.classList.add("is-open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb__close").focus(); }
+  function closeLb() { lb.classList.remove("is-open"); document.body.style.overflow = ""; lbImg.src = ""; if (lastFocus) lastFocus.focus(); }
+  document.querySelectorAll(".ad__btn").forEach(function (b) { b.addEventListener("click", function () { var i = b.querySelector("img"); openLb(b.getAttribute("data-src"), i ? i.alt : ""); }); });
+  document.querySelectorAll("img[data-zoom]").forEach(function (i) { i.addEventListener("click", function () { openLb(i.getAttribute("src"), i.alt); }); });
+  lb.addEventListener("click", function (e) { if (e.target === lb || e.target.classList.contains("lb__close")) closeLb(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && lb.classList.contains("is-open")) closeLb(); });
+
+  /* Videos bei reduzierter Bewegung anhalten */
+  if (reduce) document.querySelectorAll("video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
+
+  /* Scroll-Reveal */
+  var els = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("is-visible");
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    els.forEach(function (el) { io.observe(el); });
+  } else {
+    els.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+})();
+</script>
+</body>
+</html>
