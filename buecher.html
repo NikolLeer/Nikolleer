@@ -241,10 +241,13 @@ p{margin:0 0 14px}
 .chip--fill{background:#c9a646;color:#141417}
 .toc a{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.15)}
 .toc a:hover{background:#c9a646;color:#141417}
-.hero__img img{border-radius:22px;box-shadow:0 30px 70px rgba(0,0,0,.5);width:100%}
+.hero__img img{width:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
 .books{display:grid;gap:28px}
 .book{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center;background:#fff;border-radius:var(--radius);padding:26px}
-.book img{border-radius:16px;width:100%;cursor:zoom-in}
+.book img{width:100%;cursor:zoom-in;filter:drop-shadow(0 24px 28px rgba(0,0,0,.28))}
+.book--main{grid-template-columns:1.6fr 1fr;background:radial-gradient(80% 90% at 35% 50%,#fff 0%,#efece6 100%)}
+.book--side{grid-template-columns:1fr 1fr;background:var(--paper)}
+.book--side .book__img{max-width:420px;justify-self:center;width:100%}
 .book h3{font-size:26px;margin-bottom:4px}
 .book .by{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
 .book ul{margin:0;padding-left:18px;color:#3c3c44}
@@ -289,7 +292,7 @@ p{margin:0 0 14px}
         <div><dt>Umfang</dt><dd>2 Bücher, komplette Umschläge</dd></div>
       </dl>
     </div>
-    <div class="hero__img reveal" style="--d:.15s"><img src="buecher.webp" width="1800" height="1200" alt="Mockups der Bücher Business Secrets und Network-Marketing"></div>
+    <div class="hero__img reveal" style="--d:.15s"><img src="buch-jh-frei.webp" width="1400" height="1228" alt="Business Secrets von Jürgen Höller, Vorder- und Rückseite"></div>
   </div>
   <nav class="wrap toc" aria-label="Inhalt">
     <a href="#vorgaben">01 Vorgaben</a><a href="#cover">02 Die Cover</a><a href="#gestaltung">03 Gestaltung</a><a href="#druck">04 Druck</a>
@@ -319,14 +322,14 @@ p{margin:0 0 14px}
       <p class="sec-intro">Beide Umschläge habe ich komplett gestaltet: Vorderseite, Buchrücken und Rückseite.</p>
     </div>
     <div class="books">
-      <div class="book reveal" style="background:var(--paper)">
-        <img src="buch-jh-mockup.webp" width="1600" height="1067" alt="Mockup Business Secrets von Jürgen Höller, Vorder- und Rückseite" data-zoom loading="lazy">
+      <div class="book book--main reveal">
+        <img src="buch-jh-frei.webp" width="1400" height="1228" alt="Business Secrets von Jürgen Höller, Vorder- und Rückseite" data-zoom loading="lazy">
         <div><h3>Business Secrets</h3><div class="by">Jürgen Höller</div>
           <ul><li><b>Schwarz und Gold:</b> wirkt hochwertig und erfolgreich, passend zum Thema Millionenunternehmer.</li><li>Der goldene Titel hebt „Secrets“ hervor, der Untertitel steht im goldenen Rahmen.</li><li>Auf der Rückseite trennt eine Goldfläche Foto und Klappentext.</li></ul>
           <div class="sw"><i style="background:#0e0e10"></i><i style="background:linear-gradient(135deg,#b08a2e,#e3c66e)"></i><i style="background:#fff"></i></div></div>
       </div>
-      <div class="book reveal" style="background:var(--paper)">
-        <img src="buch-md-mockup.webp" width="1600" height="1067" alt="Mockup Network-Marketing von Mike Dierssen, Vorder- und Rückseite" data-zoom loading="lazy">
+      <div class="book book--side reveal">
+        <div class="book__img"><img src="buch-md-frei.webp" width="1400" height="1228" alt="Network-Marketing von Mike Dierssen, Vorder- und Rückseite" data-zoom loading="lazy"></div>
         <div><h3>Network-Marketing</h3><div class="by">Mike Dierssen</div>
           <ul><li><b>Blau:</b> wirkt vertrauensvoll und nahbar. Das Bühnenfoto zeigt den Speaker in Aktion.</li><li><b>Störer als eigene Idee:</b> Der rote Kreis „Die Geheimnisse aus 30 Jahre langer Erfahrung!“ ist die Komplementärfarbe zum Blau und zieht den Blick sofort an.</li><li>Untertitel im blauen Balken, „dieses“ fett betont.</li></ul>
           <div class="sw"><i style="background:#0e1a3a"></i><i style="background:#2f5fb3"></i><i style="background:#e8604a"></i></div></div>

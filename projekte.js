@@ -46,6 +46,15 @@ window.PROJEKTE = [
     vorschau: "happy-rami-vorschau.webp"
   },
   {
+    titel: "Buchcover · Jürgen Höller Academy",
+    kategorie: "Print",
+    badge: "Kundenauftrag",
+    seite: "buecher.html",
+    kurz: "Zwei Buchumschläge vom Speaker-Foto bis zur druckfertigen Datei",
+    bild: "buecher.webp",
+    vorschau: "buecher-vorschau.webp"
+  },
+  {
     titel: "Cool Down",
     kategorie: "Social & Event",
     kurz: "Club-Event-Werbung – alle Social-Media-Formate, Story auch animiert",
@@ -91,15 +100,6 @@ window.PROJEKTE = [
     facts: ["2 Stunden", "1× Porridge"],
     bild: "knetae.webp",
     vorschau: "knetae-vorschau.webp"
-  },
-  {
-    titel: "Buchcover · Jürgen Höller Academy",
-    kategorie: "Print",
-    badge: "Kundenauftrag",
-    seite: "buecher.html",
-    kurz: "Zwei Buchumschläge vom Speaker-Foto bis zur druckfertigen Datei",
-    bild: "buecher.webp",
-    vorschau: "buecher-vorschau.webp"
   },
   {
     titel: "altes eichamt",
