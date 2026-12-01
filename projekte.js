@@ -11,6 +11,7 @@
   2. Unten einen Block { ... }, kopieren, einfügen und ausfüllen.
      Die Reihenfolge hier = Reihenfolge auf der Website.
   3. Felder, die du nicht brauchst, einfach weglassen.
+     Optional: badge: "Fiktive Marke" – zeigt ein zweites grünes Etikett.
   Wichtig: Texte in "Anführungszeichen", nach jedem Block ein Komma.
 
   Mögliche Kategorien (für die Filter-Buttons):
@@ -18,6 +19,15 @@
   ============================================================
 */
 window.PROJEKTE = [
+  {
+    titel: "REPLAB",
+    kategorie: "Kampagne",
+    badge: "Fiktive Marke",       // zweites grünes Etikett auf der Karte
+    seite: "replab.html",         // eigene Projektseite
+    kurz: "Neukunden-Kampagne für ein Protein-Probierset – Story-Ads, Motion & Webshop-Banner",
+    bild: "replab.webp",
+    vorschau: "replab-vorschau.webp"
+  },
   {
     titel: "LIMO⁺",
     kategorie: "Kampagne",
