@@ -11,7 +11,7 @@
   2. Unten einen Block { ... }, kopieren, einfügen und ausfüllen.
      Die Reihenfolge hier = Reihenfolge auf der Website.
   3. Felder, die du nicht brauchst, einfach weglassen.
-     Optional: badge: "Fiktive Marke" – zeigt ein zweites grünes Etikett.
+     Optional: badge: "Fiktive Marke" oder ["Fiktive Marke", "Packaging"] – zusätzliche grüne Etiketten.
   Wichtig: Texte in "Anführungszeichen", nach jedem Block ein Komma.
 
   Mögliche Kategorien (für die Filter-Buttons):
@@ -31,9 +31,9 @@ window.PROJEKTE = [
   {
     titel: "LIMO⁺",
     kategorie: "Kampagne",
-    badge: "Fiktive Marke",
+    badge: ["Fiktive Marke", "Packaging"],
     seite: "limo-plus.html",
-    kurz: "Launch-Kampagne für eine fiktive Limo – Dose, Plakat, Social Ads & A/B/C-Tests",
+    kurz: "Launch-Kampagne für eine fiktive Limo – Dose, Plakat, Story-Ads, Motion & A/B/C-Tests",
     bild: "limo-plus.webp",
     vorschau: "limo-plus-vorschau.webp"
   },

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LIMO⁺ – Launch-Kampagne | Nikol Leer</title>
-<meta name="description" content="LIMO⁺: fiktive Limonaden-Marke mit Launch-Kampagne – Dose, Plakat, Social Ads und drei A/B/C-Tests von Nikol Leer.">
+<meta name="description" content="LIMO⁺: fiktive Limonaden-Marke mit Launch-Kampagne – Dose, Plakat, Story-Ads, Motion und A/B/C-Tests von Nikol Leer.">
 <meta name="theme-color" content="#0e0e10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238a1a57'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='40' fill='%23f2fea2'%3EL%3C/text%3E%3C/svg%3E">
 <style>
@@ -232,6 +232,14 @@ p{margin:0 0 14px}
 }
 
 /* LIMO+ Ergänzungen */
+.posters{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.posters figure{margin:0}
+.posters img{border-radius:20px;width:100%;aspect-ratio:827/941;object-fit:cover;cursor:zoom-in}
+.posters figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#e9d6e1;margin-top:12px}
+.hand{display:grid;grid-template-columns:240px 240px 1fr;gap:36px;align-items:center}
+.hand figure{margin:0;display:grid;justify-items:center;gap:16px}
+.hand .phone{width:240px;box-shadow:0 0 0 8px #17171c,0 24px 50px rgba(74,13,46,.22);border-radius:30px}
+.hand figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);text-align:center}
 .hero{background:radial-gradient(110% 90% at 72% 35%,#fbffe2 0%,#f2fea2 50%,#e3f383 100%)}
 .hero h1 em{background:var(--lm-green);color:#f5f4b2}
 .hero__brand{width:min(100%,240px)}
@@ -274,8 +282,8 @@ p{margin:0 0 14px}
 .section--dark .sec-num{color:#f2fea2}
 .section--dark .why{background:rgba(242,254,162,.08);border-left-color:#f2fea2}
 .section--dark .why b{color:#f2fea2}
-@media (max-width:1000px){.can,.camp{grid-template-columns:1fr}.hero__mock{order:-1}.hero__mock img{width:min(90%,420px)}.plan{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.plan{grid-template-columns:1fr}.ads--feed{display:grid!important;grid-template-columns:1fr;overflow:visible;padding:0;margin:0}.ads--feed .ad{flex:none}.test__no{font-size:34px}}
+@media (max-width:1000px){.can,.camp{grid-template-columns:1fr}.hand{grid-template-columns:1fr 1fr;justify-items:center}.hand__why{grid-column:1/-1}.hero__mock{order:-1}.hero__mock img{width:min(90%,420px)}.plan{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.posters{grid-template-columns:1fr}.hand{gap:24px}.hand .phone{width:min(42vw,200px)}.plan{grid-template-columns:1fr}.ads--feed{display:grid!important;grid-template-columns:1fr;overflow:visible;padding:0;margin:0}.ads--feed .ad{flex:none}.test__no{font-size:34px}}
 </style>
 </head>
 <body>
@@ -286,6 +294,7 @@ p{margin:0 0 14px}
     <ul class="nav__links">
       <li><a href="#dose">Dose</a></li>
       <li><a href="#tests">A/B/C-Tests</a></li>
+      <li><a href="#motion">Motion</a></li>
       <li><a href="index.html#projekte" class="back">← Alle Projekte</a></li>
     </ul>
   </div>
@@ -297,20 +306,20 @@ p{margin:0 0 14px}
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="reveal">
-      <div class="hero__tag"><span class="chip chip--fill">Kampagne</span><span class="chip" style="background:var(--lm-green);border-color:var(--lm-green);color:#fff">Fiktive Marke</span><span class="chip">Packaging</span><span class="chip">Social Ads</span><span class="chip">A/B/C-Tests</span></div>
+      <div class="hero__tag"><span class="chip chip--fill">Kampagne</span><span class="chip" style="background:var(--lm-green);border-color:var(--lm-green);color:#fff">Fiktive Marke</span><span class="chip chip--fill">Packaging</span><span class="chip">Social Ads</span><span class="chip">A/B/C-Tests</span></div>
       <img class="hero__brand" src="limo-logo.webp" width="419" height="151" alt="LIMO⁺ Logo">
       <h1>Frische mit einem<br><em>Plus.</em></h1>
-      <p class="hero__lead">Eine fiktive Limonaden-Marke und ihre Launch-Kampagne: von der Dose über Plakat und Social Media bis zu drei A/B/C-Tests, die zeigen, welche Botschaft wirklich zieht.</p>
+      <p class="hero__lead">Eine fiktive Limonaden-Marke und ihre Launch-Kampagne: von der Dose über Plakat und Social Media bis zu A/B/C-Tests, die zeigen, welche Botschaft wirklich zieht.</p>
       <dl class="meta">
         <div><dt>Projekt</dt><dd>Fiktive Marke &amp; Launch</dd></div>
-        <div><dt>Meine Rolle</dt><dd>Konzept, Design, Ad-Testing</dd></div>
-        <div><dt>Formate</dt><dd>Dose, Plakat, Feed, Story</dd></div>
+        <div><dt>Meine Rolle</dt><dd>Konzept, Packaging, Ad-Design</dd></div>
+        <div><dt>Formate</dt><dd>Dose, Plakat, Story, Motion</dd></div>
       </dl>
     </div>
     <div class="hero__mock reveal" style="--d:.15s"><img src="limo-mockup.webp" width="900" height="790" alt="Smartphone mit Instagram-Feed und zwei LIMO⁺-Anzeigen"></div>
   </div>
   <nav class="wrap toc" aria-label="Inhalt">
-    <a href="#idee">01 Idee</a><a href="#marke">02 Marke</a><a href="#dose">03 Die Dose</a><a href="#kampagne">04 Kampagne</a><a href="#tests">05 A/B/C-Tests</a><a href="#plan">06 Testplan</a>
+    <a href="#idee">01 Idee</a><a href="#marke">02 Marke</a><a href="#dose">03 Die Dose</a><a href="#kampagne">04 Kampagne</a><a href="#tests">05 A/B/C-Tests</a><a href="#motion">06 Motion</a><a href="#plan">07 Testplan</a>
   </nav>
 </section>
 
@@ -387,7 +396,7 @@ p{margin:0 0 14px}
         <figure><img src="limo-dose-zl.webp" width="720" height="1280" alt="LIMO⁺-Dose Zitrone-Limette mit Limetten, Zitronen und Wasserspritzern" data-zoom loading="lazy"><figcaption>Zitrone-Limette</figcaption></figure>
       </div>
     </div>
-    <div class="why reveal"><b>Produktszenen mit KI</b><p>Die Szenen rund um die Dosen sind mit KI (ChatGPT) entstanden, das Dosendesign diente als Vorlage. Headlines, Störer und Layout der Anzeigen habe ich anschließend selbst gesetzt.</p></div>
+    <div class="why reveal"><b>Design &amp; KI-Bildgenerierung</b><p>Die Dosen habe ich selbst gestaltet und in Mockups eingesetzt. Die Szenen drumherum, also Früchte, Bläschen und Spritzer, sind mit KI-Bildgenerierung entstanden. Headlines, Störer und Layout der Anzeigen habe ich anschließend selbst gesetzt.</p></div>
   </div>
 </section>
 
@@ -396,12 +405,14 @@ p{margin:0 0 14px}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-num">04 — KAMPAGNE</span>
-      <h2 class="sec-title">Plakat, Feed, Story: ein Look<span class="hl" style="color:#f2fea2">.</span></h2>
-      <p class="sec-intro">Ob an der Bushaltestelle oder im Instagram-Feed: Farben, Plus und Dose sind überall gleich. So zahlt jeder Kontakt auf dieselbe Marke ein.</p>
+      <h2 class="sec-title">Plakat, Story, Motion: ein Look<span class="hl" style="color:#f2fea2">.</span></h2>
+      <p class="sec-intro">Ob an der Bushaltestelle oder auf Instagram: Farben, Plus und Dose sind überall gleich. So zahlt jeder Kontakt auf dieselbe Marke ein.</p>
     </div>
-    <div class="camp">
-      <figure class="reveal"><img src="limo-plakat.webp" width="900" height="1273" alt="LIMO⁺-Plakat: zwei Dosen mit Früchten, Neu in der Dose" data-zoom loading="lazy"><figcaption>Plakat · Neu in der Dose</figcaption></figure>
-      <figure class="reveal" style="--d:.1s"><div class="camp__mock"><img src="limo-mockup.webp" width="900" height="790" alt="Smartphone mit Instagram-Feed und LIMO⁺-Anzeigen" loading="lazy"></div><figcaption>Social Media · Feed &amp; Posts</figcaption></figure>
+    <div class="posters">
+      <figure class="reveal"><img src="limo-plakat-wand.webp" width="827" height="941" alt="LIMO⁺-Plakat an einer Hauswand: Neu in der Dose" data-zoom loading="lazy"><figcaption>Plakat · Hauswand</figcaption></figure>
+      <figure class="reveal" style="--d:.1s"><img src="limo-plakat-halt.webp" width="835" height="941" alt="LIMO⁺-Plakat an einer Bushaltestelle: Neu in der Dose" data-zoom loading="lazy"><figcaption>Plakat · Bushaltestelle</figcaption></figure>
+    </div>
+    <div class="why reveal"><b>Ein Plakat, drei Sekunden</b><p>Draußen wird im Vorbeigehen gelesen. Deshalb nur drei Elemente: Logo, Dosen und „Neu in der Dose“. Der Störer „Hol dir das +“ verbindet das Plakat mit den Social Ads.</p></div>
     </div>
   </div>
 </section>
@@ -412,21 +423,10 @@ p{margin:0 0 14px}
     <div class="sec-head reveal">
       <span class="sec-num">05 — A/B/C-TESTS</span>
       <h2 class="sec-title">Nicht raten. Testen<span class="hl">.</span></h2>
-      <p class="sec-intro">Drei Testrunden mit je drei Varianten. Bild, Farben und Position des Störers bleiben gleich, nur Headline und Call to Action ändern sich. Nur so weiß man am Ende, was wirklich gewirkt hat.</p>
+      <p class="sec-intro">Zwei Testrunden mit je drei Story-Varianten. Bild, Farben und Position des Störers bleiben gleich, nur Headline und Call to Action ändern sich. Nur so weiß man am Ende, was wirklich gewirkt hat.</p>
     </div>
     <div class="test">
-      <div class="test__head reveal"><span class="test__no">1</span><h3>Feed-Post: Welche Botschaft zieht?</h3><p>Gleiches Bild, gleiche Zielgruppe, gleiches Budget. Es ändern sich nur Headline und Störer.</p></div>
-      <div class="ads ads--feed">
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="limo-feed-a.webp" aria-label="Variante A vergrößern"><img src="limo-feed-a.webp" width="858" height="674" alt="Anzeige Variante A: Frische mit einem Plus." loading="lazy"></button>
-          <figcaption><span class="tag"><i>A</i>Claim</span><h4>„Frische mit einem Plus.“</h4><p><b>Hypothese</b>Der Markenclaim baut von Anfang an Wiedererkennung auf. Er ist die sichere Basis, gegen die alles andere antritt.</p><span class="metric">Messgröße: Klickrate</span></figcaption></figure>
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="limo-feed-b.webp" aria-label="Variante B vergrößern"><img src="limo-feed-b.webp" width="858" height="674" alt="Anzeige Variante B: Jetzt neu in der Dose." loading="lazy"></button>
-          <figcaption><span class="tag"><i>B</i>Neuheit</span><h4>„Jetzt neu in der Dose.“</h4><p><b>Hypothese</b>„Neu“ ist eines der stärksten Wörter in der Werbung. Neugier auf das Unbekannte bringt mehr Klicks als der Claim.</p><span class="metric">Messgröße: Klickrate</span></figcaption></figure>
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="limo-feed-c.webp" aria-label="Variante C vergrößern"><img src="limo-feed-c.webp" width="858" height="674" alt="Anzeige Variante C: Limette oder Kirsche?" loading="lazy"></button>
-          <figcaption><span class="tag"><i>C</i>Mitmachen</span><h4>„Limette oder Kirsche?“</h4><p><b>Hypothese</b>Eine Frage fordert eine Antwort. Mehr Kommentare bedeuten mehr Reichweite, ganz ohne zusätzliches Budget.</p><span class="metric">Messgröße: Kommentare</span></figcaption></figure>
-      </div>
-    </div>
-    <div class="test">
-      <div class="test__head reveal"><span class="test__no">2</span><h3>Story, beide Sorten: Welcher Hebel stoppt den Daumen?</h3><p>In der Story entscheidet die erste Sekunde. Getestet werden drei grundverschiedene Einstiege: Gefühl, Mitmachen und Produktargument.</p></div>
+      <div class="test__head reveal"><span class="test__no">1</span><h3>Story, beide Sorten: Welcher Hebel stoppt den Daumen?</h3><p>In der Story entscheidet die erste Sekunde. Getestet werden drei grundverschiedene Einstiege: Gefühl, Mitmachen und Produktargument.</p></div>
       <p class="swipe" aria-hidden="true">← wischen →</p>
       <div class="ads">
         <figure class="ad reveal"><button class="ad__btn" type="button" data-src="limo-story-a.webp" aria-label="Variante A vergrößern"><img src="limo-story-a.webp" width="720" height="1280" alt="Anzeige Variante A: Dein Sommer braucht ein Plus." loading="lazy"></button>
@@ -438,7 +438,7 @@ p{margin:0 0 14px}
       </div>
     </div>
     <div class="test">
-      <div class="test__head reveal"><span class="test__no">3</span><h3>Story, Zitrone-Limette: Was macht Lust auf genau diese Sorte?</h3><p>Eine Sorte, drei psychologische Ansätze. So zeigt sich, ob Gefühl, Klarheit oder Wiedererkennung am besten verkauft.</p></div>
+      <div class="test__head reveal"><span class="test__no">2</span><h3>Story, Zitrone-Limette: Was macht Lust auf genau diese Sorte?</h3><p>Eine Sorte, drei psychologische Ansätze. So zeigt sich, ob Gefühl, Klarheit oder Wiedererkennung am besten verkauft.</p></div>
       <p class="swipe" aria-hidden="true">← wischen →</p>
       <div class="ads">
         <figure class="ad reveal"><button class="ad__btn" type="button" data-src="limo-zl-a.webp" aria-label="Variante A vergrößern"><img src="limo-zl-a.webp" width="720" height="1280" alt="Anzeige Variante A: Läuft dir schon das Wasser im Mund?" loading="lazy"></button>
@@ -452,11 +452,32 @@ p{margin:0 0 14px}
   </div>
 </section>
 
-<!-- ===== 06 TESTPLAN ===== -->
+<!-- ===== 06 MOTION ===== -->
+<section class="section" id="motion">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">06 — MOTION</span>
+      <h2 class="sec-title">Erst fragen. Dann zugreifen<span class="hl">.</span></h2>
+      <p class="sec-intro">Die Idee hinter den Motion-Ads: Die Anzeige stellt eine Entscheidungsfrage, und eine Hand greift nach einer Dose. Die Frage wird nicht beantwortet, sie wird gezeigt.</p>
+    </div>
+    <div class="hand">
+      <figure class="reveal"><div class="phone"><video src="limo-motion-dosen.mp4" poster="limo-motion-dosen-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Motion-Ad: Zitrone oder Kirsche? Eine Hand nimmt die Kirsch-Dose."></video></div><figcaption>Zitrone oder Kirsche?</figcaption></figure>
+      <figure class="reveal" style="--d:.1s"><div class="phone"><video src="limo-motion-zl.mp4" poster="limo-motion-zl-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Motion-Ad: Zitrone trifft Limette. Eine Hand greift nach der Dose."></video></div><figcaption>Zitrone trifft Limette.</figcaption></figure>
+      <ul class="can__list hand__why">
+        <li class="reveal"><b>Die Frage stoppt</b><span>„Zitrone oder Kirsche?“ fordert eine Entscheidung. Wer kurz für sich wählt, schaut automatisch weiter zu.</span></li>
+        <li class="reveal"><b>Die Hand antwortet</b><span>Eine Hand greift nach der Dose und nimmt sie mit. Wer anders gewählt hat, will widersprechen, und genau das bringt Kommentare.</span></li>
+        <li class="reveal"><b>Der Störer schließt ab</b><span>Erst wenn die Dose gegriffen ist, erscheint „Hol dir das +“. Der Call to Action kommt im Moment der Handlung, nicht davor.</span></li>
+        <li class="reveal"><b>Menschen im Bild</b><span>Eine Hand macht das Produkt greifbar. Man sieht nicht nur die Dose, sondern stellt sich vor, sie selbst zu nehmen.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 07 TESTPLAN ===== -->
 <section class="section section--dark" id="plan">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">06 — TESTPLAN</span>
+      <span class="sec-num">07 — TESTPLAN</span>
       <h2 class="sec-title">Vom Test zum Gewinner<span class="hl" style="color:#f2fea2">.</span></h2>
       <p class="sec-intro">So würde ich die Kampagne aufsetzen: erst den stärksten Einstieg finden, dann das Budget dorthin lenken.</p>
     </div>

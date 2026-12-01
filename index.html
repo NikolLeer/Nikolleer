@@ -707,7 +707,7 @@ body.no-scroll{overflow:hidden}
       '<img src="' + esc(p.vorschau || p.bild) + '" alt="' + esc(p.titel) + (p.kurz ? " – " + esc(p.kurz) : "") + '" loading="lazy" decoding="async">' +
       '<div class="card__info"><div>' +
       (p.kategorie ? '<span class="card__cat">' + esc(p.kategorie) + "</span>" : "") +
-      (p.badge ? '<span class="card__cat card__badge">' + esc(p.badge) + "</span>" : "") +
+      (p.badge ? [].concat(p.badge).map(function (x) { return '<span class="card__cat card__badge">' + esc(x) + "</span>"; }).join("") : "") +
       '<h3 class="card__title">' + esc(p.titel) + "</h3>" +
       (p.kurz ? '<div class="card__kurz">' + esc(p.kurz) + "</div>" : "") +
       (p.seite ? '<span class="card__case">Case Study ansehen →</span>' : "") +
