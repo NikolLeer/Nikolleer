@@ -113,12 +113,11 @@ window.PROJEKTE = [
   {
     titel: "Marcel Vogt Immobilien",
     kategorie: "Kampagne",
-    kurz: "Crossmediale Kampagne für ein Maklerbüro",
-    ziel: "Mit einer crossmedialen Kampagne die Sichtbarkeit des Maklerbüros im lokalen Markt erhöhen und Vertrauen bei Verkäufern und Käufern aufbauen.",
-    werkzeuge: "InDesign, Adobe Stock, Photoshop",
-    spassfaktor: "9/10",
-    bild: "mvogt-immobilien.webp",
-    vorschau: "mvogt-immobilien-vorschau.webp"
+    badge: "Kundenauftrag",
+    seite: "mvogt.html",
+    kurz: "Plakate, Bauzaunbanner & Gutschein-Flyer für ein Maklerbüro",
+    bild: "mvogt-neu.webp",
+    vorschau: "mvogt-neu-vorschau.webp"
   },
   {
     titel: "your health.",
