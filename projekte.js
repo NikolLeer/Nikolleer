@@ -55,6 +55,15 @@ window.PROJEKTE = [
     vorschau: "buecher-vorschau.webp"
   },
   {
+    titel: "knetä",
+    kategorie: "Packaging",
+    badge: "Kundenauftrag",
+    seite: "knetae.html",
+    kurz: "Packaging für eine vegane Spielknete – plus Vorschlag für eine neue Markenrichtung",
+    bild: "knetae-neu.webp",
+    vorschau: "knetae-neu-vorschau.webp"
+  },
+  {
     titel: "Cool Down",
     kategorie: "Social & Event",
     kurz: "Club-Event-Werbung – alle Social-Media-Formate, Story auch animiert",
@@ -89,17 +98,6 @@ window.PROJEKTE = [
     facts: ["2,5 Stunden", "1 L Tee"],
     bild: "vetain.webp",
     vorschau: "vetain-vorschau.webp"
-  },
-  {
-    titel: "knetä",
-    kategorie: "Packaging",
-    kurz: "Redesign für vegane Spielknete",
-    ziel: "Altes Design modernisieren, ansprechende Farben verwenden.",
-    werkzeuge: "InDesign, Photoshop, AdobeStock",
-    spassfaktor: "10/10",
-    facts: ["2 Stunden", "1× Porridge"],
-    bild: "knetae.webp",
-    vorschau: "knetae-vorschau.webp"
   },
   {
     titel: "altes eichamt",
