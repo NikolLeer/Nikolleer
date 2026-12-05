@@ -4,8 +4,8 @@
 :root {
   --ink: #2a1f19; --ink-2: #352920; --paper: #efe7da; --paper-2: #e3d6c2;
   --text: #2a1f19; --muted: #6d5646; --line: rgba(42, 31, 25, .14);
-  --accent: #b04f28; --accent-soft: #f2dfd0;
-  --cream: #efe7da; --sand: #e3d6c2; --brown: #6d5646; --terra: #b04f28; --clay: #d89a74; --olive: #4c4a2c;
+  --accent: #9e4220; --accent-soft: #f2dfd0;
+  --cream: #efe7da; --sand: #e3d6c2; --brown: #6d5646; --terra: #9e4220; --clay: #d89a74; --olive: #4c4a2c;
   --radius: 22px; --ease: cubic-bezier(.16, 1, .3, 1);
   --mono: "Schibsted Grotesk", system-ui, sans-serif;
   --serif: "Bodoni Moda", "Times New Roman", serif;
@@ -65,8 +65,8 @@ body .hero::before, body .hero::after { display: none; }
 .idea__card:hover { transform: translateY(-4px); box-shadow: 0 0 0 1px var(--line), 0 24px 44px -20px rgba(42, 31, 25, .3); }
 .idea__card .n { background: var(--ink); color: var(--cream); font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.125rem; }
 .idea__card h3, .reason h3, .step h4 { font-family: var(--serif); font-weight: 400; font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.1; }
-.idea__card p, .reason p { color: var(--brown); }
-.reason__who { font-family: var(--sans); font-weight: 500; letter-spacing: .06em; color: var(--terra); }
+.idea__card p { color: var(--brown); }
+.reason__who { font-family: var(--sans); font-weight: 600; letter-spacing: .06em; }
 .why { background: var(--accent-soft); border-left: 2px solid var(--terra); }
 .why b { font-family: var(--sans); font-weight: 600; font-size: .8125rem; letter-spacing: .08em; color: var(--terra); }
 .target { background: var(--ink); }
@@ -94,3 +94,8 @@ body .hero::before, body .hero::after { display: none; }
 @media (max-width: 760px) {
   .nav__links a:not(.back) { display: none; }
 }
+
+/* Auf dunklen Flächen: helles Terrakotta statt Rostbraun, damit es lesbar bleibt */
+.section--dark .hl, .bp .sec-num, .bp .hl, .bp .why b, .bp a:not(.btn) { color: var(--clay); }
+/* Testnummern im Stil der Seite */
+.test__no { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--terra); }
