@@ -129,8 +129,8 @@ em { font-style: italic; }
 
 /* Über mich */
 .about { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: center; padding: 20vh var(--gut) 18vh; }
-.about__photo { grid-column: 1 / 6; position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 22px; background: var(--clay); isolation: isolate; }
-.about__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% 40%; filter: grayscale(1) contrast(1.16) brightness(1.2); mix-blend-mode: multiply; }
+.about__photo { grid-column: 1 / 6; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 22px; background: var(--clay); isolation: isolate; }
+.about__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; filter: grayscale(1) contrast(1.12) brightness(1.55); mix-blend-mode: multiply; }
 .about__text { grid-column: 7 / 13; }
 .about__title { margin: 0 0 34px; font-family: var(--serif); font-weight: 400; font-size: clamp(3rem, 6vw, 6.25rem); line-height: .92; letter-spacing: -.045em; }
 .about__title em { color: var(--terra); }
@@ -169,24 +169,6 @@ em { font-style: italic; }
 .kit__tools dt { margin: 0; }
 .kit__tools dd { margin: 0; color: var(--brown); font-size: .9375rem; }
 
-/* Lebenslauf */
-.cv { background: var(--ink); color: var(--cream); padding: 20vh var(--gut) 18vh; }
-.cv__head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 8vh; }
-.cv__title { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(3rem, 7vw, 7.5rem); line-height: .9; letter-spacing: -.045em; }
-.cv__title em { color: var(--clay); }
-.cv__note { margin: 0; max-width: 22rem; color: #bfb3a3; }
-.cv__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.cvcard { position: relative; display: grid; grid-template-rows: auto 1fr auto auto; min-height: 400px; padding: 34px; border-radius: 22px; background: #352920; overflow: hidden; isolation: isolate; }
-.cvcard::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--terra); clip-path: circle(0% at 100% 100%); transition: clip-path .9s var(--ease); }
-.cvcard:hover::before, .cvcard:focus-visible::before { clip-path: circle(150% at 100% 100%); }
-.cvcard__no { font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--clay); transition: color .5s var(--ease); }
-.cvcard:hover .cvcard__no { color: var(--cream); }
-.cvcard__name { align-self: end; font-family: var(--serif); font-size: clamp(2.5rem, 4.4vw, 4.5rem); line-height: .95; letter-spacing: -.04em; }
-.cvcard__txt { margin: 16px 0 30px; max-width: 30ch; color: #d6cabb; transition: color .5s var(--ease); }
-.cvcard:hover .cvcard__txt { color: var(--cream); }
-.cvcard__go { display: inline-flex; align-items: center; gap: 10px; justify-self: start; padding: 13px 22px; border-radius: 999px; background: var(--cream); color: var(--ink); font-weight: 600; font-size: .9375rem; }
-.cvcard__go svg { transition: transform .5s var(--ease); }
-.cvcard:hover .cvcard__go svg { transform: translateX(3px); }
 
 /* Kontakt */
 .contact { padding: 22vh var(--gut) 16vh; text-align: center; }
@@ -254,13 +236,11 @@ em { font-style: italic; }
   .about { grid-template-columns: 1fr; row-gap: 48px; padding: 14vh var(--gut); }
   .about__photo, .about__text { grid-column: 1; }
   .about__cols { grid-template-columns: 1fr; }
-  .path, .cv { padding: 14vh var(--gut); }
-  .path__head, .cv__head { flex-direction: column; align-items: start; }
+  .path { padding: 14vh var(--gut); }
+  .path__head { flex-direction: column; align-items: start; }
   .job { grid-template-columns: 1fr; row-gap: 10px; }
   .job__time, .job__main, .job__what { grid-column: 1; }
   .kit { grid-template-columns: 1fr; gap: 40px; }
-  .cv__grid { grid-template-columns: 1fr; }
-  .cvcard { min-height: 300px; padding: 26px; }
   .contact { padding: 16vh var(--gut) 12vh; }
   .contact__mail { font-size: 1.375rem; }
   .contact__title { font-size: 12vw; }
@@ -274,8 +254,8 @@ em { font-style: italic; }
 <nav class="nav" aria-label="Hauptnavigation">
   <a class="nav__mark" href="#top">Nikol <em>Leer</em></a>
   <div class="nav__links">
-    <a href="#arbeiten">Arbeiten</a><a href="#ueber">Über mich</a><a href="#werdegang">Werdegang</a><a href="#kontakt">Kontakt</a>
-    <a class="nav__cv" href="#lebenslauf">Lebenslauf</a>
+    <a href="#arbeiten">Arbeiten</a><a href="#ueber">Über mich</a><a href="#werdegang">Werdegang</a>
+    <a class="nav__cv" href="#kontakt">Kontakt</a>
   </div>
 </nav>
 
@@ -298,7 +278,7 @@ em { font-style: italic; }
       <p class="hero__say fade" style="--d:1.05s">Ich gestalte <span class="slot" aria-hidden="true"><span class="is-on">Kampagnen,</span><span>Verpackungen,</span><span>Plakate,</span><span>Social Ads,</span></span><span class="sr">Kampagnen, Verpackungen, Plakate und Social Ads,</span><br>die man sieht und die verkaufen.</p>
       <div class="hero__cta fade" style="--d:1.25s">
         <a class="btn btn--fill" href="#arbeiten">Arbeiten ansehen <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
-        <a class="btn" href="#lebenslauf">Lebenslauf <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        <a class="btn" href="#kontakt">Kontakt <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
       </div>
     </div>
 
@@ -353,7 +333,7 @@ em { font-style: italic; }
 
   <section class="about" id="ueber" aria-labelledby="t-ueber">
     <div class="about__photo" data-reveal>
-      <img src="img/portrait-blick.jpg" width="2000" height="1500" alt="Nikol Leer mit aufgeklapptem Laptop, Blick in die Kamera." loading="lazy">
+      <img src="polaroid-2.webp" width="800" height="800" alt="Nikol sitzt lachend mit ihrem Hund Rami auf einer Wiese." loading="lazy">
     </div>
     <div class="about__text">
       <h2 class="about__title" id="t-ueber" data-reveal>Hallo, ich bin <em>Nikol.</em></h2>
@@ -435,26 +415,6 @@ em { font-style: italic; }
     </div>
   </section>
 
-  <section class="cv" id="lebenslauf" aria-labelledby="t-cv">
-    <div class="cv__head">
-      <h2 class="cv__title" id="t-cv" data-reveal>Mein <em>Lebenslauf</em></h2>
-      <p class="cv__note" data-reveal>Zwei Fassungen, je nachdem, wofür Sie sich interessieren. Beide als PDF zum Ansehen und Herunterladen.</p>
-    </div>
-    <div class="cv__grid">
-      <a class="cvcard" href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" data-reveal>
-        <span class="cvcard__no">01</span>
-        <span class="cvcard__name">Grafikdesign</span>
-        <span class="cvcard__txt">Gestaltung, Kampagnen, Print und Performance-Creatives.</span>
-        <span class="cvcard__go">PDF öffnen <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
-      </a>
-      <a class="cvcard" href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" data-reveal>
-        <span class="cvcard__no">02</span>
-        <span class="cvcard__name">Kundenbetreuung</span>
-        <span class="cvcard__txt">Kundenkontakt, Organisation und Betreuung vieler Projekte gleichzeitig.</span>
-        <span class="cvcard__go">PDF öffnen <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
-      </a>
-    </div>
-  </section>
 
   <section class="contact" id="kontakt" aria-labelledby="t-kontakt">
     <h2 class="contact__title" id="t-kontakt" data-reveal>Lust auf<br><em>Zusammenarbeit?</em></h2>
