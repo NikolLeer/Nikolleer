@@ -1,955 +1,465 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-title-de="happy rami – Packaging &amp; Marketingkonzept | Nikol Leer" data-title-en="happy rami – Packaging &amp; marketing concept | Nikol Leer">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>happy rami – Case Study | Nikol Leer</title>
-<meta name="description" content="Case Study happy rami: Branding und Marketing-Blueprint für eine fiktive Premium-Hundesnack-Marke – von Nikol Leer.">
-<meta name="theme-color" content="#0e0e10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e10'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='40' fill='%238c60e8'%3Ek%3C/text%3E%3C/svg%3E">
-<style>
-@font-face{font-family:"Poppins";src:url("poppins-bold.woff") format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"Poppins";src:url("poppins-medium.woff") format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"DM Sans";src:url("dmsans.woff") format("woff");font-weight:100 1000;font-display:swap}
-@font-face{font-family:"Typewriter";src:url("libmono-bold.woff") format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"Hand";src:url("hand.woff") format("woff");font-display:swap}
-
-:root{
-  --ink:#0e0e10; --ink-2:#17171c; --paper:#f6f4f0; --paper-2:#ece8e1;
-  --text:#18181b; --muted:#6b6b73; --line:rgba(0,0,0,.1);
-  --accent:#8c60e8; --accent-soft:#e9e1fb; --lime:#d6f26a;
-  /* happy rami Markenfarben */
-  --hr-navy:#23283c; --hr-blue:#9ed7df; --hr-pouch:#84abbc; --hr-sand:#e7e0ce; --hr-blush:#c8aeb9; --hr-sage:#afb688;
-  --radius:22px; --ease:cubic-bezier(.2,.8,.2,1);
-  --wrap:min(1180px, 100% - 48px);
-  --mono:"Typewriter","Courier New",monospace;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-button{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{width:var(--wrap);margin-inline:auto}
-h1,h2,h3,h4{font-family:"Poppins",sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0}
-p{margin:0 0 14px}
-.eyebrow{font-family:"Poppins",sans-serif;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:26px;height:2px;background:currentColor;border-radius:2px}
-.hl{color:var(--accent)}
-sup.src{font-family:var(--mono);font-size:11px;color:var(--accent);margin-left:2px}
-sup.src a{text-decoration:none}
-
-/* ---------- Nav ---------- */
-.nav{position:fixed;inset:16px 0 auto;z-index:50;pointer-events:none}
-.nav__inner{width:var(--wrap);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 22px;border-radius:999px;pointer-events:auto;background:rgba(246,244,240,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.08)}
-.logo{font-family:"Poppins",sans-serif;font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.03em}
-.logo .k,.logo .dot{color:var(--accent)}
-.nav__links{display:flex;gap:6px;list-style:none;margin:0;padding:0}
-.nav__links a{display:block;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;transition:background .25s}
-.nav__links a:hover{background:rgba(140,96,232,.15)}
-.nav__links a.back{background:var(--ink);color:#fff}
-.nav__links a.back:hover{background:var(--accent)}
-
-/* ---------- Hero ---------- */
-.hero{background:var(--hr-sand);padding:150px 0 90px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(35,40,60,.12) 1.2px,transparent 1.2px);background-size:22px 22px;pointer-events:none}
-.hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-.hero__tag{display:inline-flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.chip{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1.5px solid var(--hr-navy);color:var(--hr-navy);background:rgba(255,255,255,.5)}
-.chip--fill{background:var(--hr-navy);color:#fff}
-.hero h1{font-size:clamp(52px,8vw,104px);letter-spacing:-.045em;color:var(--hr-navy)}
-.hero__lead{font-size:clamp(18px,1.6vw,21px);color:#3a3d4c;max-width:42ch;margin:22px 0 28px}
-.meta{display:grid;grid-template-columns:repeat(3,auto);gap:14px 34px;justify-content:start}
-.meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6f6a5c}
-.meta dd{margin:2px 0 0;font-weight:600;color:var(--hr-navy)}
-.hero__logo{position:relative;display:grid;place-items:center}
-.hero__logo img{width:min(100%,460px);animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 18px 26px rgba(35,40,60,.15))}
-@keyframes bob{50%{transform:translateY(-12px) rotate(-1.5deg)}}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:46px;position:relative;z-index:1}
-.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid rgba(35,40,60,.15);color:var(--hr-navy);transition:all .25s var(--ease)}
-.toc a:hover{background:var(--hr-navy);color:#fff;transform:translateY(-2px)}
-
-/* ---------- Sections ---------- */
-.section{padding:clamp(80px,10vw,130px) 0;position:relative}
-.sec-head{margin-bottom:44px;max-width:760px}
-.sec-num{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.1em}
-.sec-title{font-size:clamp(36px,5vw,60px);margin:10px 0 16px}
-.sec-intro{font-size:18px;color:#3c3c44}
-.why{position:relative;background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin-top:26px;font-size:16px}
-.why b{font-family:"Poppins",sans-serif;display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
-.why p:last-child{margin:0}
-
-/* Branding */
-.brand-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:stretch}
-.card{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
-.logo-zoom{position:relative;background:var(--hr-sand);border-radius:var(--radius);display:grid;place-items:center;padding:40px;overflow:hidden;cursor:zoom-in;min-height:340px}
-.logo-zoom img{width:min(100%,420px);transition:transform .6s var(--ease)}
-.logo-zoom:hover img{transform:scale(1.35)}
-.logo-zoom .label{position:absolute;left:18px;bottom:16px}
-.logo-zoom .marks{position:absolute;inset:22px;border:1px dashed rgba(35,40,60,.3);pointer-events:none}
-.palette{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.swatch{border:0;padding:0;text-align:left;cursor:pointer;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s}
-.swatch:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
-.swatch i{display:block;height:78px}
-.swatch span{display:block;padding:10px 12px 12px}
-.swatch b{display:block;font-size:14px}
-.swatch code{font-family:var(--mono);font-size:13px;color:var(--muted)}
-.swatch.copied code::after{content:" ✓ kopiert";color:var(--accent)}
-.copy-hint{font-size:13px;color:var(--muted);margin-top:12px}
-.quotes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.quote{background:var(--hr-navy);color:#fff;border-radius:18px;padding:34px 20px 20px;font-family:"Poppins",sans-serif;font-weight:500;font-size:16px;line-height:1.3;position:relative}
-.quote::before{content:"„";position:absolute;top:-8px;left:14px;font-size:54px;color:var(--hr-blue);line-height:1}
-.quote small{display:block;font-family:var(--mono);font-size:11px;color:var(--hr-blue);margin-top:10px;letter-spacing:.06em}
-.art{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin-top:28px}
-.art figure{margin:0;border-radius:var(--radius);overflow:hidden;background:var(--paper-2);position:relative}
-.art img{width:100%;height:100%;object-fit:cover}
-.art figcaption{position:absolute;left:14px;bottom:14px}
-.soon{display:flex;gap:16px;align-items:center;margin-top:28px;border:1.5px dashed rgba(0,0,0,.2);border-radius:var(--radius);padding:22px 24px;background:repeating-linear-gradient(-45deg,#fff 0 12px,#faf9f6 12px 24px)}
-.soon .badge{flex:none;font-family:var(--mono);font-size:12px;text-transform:uppercase;background:var(--lime);padding:6px 12px;border-radius:999px;font-weight:700}
-.soon p{margin:0;color:#3c3c44}
-
-/* ---------- Blueprint (dark) ---------- */
-.bp{background:var(--ink);color:#e9e9ee;position:relative;overflow:hidden}
-.bp::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:24px 24px,24px 24px,120px 120px,120px 120px;pointer-events:none}
-.bp>*{position:relative}
-.bp .sec-intro,.bp p{color:#c3c3cc}
-.bp .card{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);color:#e9e9ee}
-.bp .why{background:rgba(140,96,232,.14);color:#e2dbf7}
-.bp-intro{padding:clamp(90px,11vw,140px) 0 20px}
-.bp-intro h2{font-size:clamp(44px,7vw,92px);letter-spacing:-.04em}
-.bp-intro h2 .outline{-webkit-text-stroke:1.5px #fff;color:transparent}
-.bp-label{font-family:var(--mono);font-size:12px;color:var(--lime);letter-spacing:.12em;text-transform:uppercase}
-.dim{position:relative;border:1px dashed rgba(255,255,255,.25);border-radius:4px;padding:26px;margin-top:30px}
-.dim::before,.dim::after{content:"+";position:absolute;color:var(--lime);font-family:var(--mono);font-size:16px}
-.dim::before{top:-11px;left:-6px}.dim::after{bottom:-11px;right:-6px}
-
-/* Story */
-.story{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:start}
-.story__text p{font-size:18px;color:#d7d7de}
-.story__text p.big{font-family:"Poppins",sans-serif;font-weight:700;font-size:24px;color:#fff}
-.story__text em{color:var(--lime);font-style:normal}
-.cast{display:grid;gap:12px}
-.cast__item{display:flex;gap:14px;align-items:center;background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px 16px;transition:transform .3s var(--ease),border-color .3s}
-.cast__item:hover{transform:translateX(6px);border-color:var(--accent)}
-.cast__dot{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:"Poppins",sans-serif;font-weight:700;color:var(--hr-navy)}
-.cast__item b{display:block;color:#fff}
-.cast__item small{color:#a9a9b3}
-.rip{display:inline-flex;align-items:center;gap:12px;margin-top:22px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:12px 22px 12px 16px;background:rgba(255,255,255,.04);color:#fff;font-family:"Poppins",sans-serif;font-weight:500;cursor:default;transition:box-shadow .4s,border-color .4s}
-.rip:hover{border-color:var(--hr-blue);box-shadow:0 0 0 6px rgba(158,215,223,.12),0 0 40px rgba(158,215,223,.25)}
-.rip svg{width:22px;height:22px;color:var(--hr-blue);animation:beat 1.6s ease-in-out infinite}
-@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.22)}30%{transform:scale(1)}45%{transform:scale(1.14)}}
-.memory{font-family:"Hand",cursive;font-size:22px;color:var(--hr-blue);margin-top:14px;display:block}
-
-/* KPI tiles */
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.kpi{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px 20px;position:relative;overflow:hidden}
-.kpi::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--lime));transition:width 1.4s var(--ease)}
-.is-visible .kpi::after,.kpi.is-visible::after{width:100%}
-.kpi b{display:block;font-family:"Poppins",sans-serif;font-size:clamp(30px,3.3vw,44px);line-height:1;color:#fff;letter-spacing:-.03em}
-.kpi .unit{font-size:.5em;margin-left:4px;color:var(--lime)}
-.kpi small{display:block;color:#a9a9b3;margin-top:12px;font-size:14px;line-height:1.4}
-
-/* Tables */
-.tbl{width:100%;border-collapse:collapse;font-size:15px}
-.tbl caption{text-align:left;font-family:"Poppins",sans-serif;font-weight:700;font-size:18px;margin-bottom:14px;color:inherit}
-.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}
-.tbl thead th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);font-weight:700}
-.tbl tbody tr{transition:background .25s}
-.tbl tbody tr:hover{background:rgba(255,255,255,.04)}
-.tbl .meter{height:8px;border-radius:8px;background:rgba(255,255,255,.08);overflow:hidden;min-width:120px;margin-top:6px}
-.tbl .meter i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--accent),#b294f2);transition:width 1.4s var(--ease)}
-.is-visible .tbl .meter i{width:var(--w)}
-.tbl .meter.lime i{background:linear-gradient(90deg,#a8c94a,var(--lime))}
-.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.light .tbl th,.light .tbl td{border-bottom-color:var(--line)}
-.light .tbl thead th{color:var(--accent)}
-
-/* Personas */
-.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.seg .card h4{font-size:15px;margin-bottom:8px;color:var(--lime);font-family:var(--mono);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
-.seg .card p{font-size:15px;margin:0}
-.side{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-.side .card h4{font-size:17px;margin-bottom:8px}
-.personas{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
-.persona{background:#fff;color:var(--text);border-radius:var(--radius);padding:28px;position:relative;overflow:hidden;transition:transform .5s var(--ease)}
-.persona:hover{transform:translateY(-6px) rotate(-.4deg)}
-.persona__top{display:flex;gap:16px;align-items:center;margin-bottom:18px}
-.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:"Poppins",sans-serif;font-weight:700;font-size:24px;color:var(--hr-navy)}
-.persona h3{font-size:24px}
-.persona .role{font-family:var(--mono);font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
-.persona dl{margin:0;display:grid;gap:10px}
-.persona dt{font-family:"Poppins",sans-serif;font-weight:700;font-size:13px;color:var(--muted)}
-.persona dd{margin:2px 0 0;font-size:15px}
-.persona .tagline{font-family:"Hand",cursive;font-size:22px;color:var(--accent);position:absolute;right:20px;top:18px;transform:rotate(4deg)}
-
-/* Positionierung */
-.bp .statement{font-family:"Poppins",sans-serif;font-weight:500;font-size:clamp(20px,2.4vw,30px);line-height:1.35;color:#fff;border-left:4px solid var(--lime);padding-left:24px;max-width:900px}
-.statement em{font-style:normal;color:var(--lime)}
-.pos{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:44px;align-items:center}
-.matrix{position:relative;aspect-ratio:1/1;max-width:480px;width:100%;margin:auto;border-left:2px solid rgba(255,255,255,.5);border-bottom:2px solid rgba(255,255,255,.5)}
-.matrix::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed rgba(255,255,255,.2)}
-.matrix::after{content:"";position:absolute;top:50%;left:0;right:0;border-top:1px dashed rgba(255,255,255,.2)}
-.axis{position:absolute;font-family:var(--mono);font-size:11px;color:#a9a9b3;letter-spacing:.06em;text-transform:uppercase}
-.axis--y{left:-12px;top:50%;transform:translate(-100%,-50%) rotate(-90deg);transform-origin:center;white-space:nowrap}
-.axis--x{bottom:-30px;left:50%;transform:translateX(-50%);white-space:nowrap}
-.axis--yt{left:8px;top:6px}.axis--yb{left:8px;bottom:6px}.axis--xl{left:8px;bottom:-22px}.axis--xr{right:0;bottom:-22px}
-.pt{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
-.pt i{width:16px;height:16px;border-radius:50%;background:#8a8a96;display:block}
-.pt span{font-size:13px;font-weight:600;white-space:nowrap}
-.pt--hr i{width:26px;height:26px;background:var(--lime);box-shadow:0 0 0 0 rgba(214,242,106,.6);animation:ping 2s infinite}
-.pt--hr span{font-family:"Poppins",sans-serif;color:var(--lime);font-size:16px}
-@keyframes ping{70%{box-shadow:0 0 0 18px rgba(214,242,106,0)}100%{box-shadow:0 0 0 0 rgba(214,242,106,0)}}
-.usp{display:grid;gap:14px}
-.usp .card h4{font-size:18px;margin-bottom:6px}
-.usp .card p{margin:0;font-size:15px}
-.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.values span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:14px;transition:all .25s}
-.values span:hover{background:var(--lime);color:var(--ink);border-color:var(--lime)}
-.msgs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-.msg{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px;transition:transform .4s var(--ease),border-color .3s}
-.msg:hover{transform:translateY(-6px);border-color:var(--lime)}
-.msg .n{font-family:var(--mono);color:var(--lime);font-size:13px}
-.msg h4{font-size:19px;margin:8px 0}
-.msg p{font-size:15px;margin:0}
-.claim{margin-top:50px;text-align:center;padding:50px 20px;border-radius:var(--radius);background:linear-gradient(135deg,rgba(140,96,232,.25),rgba(214,242,106,.12));border:1px solid rgba(255,255,255,.12)}
-.claim small{font-family:var(--mono);font-size:12px;color:var(--lime);letter-spacing:.12em;text-transform:uppercase}
-.claim h3{font-size:clamp(46px,8vw,110px);letter-spacing:-.04em;margin:10px 0 6px;color:#fff}
-.claim h3 .wiggle{display:inline-block;color:var(--lime);animation:wig 3s ease-in-out infinite}
-@keyframes wig{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-6deg)}90%{transform:rotate(5deg)}95%{transform:rotate(-3deg)}}
-.claim p{margin:0;color:#d7d7de}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.product{border-radius:22px;padding:26px 22px 22px;color:var(--hr-navy);position:relative;overflow:hidden;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
-.product:hover{transform:translateY(-8px) rotate(-1.5deg)}
-.product .pouch{width:64px;height:78px;border-radius:10px 10px 14px 14px;background:rgba(255,255,255,.45);border:2px solid rgba(35,40,60,.25);margin-bottom:16px;position:relative}
-.product .pouch::before{content:"";position:absolute;left:8px;right:8px;top:8px;height:4px;border-radius:4px;background:rgba(35,40,60,.25)}
-.product h4{font-size:22px}
-.product p{margin:6px 0 0;font-size:15px;color:#3a3d4c}
-.product .tag{position:absolute;right:16px;top:16px;font-family:var(--mono);font-size:11px;background:var(--hr-navy);color:#fff;border-radius:999px;padding:4px 10px}
-
-/* Funnel */
-.funnel{display:grid;gap:12px}
-.stage{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:stretch}
-.stage__bar{position:relative;border-radius:14px;display:flex;flex-direction:column;justify-content:center;padding:18px 20px;color:var(--ink);font-family:"Poppins",sans-serif;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transform-origin:left;transform:scaleX(.2);opacity:0;transition:transform 1s var(--ease),opacity .6s;transition-delay:var(--d,0s)}
-.is-visible .stage__bar{transform:scaleX(1);opacity:1}
-.stage__bar b{font-size:24px;line-height:1}
-.stage__bar small{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-top:6px}
-.stage:nth-child(1) .stage__bar{background:var(--lime);margin-right:0}
-.stage:nth-child(2) .stage__bar{background:#c4e66b;margin-right:16px}
-.stage:nth-child(3) .stage__bar{background:#b294f2;margin-right:32px}
-.stage:nth-child(4) .stage__bar{background:var(--accent);color:#fff;margin-right:48px}
-.stage__body{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px 20px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
-.stage__body h5{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#a9a9b3;margin:0 0 6px}
-.stage__body p{margin:0;font-size:14px;color:#e2e2e8}
-.pills{display:flex;flex-wrap:wrap;gap:6px}
-.pills span{font-size:12px;border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.08)}
-
-/* Community */
-.comm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.comm .card{transition:transform .4s var(--ease)}
-.comm .card:hover{transform:translateY(-6px)}
-.comm .ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:14px}
-.comm h4{font-size:19px;margin-bottom:8px}
-.comm p{font-size:15px;margin:0}
-.bp .hashtag{font-family:"Poppins",sans-serif;font-weight:700;font-size:clamp(40px,7vw,90px);letter-spacing:-.04em;text-align:center;margin:10px 0 40px;background:linear-gradient(90deg,var(--lime),var(--hr-blue),var(--accent),var(--lime));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
-@keyframes flow{to{background-position:300% 0}}
-.later{border-style:dashed !important}
-.later .badge{font-family:var(--mono);font-size:11px;background:var(--lime);color:var(--ink);padding:3px 10px;border-radius:999px;font-weight:700;margin-left:6px;vertical-align:2px}
-
-/* Instagram mockup */
-.ig{display:grid;grid-template-columns:400px 1fr;gap:clamp(30px,5vw,70px);align-items:start}
-.phone-wrap{position:sticky;top:110px}
-.phone{width:min(100%,370px);margin:auto;background:#000;border-radius:52px;padding:12px;box-shadow:0 0 0 2px #2a2a30,0 40px 80px rgba(0,0,0,.5);animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-.screen{background:#fff;color:#111;border-radius:42px;overflow:hidden;font-size:13px;line-height:1.35;height:720px;overflow-y:auto;scrollbar-width:none;position:relative}
-.screen::-webkit-scrollbar{display:none}
-.island{position:sticky;top:0;z-index:3;background:#fff;padding:12px 26px 6px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:13px}
-.island i{width:92px;height:26px;background:#000;border-radius:20px;display:block}
-.ig-top{display:flex;justify-content:space-between;align-items:center;padding:6px 16px 10px;font-weight:700;font-size:17px}
-.ig-head{display:flex;align-items:center;gap:18px;padding:0 16px}
-.ig-ava{width:84px;height:84px;border-radius:50%;flex:none;padding:3px;background:conic-gradient(var(--accent),var(--lime),var(--hr-blue),var(--accent))}
-.ig-ava span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--hr-sand);border:3px solid #fff;overflow:hidden}
-.ig-ava img{width:82%}
-.ig-stats{display:flex;flex:1;justify-content:space-around;text-align:center}
-.ig-stats b{display:block;font-size:16px}
-.ig-stats small{font-size:12px}
-.ig-bio{padding:12px 16px 0}
-.ig-name{font-weight:700}
-.ig-cat{color:#737373}
-.ig-link{color:#00376b;font-weight:600}
-.ig-btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:12px 16px}
-.ig-btns span{background:#efefef;border-radius:8px;text-align:center;padding:7px 0;font-weight:600}
-.ig-btns span.primary{background:#0095f6;color:#fff}
-.ig-hl{display:flex;gap:14px;padding:6px 16px 12px;overflow-x:auto;scrollbar-width:none}
-.ig-hl::-webkit-scrollbar{display:none}
-.ig-hl div{text-align:center;flex:none;width:64px}
-.ig-hl i{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid #dbdbdb;padding:3px;font-style:normal;font-size:22px}
-.ig-hl i span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%}
-.ig-hl small{display:block;font-size:11px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ig-tabs{display:flex;justify-content:space-around;border-top:1px solid #dbdbdb;padding:8px 0;color:#737373;font-size:16px}
-.ig-tabs span:first-child{color:#111;border-bottom:1.5px solid #111;padding-bottom:6px}
-.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-.tile{aspect-ratio:3/4;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;padding:8px;font-family:"Poppins",sans-serif;font-weight:700;font-size:12px;line-height:1.15;color:var(--hr-navy)}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tile .pin,.tile .type{position:absolute;top:6px;right:6px;font-size:11px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);z-index:2}
-.tile .lbl{position:relative;z-index:1}
-.tile .lbl.on-img{position:absolute;left:6px;right:6px;bottom:6px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6);font-size:11px}
-.notes{display:grid;gap:14px;counter-reset:n}
-.note{display:grid;grid-template-columns:44px 1fr;gap:16px;background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:20px;transition:border-color .3s,transform .4s var(--ease)}
-.note:hover{border-color:var(--lime);transform:translateX(6px)}
-.note::before{counter-increment:n;content:counter(n);width:40px;height:40px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-family:"Poppins",sans-serif;font-weight:700}
-.note h4{font-size:18px;margin-bottom:6px;color:#fff}
-.note p{font-size:15px;margin:0 0 8px}
-.note p:last-child{margin:0}
-.note code{font-family:var(--mono);font-size:13px;background:rgba(255,255,255,.08);padding:2px 6px;border-radius:6px;color:var(--lime)}
-.biobox{font-family:var(--mono);font-size:13px;white-space:pre-line;background:#000;border:1px dashed rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;color:#fff;margin:8px 0}
-.counter{font-family:var(--mono);font-size:12px;color:var(--lime)}
-
-/* Newsletter */
-.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;align-items:stretch;position:relative}
-.flow__step{position:relative;padding:0 10px;text-align:center}
-.flow__step::after{content:"";position:absolute;top:34px;left:60%;right:-40%;height:2px;background:repeating-linear-gradient(90deg,var(--lime) 0 8px,transparent 8px 14px);background-size:28px 2px;animation:dash 1.2s linear infinite}
-.flow__step:last-child::after{display:none}
-@keyframes dash{to{background-position:28px 0}}
-.flow__icon{width:68px;height:68px;margin:0 auto 14px;border-radius:20px;display:grid;place-items:center;font-size:28px;background:var(--ink-2);border:1px solid rgba(255,255,255,.15);position:relative;z-index:1;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
-.flow__step:hover .flow__icon{transform:scale(1.12) rotate(-6deg);border-color:var(--lime)}
-.flow__step h4{font-size:16px;margin-bottom:4px;color:#fff}
-.flow__step p{font-size:13px;margin:0}
-.flow__step .when{font-family:var(--mono);font-size:11px;color:var(--lime)}
-
-/* Outlook */
-.outlook{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.outlook div{border:1.5px dashed rgba(255,255,255,.25);border-radius:16px;padding:18px;text-align:center;transition:all .3s}
-.outlook div:hover{border-color:var(--lime);background:rgba(214,242,106,.06)}
-.outlook b{display:block;font-family:"Poppins",sans-serif;font-size:15px;color:#fff;margin-bottom:6px}
-.outlook small{font-family:var(--mono);font-size:11px;color:var(--lime);text-transform:uppercase}
-
-/* Sources */
-.sources{background:var(--paper);padding:70px 0 90px}
-.sources ol{columns:2;column-gap:40px;font-size:14px;color:#3c3c44;padding-left:22px;margin:24px 0 0}
-.sources li{margin-bottom:10px;break-inside:avoid}
-.sources a{color:var(--accent);word-break:break-word}
-.back-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:50px;padding-top:30px;border-top:1px solid var(--line)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;background:var(--ink);color:#fff;transition:transform .3s var(--ease),background .3s}
-.btn:hover{transform:translateY(-2px);background:var(--accent)}
-.sources .btn{color:#fff}
-.footer{background:var(--ink);color:rgba(255,255,255,.5);font-size:14px}
-.footer .wrap{display:flex;justify-content:space-between;gap:12px;padding:26px 0;flex-wrap:wrap}
-.footer a{text-decoration:none}.footer a:hover{color:#fff}
-
-.ig>*,.seg>*,.story>*,.pos>*,.brand-grid>*,.hero__grid>*,.personas>*{min-width:0}
-/* Reveal */
-.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
-.reveal.is-visible{opacity:1;transform:none}
-
-/* Responsive */
-@media (max-width:1000px){
-  .hero__grid,.brand-grid,.story,.pos,.ig{grid-template-columns:1fr}
-  .hero__logo{order:-1}
-  .hero__logo img{width:min(80%,340px)}
-  .kpis,.seg{grid-template-columns:1fr 1fr}
-  .quotes{grid-template-columns:1fr 1fr}
-  .phone-wrap{position:relative;top:0}
-  .outlook{grid-template-columns:repeat(3,1fr)}
-}
-@media (max-width:760px){
-  :root{--wrap:min(1180px, 100% - 32px)}
-  body{font-size:16px}
-  .nav__links li:not(:last-child){display:none}
-  .hero{padding-top:120px}
-  .meta{grid-template-columns:1fr 1fr}
-  .art,.personas,.side,.msgs,.products,.comm,.seg{grid-template-columns:1fr}
-  .palette{grid-template-columns:1fr 1fr}
-  .quotes{grid-template-columns:1fr}
-  .stage{grid-template-columns:1fr;gap:8px}
-  .stage:nth-child(n) .stage__bar{margin-right:0}
-  .stage__body{grid-template-columns:1fr}
-  .flow{grid-template-columns:1fr;gap:18px}
-  .flow__step{display:grid;grid-template-columns:68px 1fr;gap:14px;text-align:left;align-items:center}
-  .flow__icon{margin:0}
-  .flow__step::after{display:none}
-  .outlook{grid-template-columns:1fr 1fr}
-  .sources ol{columns:1}
-  .screen{height:620px}
-  .axis--y{display:none}
-  .persona .tagline{position:static;display:block;transform:rotate(-2deg);margin-bottom:10px}
-  .tbl thead{display:none}
-  .tbl tr{display:block;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-  .tbl td{display:block;border:0;padding:3px 0}
-  .tbl td:first-child{font-size:17px;color:#fff}
-  .tbl .meter{max-width:220px}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none}
-  .stage__bar{transform:none;opacity:1}
-}
-
-/* ---------- Neu: Hero-Hund, Packaging, Ads ---------- */
-.hero__dog{position:relative;display:grid;place-items:center}
-.hero__dogimg{width:min(100%,460px);height:auto;filter:drop-shadow(0 24px 30px rgba(35,40,60,.18))}
-.fly{position:absolute;filter:drop-shadow(0 10px 12px rgba(35,40,60,.22));animation:fly 6s ease-in-out infinite;pointer-events:none}
-@keyframes fly{50%{transform:translateY(-14px) rotate(var(--r2,12deg))}}
-.f1{width:78px;left:4%;top:8%;transform:rotate(-18deg);--r2:-6deg}
-.f2{width:84px;right:2%;top:16%;transform:rotate(14deg);animation-delay:-2s}
-.f3{width:62px;left:10%;bottom:14%;transform:rotate(26deg);animation-delay:-4s;--r2:38deg}
-.f4{width:70px;right:8%;bottom:6%;transform:rotate(-10deg);animation-delay:-1s}
-.pouches{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:end;padding:30px 4% 10px;background:radial-gradient(80% 90% at 50% 55%,#fff 0%,var(--hr-sand) 100%);border-radius:var(--radius)}
-.pouches figure{margin:0;text-align:center}
-.pouches figure img{width:100%;max-width:300px;filter:drop-shadow(0 26px 26px rgba(35,40,60,.2));transition:transform .5s var(--ease)}
-.pouches figure:hover img{transform:translateY(-8px) rotate(-1.5deg)}
-.pouches .mid img{max-width:340px}
-.pouches .fly{max-width:none}
-.pouches figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#6f6a5c;margin-top:12px}
-.p1{width:70px;left:2%;top:10%}.p2{width:80px;right:3%;top:40%;animation-delay:-3s}.p3{width:56px;left:34%;top:2%;animation-delay:-1.5s}
-.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.reason{background:var(--hr-navy);color:#fff;border-radius:18px;padding:22px}
-.reason__who{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--hr-blue);color:var(--hr-navy);padding:4px 10px;border-radius:999px;margin-bottom:12px;font-weight:700}
-.reason h3{font-size:18px;margin-bottom:6px}
-.reason p{font-size:14.5px;color:#d4d6df;margin:0}
-.section--ad{background:#fff}
-.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.ad{margin:0}
-.ad__btn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;border-radius:22px;overflow:hidden;box-shadow:0 0 0 7px var(--hr-navy),0 24px 50px rgba(0,0,0,.16);transition:transform .45s var(--ease)}
-.ad__btn:hover{transform:translateY(-8px) rotate(-1deg)}
-.ad__btn img{width:100%;aspect-ratio:9/16;object-fit:cover}
-.ad figcaption{margin-top:22px}
-.ad .tag{display:inline-block;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:var(--hr-blue);color:var(--hr-navy);padding:5px 11px;border-radius:999px;font-weight:700}
-.ad .tag i{font-style:normal;opacity:.6;margin-right:6px}
-.ad h4{font-size:18px;margin:10px 0 6px}
-.ad p{font-size:15px;color:#3c3c44;margin:0}
-.ad p b{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);display:block;margin-bottom:2px}
-.ad .cta-l{margin-top:8px;font-size:13px;color:var(--muted)}
-.swipe{display:none;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:-8px 0 12px}
-.outlook{grid-template-columns:repeat(4,1fr)}
-.lbx{position:fixed;inset:0;z-index:100;background:rgba(10,8,18,.9);display:none;place-items:center;padding:24px}
-.lbx.is-open{display:grid}
-.lbx img{max-width:min(100%,520px);max-height:90vh;border-radius:14px}
-.lbx button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:26px;cursor:pointer}
-@media (max-width:1000px){.reasons{grid-template-columns:1fr 1fr}.hero__dog{order:-1}.hero__dogimg{width:min(70%,320px)}}
-@media (max-width:760px){
-  .reasons{grid-template-columns:1fr}
-  .pouches{gap:8px;padding:20px 8px 8px}.pouches figcaption{font-size:10px}
-  .f1,.f2{width:44px}.f3,.f4{width:36px}.p1,.p2{width:34px}.p3{width:28px;top:-2%}
-  .ads{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 16px 18px;margin:0 -16px;scrollbar-width:none}
-  .ads::-webkit-scrollbar{display:none}.ad{flex:0 0 74%;scroll-snap-align:center}.ad__btn:hover{transform:none}.swipe{display:block}
-  .outlook{grid-template-columns:1fr 1fr}
-}
-@media (prefers-reduced-motion:reduce){.fly{animation:none}}
-.product__img{display:block;height:150px;width:auto;margin:6px 0 14px;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
-.product:hover .product__img{transform:rotate(-4deg) translateY(-4px)}
-.product--box{grid-column:1/-1;background:var(--hr-navy);color:#fff;padding:24px 26px}
-.product--box h4{color:#fff}.product--box p{color:rgba(255,255,255,.78);max-width:62ch}
-.product--box .tag{background:var(--lime);color:var(--hr-navy)}
-.outlook__intro{color:rgba(255,255,255,.72);font-size:17px;max-width:60ch;margin:-6px 0 26px}
-.outlook{list-style:none;padding:0;margin:0;grid-template-columns:repeat(4,1fr)}
-.outlook li{position:relative;border:1.5px dashed rgba(255,255,255,.22);border-radius:16px;padding:20px 18px 18px;text-align:left;background:rgba(255,255,255,.02)}
-.outlook li.is-wip{border-style:solid;border-color:rgba(214,242,106,.45);background:rgba(214,242,106,.05)}
-.outlook .st{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;margin-bottom:14px}
-.outlook .is-wip .st{color:var(--hr-navy);background:var(--lime);border-color:var(--lime)}
-.outlook .is-wip .st::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--hr-navy);animation:wip 1.6s ease-in-out infinite}
-@keyframes wip{50%{opacity:.25}}
-.outlook b{display:block;font-family:"Poppins",sans-serif;font-size:17px;color:#fff;margin-bottom:6px}
-.outlook li p{margin:0;font-size:14px;line-height:1.45;color:rgba(255,255,255,.66)}
-@media (max-width:760px){.products{grid-template-columns:1fr 1fr 1fr;gap:10px}.product{padding:18px 12px 14px}.product__img{height:96px}.product h4{font-size:17px}.product p{font-size:12px}.product .tag{right:8px;top:8px}.product--box{padding:20px}.product--box p{font-size:14px}.outlook{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.outlook .is-wip .st::before{animation:none}}
-</style>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="projekt.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>happy rami – Packaging &amp; Marketingkonzept | Nikol Leer</title>
+<meta name="description" content="happy rami: fiktive Premium-Hundesnack-Marke. Packaging, Social Ad mit A/B/C-Test und ein datenbasiertes Marketingkonzept mit Personas, Funnel und Instagram-Profil. Ein Projekt von Nikol Leer." data-en="happy rami: fictional premium dog treat brand. Packaging, a social ad with an A/B/C test and a data-based marketing concept with personas, funnel and Instagram profile. A project by Nikol Leer.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="happy rami – Packaging &amp; Marketingkonzept | Nikol Leer">
+<meta property="og:description" content="happy rami: fiktive Premium-Hundesnack-Marke. Packaging, Social Ad mit A/B/C-Test und ein datenbasiertes Marketingkonzept mit Personas, Funnel und Instagram-Profil. Ein Projekt von Nikol Leer.">
+<meta property="og:url" content="https://nikolleer.github.io/Nikolleer/happy-rami.html">
+<meta property="og:image" content="https://nikolleer.github.io/Nikolleer/assets/img/og.jpg">
+<meta name="theme-color" content="#F4EFE7">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/p/hr-tuete-pferd-430.avif 430w, assets/img/p/hr-tuete-pferd-852.avif 852w" imagesizes="calc(min(92vw, 1020px) * 0.270)" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/project.css">
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/fx.js" defer></script>
+<script src="assets/js/scene.js" defer></script>
+<script src="assets/js/project.js" defer></script>
 </head>
-<body>
+<body class="p-rami">
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
 <header class="nav">
-  <div class="nav__inner">
-    <a href="index.html" class="logo" aria-label="Nikol Leer – Startseite">Nikol <em>Leer</em></a>
-    <ul class="nav__links">
-      <li><a href="#packaging">Packaging</a></li>
-      <li><a href="#marketing">Marketing</a></li>
-      <li><a href="index.html#arbeiten" class="back">← Alle Projekte</a></li>
-    </ul>
+  <div class="wrap nav__in">
+    <a class="nav__mark" href="index.html">Nikol Leer</a>
+    <nav class="nav__links" aria-label="Hauptnavigation" data-label-en="Main navigation">
+      <a href="index.html#arbeiten"><span lang="de">Arbeiten</span><span lang="en">Work</span></a>
+      <a href="index.html#ueber"><span lang="de">Über mich</span><span lang="en">About</span></a>
+      <a href="index.html#werdegang"><span lang="de">Werdegang</span><span lang="en">Experience</span></a>
+      <a href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Sprache" data-label-en="Language">
+        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--warm btn--sm nav__cv" href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" type="application/pdf">
+        <span lang="de">Lebenslauf</span><span lang="en">CV</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v9M4.5 7.5 8 11l3.5-3.5M3 14h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
   </div>
 </header>
 
-<main>
-
-<!-- ===== HERO ===== -->
-<section class="hero">
-  <div class="wrap hero__grid">
-    <div class="reveal">
-      <div class="hero__tag"><span class="chip chip--fill">Fiktive Marke</span><span class="chip">Packaging</span><span class="chip">Social Ads</span><span class="chip">Marketingkonzept</span></div>
-      <h1>happy rami</h1>
-      <p class="hero__lead">Eine fiktive Premium-Hundesnack-Marke: drei Sorten Packaging, eine Social-Ad mit A/B/C-Test und das Marketingkonzept dahinter. Mit einem echten Hund als Inspiration: meinem Rami.</p>
-      <dl class="meta">
-        <div><dt>Projekt</dt><dd>Fiktive D2C-Marke</dd></div>
-        <div><dt>Meine Rolle</dt><dd>Packaging, Ad-Design, Konzept</dd></div>
-        <div><dt>Claim</dt><dd>Share the happy.</dd></div>
-      </dl>
+<main id="inhalt">
+  <section class="phero" id="top" aria-labelledby="t-title">
+    <div class="wrap phero__in">
+      <a class="crumb" href="index.html#arbeiten"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+      <ul class="chips"><li><span lang="de">Fiktive Marke</span><span lang="en">Fictional brand</span></li><li>Packaging</li><li>Social Ads</li><li><span lang="de">Marketingkonzept</span><span lang="en">Marketing concept</span></li></ul>
+      <h1 class="phero__title" id="t-title"><span>happy</span><span class="acc">rami</span></h1>
+      <div class="phero__row">
+        <p class="phero__lead"><span lang="de">Eine fiktive Premium-Hundesnack-Marke: drei Sorten Packaging, eine Social-Ad mit A/B/C-Test und das Marketingkonzept dahinter. Mit einem echten Hund als Inspiration: meinem Rami.</span><span lang="en">A fictional premium dog treat brand: packaging for three flavours, a social ad with an A/B/C test and the marketing concept behind it. Inspired by a real dog: my Rami.</span></p>
+        <dl class="pfacts"><div><dt><span lang="de">Projekt</span><span lang="en">Project</span></dt><dd><span lang="de">Fiktive D2C-Marke</span><span lang="en">Fictional D2C brand</span></dd></div><div><dt><span lang="de">Meine Rolle</span><span lang="en">My role</span></dt><dd><span lang="de">Packaging, Ad-Design, Konzept</span><span lang="en">Packaging, ad design, concept</span></dd></div><div><dt>Claim</dt><dd>Share the happy.</dd></div></dl>
+      </div>
     </div>
-    <div class="hero__dog reveal" style="--d:.15s">
-      <img class="hero__dogimg" src="hr-hund.webp" width="1100" height="1008" alt="Fröhlicher Cocker-Spaniel-Welpe mit fliegenden Ohren">
-      <img class="fly f1" src="hr-snack1.webp" alt="" aria-hidden="true"><img class="fly f2" src="hr-snack2.webp" alt="" aria-hidden="true"><img class="fly f3" src="hr-snack1.webp" alt="" aria-hidden="true"><img class="fly f4" src="hr-snack2.webp" alt="" aria-hidden="true">
+    <div class="wrap">
+      <figure class="cover vt-rami" role="img" aria-label="happy rami: drei Verpackungen mit Hundeillustrationen" data-label-en="happy rami: three pouches with dog illustrations"><span class="scene st-rami" aria-hidden="true"><span class="scene__set"><span class="ly ly--cut l1"><picture><source type="image/avif" srcset="assets/img/p/hr-tuete-rind-430.avif 430w, assets/img/p/hr-tuete-rind-852.avif 852w" sizes="calc(min(92vw, 1020px) * 0.250)"><img src="hr-tuete-rind.webp" width="852" height="1400" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--cut l2"><picture><source type="image/avif" srcset="assets/img/p/hr-tuete-huhn-430.avif 430w, assets/img/p/hr-tuete-huhn-852.avif 852w" sizes="calc(min(92vw, 1020px) * 0.250)"><img src="hr-tuete-huhn.webp" width="852" height="1400" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--cut l3"><picture><source type="image/avif" srcset="assets/img/p/hr-tuete-pferd-430.avif 430w, assets/img/p/hr-tuete-pferd-852.avif 852w" sizes="calc(min(92vw, 1020px) * 0.270)"><img src="hr-tuete-pferd.webp" width="852" height="1400" alt="" decoding="async" fetchpriority="high"></picture></span><span class="ly ly--cut l4 ly--float"><picture><source type="image/avif" srcset="assets/img/p/hr-snack1-200.avif 200w" sizes="calc(min(92vw, 1020px) * 0.090)"><img src="hr-snack1.webp" width="328" height="333" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--cut l5 ly--float f2"><picture><source type="image/avif" srcset="assets/img/p/hr-snack2-200.avif 200w" sizes="calc(min(92vw, 1020px) * 0.100)"><img src="hr-snack2.webp" width="327" height="227" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--cut l6 ly--float f3"><picture><source type="image/avif" srcset="assets/img/p/hr-snack1-200.avif 200w" sizes="calc(min(92vw, 1020px) * 0.070)"><img src="hr-snack1.webp" width="328" height="333" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--cut l7 ly--float f4"><picture><source type="image/avif" srcset="assets/img/p/hr-snack2-200.avif 200w" sizes="calc(min(92vw, 1020px) * 0.090)"><img src="hr-snack2.webp" width="327" height="227" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--cut l8 ly--float f5"><picture><source type="image/avif" srcset="assets/img/p/hr-snack1-200.avif 200w" sizes="calc(min(92vw, 1020px) * 0.060)"><img src="hr-snack1.webp" width="328" height="333" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span></span></span></figure>
+      <nav class="toc" aria-label="Kapitel" data-label-en="Chapters"><a href="#packaging"><i>01</i>Packaging</a><a href="#ad"><i>02</i>Social Ad</a><a href="#story"><i>03</i>Story</a><a href="#markt"><i>04</i><span lang="de">Markt</span><span lang="en">Market</span></a><a href="#zielgruppe"><i>05</i><span lang="de">Zielgruppe</span><span lang="en">Audience</span></a><a href="#positionierung"><i>06</i><span lang="de">Positionierung</span><span lang="en">Positioning</span></a><a href="#funnel"><i>07</i>Funnel</a><a href="#community"><i>08</i>Community</a><a href="#instagram"><i>09</i>Instagram</a><a href="#newsletter"><i>10</i>Newsletter</a><a href="#ausblick"><i>11</i><span lang="de">Ausblick</span><span lang="en">Outlook</span></a></nav>
     </div>
-  </div>
-  <nav class="wrap toc" aria-label="Inhalt">
-    <a href="#packaging">01 Packaging</a><a href="#ad">02 Social Ad</a><a href="#story">03 Story</a><a href="#markt">04 Markt</a><a href="#zielgruppe">05 Zielgruppe</a><a href="#positionierung">06 Positionierung</a><a href="#funnel">07 Funnel</a><a href="#community">08 Community</a><a href="#instagram">09 Instagram</a><a href="#newsletter">10 Newsletter</a><a href="#ausblick">11 Ausblick</a>
-  </nav>
+    <span data-nav-sentinel aria-hidden="true"></span>
+  </section>
+<section class="ch" id="packaging" aria-labelledby="h-packaging">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">01 · Packaging</p><h2 class="ch__title" id="h-packaging"><span lang="de">Drei Sorten, eine Familie.</span><span lang="en">Three flavours, one family.</span></h2><p class="ch__intro"><span lang="de">Für happy rami habe ich drei Verpackungen gestaltet. Jede Sorte hat ihre eigene Farbe, Aufbau und Illustrationen bleiben gleich. So erkennt man die Marke sofort und findet trotzdem schnell die richtige Sorte.</span><span lang="en">For happy rami I designed three pouches. Each flavour has its own colour, while layout and illustrations stay the same. That way the brand is recognisable instantly and the right flavour is still quick to find.</span></p></header>
+<div class="stack">
+<div class="figs figs--3">
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="hr-tuete-rind.webp"><picture><source type="image/avif" srcset="assets/img/p/hr-tuete-rind-852.avif"><img src="hr-tuete-rind.webp" width="852" height="1400" alt="happy rami Verpackung Rind in Blush" data-alt-en="happy rami pouch, beef, in blush" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Rind · Blush</span><span lang="en">Beef · blush</span></figcaption></figure>
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="hr-tuete-pferd.webp"><picture><source type="image/avif" srcset="assets/img/p/hr-tuete-pferd-852.avif"><img src="hr-tuete-pferd.webp" width="852" height="1400" alt="happy rami Verpackung Pferd in Blau" data-alt-en="happy rami pouch, horse, in blue" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Pferd · Blau</span><span lang="en">Horse · blue</span></figcaption></figure>
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="hr-tuete-huhn.webp"><picture><source type="image/avif" srcset="assets/img/p/hr-tuete-huhn-852.avif"><img src="hr-tuete-huhn.webp" width="852" height="1400" alt="happy rami Verpackung Huhn in Salbeigrün" data-alt-en="happy rami pouch, chicken, in sage green" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Huhn · Salbei</span><span lang="en">Chicken · sage</span></figcaption></figure>
+</div>
+<div class="reasons">
+  <div class="reason" data-reveal><span class="reason__who"><span lang="de">Grafik</span><span lang="en">Graphic</span></span><h3><span lang="de">Farbe statt Text</span><span lang="en">Colour instead of text</span></h3><p><span lang="de">Blush, Salbei und Blau unterscheiden die Sorten auf einen Blick. Gedeckte Pastelltöne wirken hochwertig statt grell.</span><span lang="en">Blush, sage and blue tell the flavours apart at a glance. Muted pastels feel premium rather than loud.</span></p></div>
+  <div class="reason" data-reveal><span class="reason__who">Illustration</span><h3><span lang="de">Rami &amp; Co.</span><span lang="en">Rami &amp; co.</span></h3><p><span lang="de">Gezeichnete Hunde machen die Marke sympathisch. Echte Snack-Fotos daneben zeigen, was drin ist.</span><span lang="en">Drawn dogs make the brand likeable. Real snack photos next to them show what's inside.</span></p></div>
+  <div class="reason" data-reveal><span class="reason__who">Info</span><h3><span lang="de">Alles Wichtige unten</span><span lang="en">Everything important at the bottom</span></h3><p><span lang="de">„96 % Pferd“ im Störer, darunter klar gegliedert: ohne Getreide, ohne Zucker, Futterempfehlung, ab 12 Wochen.</span><span lang="en">“96 % horse” in the badge, clearly structured below: grain-free, sugar-free, feeding guide, from 12 weeks.</span></p></div>
+  <div class="reason" data-reveal><span class="reason__who">Marketing</span><h3><span lang="de">Vertrauen schaffen</span><span lang="en">Building trust</span></h3><p><span lang="de">Für Hundehalter zählen Zutaten. Deshalb stehen die Kaufargumente direkt auf der Vorderseite, nicht versteckt auf der Rückseite.</span><span lang="en">For dog owners, ingredients matter. That's why the reasons to buy are right on the front, not hidden on the back.</span></p></div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- ===== 01 PACKAGING ===== -->
-<section class="section" id="packaging">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">01 — PACKAGING</span>
-      <h2 class="sec-title">Drei Sorten, eine Familie<span class="hl">.</span></h2>
-      <p class="sec-intro">Für happy rami habe ich drei Verpackungen gestaltet. Jede Sorte hat ihre eigene Farbe, Aufbau und Illustrationen bleiben gleich. So erkennt man die Marke sofort und findet trotzdem schnell die richtige Sorte.</p>
-    </div>
-    <div class="pouches reveal">
-      <figure><img src="hr-tuete-rind.webp" width="852" height="1400" alt="happy rami Verpackung Rind in Blush" loading="lazy"><figcaption>Rind · Blush</figcaption></figure>
-      <figure class="mid"><img src="hr-tuete-pferd.webp" width="852" height="1400" alt="happy rami Verpackung Pferd in Blau" loading="lazy"><figcaption>Pferd · Blau</figcaption></figure>
-      <figure><img src="hr-tuete-huhn.webp" width="852" height="1400" alt="happy rami Verpackung Huhn in Salbeigrün" loading="lazy"><figcaption>Huhn · Salbei</figcaption></figure>
-      <img class="fly p1" src="hr-snack1.webp" alt="" aria-hidden="true"><img class="fly p2" src="hr-snack2.webp" alt="" aria-hidden="true"><img class="fly p3" src="hr-snack1.webp" alt="" aria-hidden="true">
-    </div>
-    <div class="reasons hr-reasons">
-      <div class="reason reveal"><span class="reason__who">Grafik</span><h3>Farbe statt Text</h3><p>Blush, Salbei und Blau unterscheiden die Sorten auf einen Blick. Gedeckte Pastelltöne wirken hochwertig statt grell.</p></div>
-      <div class="reason reveal" style="--d:.08s"><span class="reason__who">Illustration</span><h3>Rami &amp; Co.</h3><p>Gezeichnete Hunde machen die Marke sympathisch. Echte Snack-Fotos daneben zeigen, was drin ist.</p></div>
-      <div class="reason reveal" style="--d:.16s"><span class="reason__who">Info</span><h3>Alles Wichtige unten</h3><p>„96 % Pferd“ im Störer, darunter klar gegliedert: ohne Getreide, ohne Zucker, Futterempfehlung, ab 12 Wochen.</p></div>
-      <div class="reason reveal" style="--d:.24s"><span class="reason__who">Marketing</span><h3>Vertrauen schaffen</h3><p>Für Hundehalter zählen Zutaten. Deshalb stehen die Kaufargumente direkt auf der Vorderseite, nicht versteckt auf der Rückseite.</p></div>
-    </div>
+<section class="ch" id="ad" aria-labelledby="h-ad">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">02 · <span lang="de">Social Ad &amp; A/B/C-Test</span><span lang="en">Social ad &amp; A/B/C test</span></p><h2 class="ch__title" id="h-ad"><span lang="de">Gleiches Bild, drei Botschaften.</span><span lang="en">Same image, three messages.</span></h2><p class="ch__intro"><span lang="de">Die Story-Ad zeigt alle drei Sorten, fliegende Snacks und einen klaren Button. Für den Test bleibt das Design gleich, nur Headline und Call to Action ändern sich. So zeigt sich, welcher Grund zum Kauf am stärksten wirkt.</span><span lang="en">The story ad shows all three flavours, flying snacks and a clear button. For the test, the design stays the same; only headline and call to action change. That shows which reason to buy works best.</span></p></header>
+<div class="stack">
+<div>
+  <p class="swipe" aria-hidden="true"><span lang="de">← wischen →</span><span lang="en">← swipe →</span></p>
+  <div class="ads">
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="hr-ad-a.webp"><picture><source type="image/avif" srcset="assets/img/p/hr-ad-a-720.avif"><img src="hr-ad-a.webp" width="720" height="1280" alt="happy rami Story-Ad Variante A: Echte Zutaten. Keine Kompromisse. Nur Freude in jeder Tüte." data-alt-en="happy rami story ad, variant A (German): Real ingredients. No compromises. Just joy in every pouch." loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>A</i><span lang="de">Qualität</span><span lang="en">Quality</span></span><h3><span lang="de">„Echte Zutaten. Keine Kompromisse. Nur Freude in jeder Tüte.“</span><span lang="en">“Real ingredients. No compromises. Just joy in every pouch.”</span></h3><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Wer seinem Hund etwas Gutes tun will, achtet auf Zutaten. Das Qualitätsversprechen gibt Sicherheit.</span><span lang="en">Anyone who wants to treat their dog well looks at the ingredients. The promise of quality gives reassurance.</span></p><span class="ad__meta"><span lang="de">CTA: Jetzt schnuppern &amp; bestellen</span><span lang="en">CTA: Sniff it out &amp; order now</span></span></figcaption></figure>
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="hr-ad-b.webp"><picture><source type="image/avif" srcset="assets/img/p/hr-ad-b-720.avif"><img src="hr-ad-b.webp" width="720" height="1280" alt="happy rami Story-Ad Variante B: Rami ist happy. Kira ist happy. Dein Hund gleich auch." data-alt-en="happy rami story ad, variant B (German): Rami is happy. Kira is happy. Your dog will be too." loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>B</i><span lang="de">Emotion</span><span lang="en">Emotion</span></span><h3><span lang="de">„Rami ist happy. Kira ist happy. Dein Hund gleich auch.“</span><span lang="en">“Rami is happy. Kira is happy. Your dog will be too.”</span></h3><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Die Geschichte von Rami und Kira schafft Nähe. Wer sich wiedererkennt, klickt aus Gefühl.</span><span lang="en">The story of Rami and Kira creates closeness. Whoever recognises themselves clicks out of feeling.</span></p><span class="ad__meta"><span lang="de">CTA: Happy Box entdecken</span><span lang="en">CTA: Discover the Happy Box</span></span></figcaption></figure>
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="hr-ad-c.webp"><picture><source type="image/avif" srcset="assets/img/p/hr-ad-c-720.avif"><img src="hr-ad-c.webp" width="720" height="1280" alt="happy rami Story-Ad Variante C: 96 % Pferd. 0 % Getreide. 0 % Zucker." data-alt-en="happy rami story ad, variant C (German): 96 % horse. 0 % grain. 0 % sugar." loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>C</i><span lang="de">Fakten</span><span lang="en">Facts</span></span><h3><span lang="de">„96 % Pferd. 0 % Getreide. 0 % Zucker.“</span><span lang="en">“96 % horse. 0 % grain. 0 % sugar.”</span></h3><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Zahlen wirken sofort glaubwürdig und beantworten die wichtigste Frage: Was ist drin?</span><span lang="en">Numbers feel credible straight away and answer the most important question: what's inside?</span></p><span class="ad__meta"><span lang="de">CTA: Jetzt probieren</span><span lang="en">CTA: Try it now</span></span></figcaption></figure>
   </div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- ===== 02 SOCIAL AD ===== -->
-<section class="section section--ad" id="ad">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">02 — SOCIAL AD &amp; A/B/C-TEST</span>
-      <h2 class="sec-title">Gleiches Bild, drei Botschaften<span class="hl">.</span></h2>
-      <p class="sec-intro">Die Story-Ad zeigt alle drei Sorten, fliegende Snacks und einen klaren Button. Für den Test bleibt das Design gleich, nur Headline und Call to Action ändern sich. So zeigt sich, welcher Grund zum Kauf am stärksten wirkt.</p>
-    </div>
-    <p class="swipe" aria-hidden="true">← wischen →</p>
-    <div class="ads">
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="hr-ad-a.webp" aria-label="Variante A vergrößern"><img src="hr-ad-a.webp" width="720" height="1280" alt="happy rami Story-Ad Variante A: Echte Zutaten. Keine Kompromisse. Nur Freude in jeder Tüte." loading="lazy"></button>
-          <figcaption><span class="tag"><i>A</i>Qualität</span><h4>„Echte Zutaten. Keine Kompromisse. Nur Freude in jeder Tüte.“</h4><p><b>Hypothese</b>Wer seinem Hund etwas Gutes tun will, achtet auf Zutaten. Das Qualitätsversprechen gibt Sicherheit.</p><p class="cta-l">CTA: Jetzt schnuppern &amp; bestellen</p></figcaption></figure>
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="hr-ad-b.webp" aria-label="Variante B vergrößern"><img src="hr-ad-b.webp" width="720" height="1280" alt="happy rami Story-Ad Variante B: Rami ist happy. Kira ist happy. Dein Hund gleich auch." loading="lazy"></button>
-          <figcaption><span class="tag"><i>B</i>Emotion</span><h4>„Rami ist happy. Kira ist happy. Dein Hund gleich auch.“</h4><p><b>Hypothese</b>Die Geschichte von Rami und Kira schafft Nähe. Wer sich wiedererkennt, klickt aus Gefühl.</p><p class="cta-l">CTA: Happy Box entdecken</p></figcaption></figure>
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="hr-ad-c.webp" aria-label="Variante C vergrößern"><img src="hr-ad-c.webp" width="720" height="1280" alt="happy rami Story-Ad Variante C: 96 % Pferd. 0 % Getreide. 0 % Zucker." loading="lazy"></button>
-          <figcaption><span class="tag"><i>C</i>Fakten</span><h4>„96 % Pferd. 0 % Getreide. 0 % Zucker.“</h4><p><b>Hypothese</b>Zahlen wirken sofort glaubwürdig und beantworten die wichtigste Frage: Was ist drin?</p><p class="cta-l">CTA: Jetzt probieren</p></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ===== MARKETING BLUEPRINT ===== -->
 <div class="bp" id="marketing">
-
-  <div class="wrap bp-intro reveal">
-    <span class="bp-label">// Marketing-Blueprint</span>
-    <h2>Vom Logo zur <span class="outline">Strategie</span><span style="color:var(--lime)">.</span></h2>
-    <p class="sec-intro" style="max-width:680px;margin-top:18px">Hinter Verpackung und Anzeige steht ein Marketingkonzept: datenbasiert, mit klaren Entscheidungen und dem Warum dahinter.</p>
+  <div class="wrap">
+    <div class="bp__in" data-reveal>
+      <p class="bp__label">// Marketing-Blueprint</p>
+      <h2 class="bp__title"><span lang="de">Vom Logo zur <em>Strategie</em>.</span><span lang="en">From logo to <em>strategy</em>.</span></h2>
+      <p><span lang="de">Hinter Verpackung und Anzeige steht ein Marketingkonzept: datenbasiert, mit klaren Entscheidungen und dem Warum dahinter.</span><span lang="en">Behind the packaging and the ad sits a marketing concept: data-based, with clear decisions and the why behind them.</span></p>
+    </div>
   </div>
-
-  <!-- 02 STORY -->
-  <section class="section" id="story">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">03 — MARKENGESCHICHTE</span>
-        <h2 class="sec-title">Ein Cocker, eine Möpsin &amp; ein Rivale<span class="hl">.</span></h2>
-      </div>
-      <div class="story">
-        <div class="story__text reveal">
-          <p class="big">Das ist Rami. Cocker Spaniel, Herzensbrecher, Snack-Experte.</p>
-          <p>Rami hat eine Schwäche: Kira, die kleine Möpsin aus der Nachbarschaft.</p>
-          <p>Das Problem: Er war nicht der Einzige. <em>Ray, der Husky</em> – groß, stark, eisblaue Augen, die ganze Straße drehte sich nach ihm um. Gegen so einen hat ein Cocker Spaniel eigentlich keine Chance.</p>
-          <p><em>Eigentlich.</em></p>
-          <p>Denn Rami hatte einen Plan: Wer Herzen erobern will, braucht die besten Snacks der Straße. Also haben wir sie gemacht – mit echten Zutaten, ohne Kompromisse und so schön verpackt, dass man sie am liebsten sofort verschenkt.</p>
-          <p>Rami kam mit Snacks. Kira wurde happy. Und Ray stand zum ersten Mal im Schatten.</p>
-          <p>Aber Rami ist kein Egoist. Er hat Ray eine Tüte abgegeben – und von da an war die ganze Nachbarschaft happy. Kira sowieso. Und alle anderen Hündinnen der Straße auch.</p>
-          <p class="big">Ein Snack macht einen Hund happy. Geteilt macht er alle happy. <em>Share the happy.</em></p>
-          <span class="rip" aria-label="Rest in Peace, Ray"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.8 0 6 3.8 4.5 7.3C19.5 16.4 12 21 12 21z"/></svg>Rest in Peace, Ray</span>
-          <span class="memory">In liebevoller Erinnerung an Ray. Der stärkste Rivale, den Rami je hatte.</span>
-        </div>
-        <div class="reveal" style="--d:.1s">
-          <div class="cast">
-            <div class="cast__item"><span class="cast__dot" style="background:var(--hr-pouch)">R</span><div><b>Rami</b><small>Cocker Spaniel · der Held &amp; das Gesicht der Marke</small></div></div>
-            <div class="cast__item"><span class="cast__dot" style="background:var(--hr-blush)">K</span><div><b>Kira</b><small>Möpsin · die Angebetete</small></div></div>
-            <div class="cast__item"><span class="cast__dot" style="background:var(--hr-blue)">R</span><div><b>Ray</b><small>Husky · der stärkste Rivale</small></div></div>
-            <div class="cast__item"><span class="cast__dot" style="background:var(--hr-sage)">♥</span><div><b>Die Nachbarschaft</b><small>alle, die am Ende happy sind</small></div></div>
-          </div>
-          <div class="why"><b>Warum eine Story?</b><p>Ich habe mich bewusst für eine Geschichte mit echten Hunden entschieden. Die Zielgruppe ist digital, aber vorsichtig – echte Charaktere wirken glaubwürdiger als Werbeversprechen, und das Produkt ist in der Story nicht Deko, sondern die Lösung.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 MARKT -->
-  <section class="section" id="markt">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">04 — MARKT &amp; FAKTEN</span>
-        <h2 class="sec-title">Die Zahlen dahinter<span class="hl">.</span></h2>
-        <p class="sec-intro">Bevor ich Maßnahmen plane, prüfe ich, ob der Markt da ist – und wo die Zielgruppe wirklich unterwegs ist.</p>
-      </div>
-      <div class="kpis reveal">
-        <div class="kpi"><b><span data-count="768">768</span><span class="unit">Mio. €</span></b><small>Umsatz mit Hundesnacks in Deutschland 2025, +2,1 % zum Vorjahr<sup class="src"><a href="#q1">[1]</a></sup></small></div>
-        <div class="kpi"><b><span data-count="10" data-dec="1">10,0</span><span class="unit">Mio.</span></b><small>Hunde leben in deutschen Haushalten<sup class="src"><a href="#q2">[2]</a></sup></small></div>
-        <div class="kpi"><b><span data-count="1.5" data-dec="1">1,5</span><span class="unit">Mrd. €</span></b><small>Online-Umsatz mit Heimtierbedarf 2025 – gut 1,5 Mrd. €<sup class="src"><a href="#q3">[3]</a></sup></small></div>
-        <div class="kpi"><b><span data-count="75">75</span><span class="unit">%</span></b><small>der Gen-Z-Hundehalter*innen haben manchmal ein schlechtes Gewissen, ihrem Hund nicht genug zu bieten (Gen X: ca. 39 %)<sup class="src"><a href="#q4">[4]</a></sup></small></div>
-      </div>
-      <div class="dim reveal">
-        <div class="tbl-wrap">
-          <table class="tbl">
-            <caption>Wie lange lebt ein Post? – Plattform-Vergleich</caption>
-            <thead><tr><th>Plattform</th><th>Kennzahl</th><th>Visualisierung</th><th>Meine Konsequenz</th></tr></thead>
-            <tbody>
-              <tr><td><b>TikTok</b></td><td>96 % der Impressionen in den ersten 10 Tagen<sup class="src"><a href="#q7">[7]</a></sup></td><td><div class="meter"><i style="--w:96%"></i></div></td><td>Hohe Frequenz, schnelle Serien-Folgen</td></tr>
-              <tr><td><b>Instagram</b></td><td>65 % der Impressionen innerhalb von 3 Tagen<sup class="src"><a href="#q7">[7]</a></sup></td><td><div class="meter"><i style="--w:65%"></i></div></td><td>Community &amp; Vertrauen, Karussells zum Speichern</td></tr>
-              <tr><td><b>Pinterest</b></td><td>Halbwertszeit eines Pins: ca. 4 Monate<sup class="src"><a href="#q7">[7]</a></sup></td><td><div class="meter lime"><i style="--w:100%"></i></div></td><td>Evergreen-Content &amp; Geschenkideen mit Keywords</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <div class="why reveal"><b>Meine Schlussfolgerung</b><p>Hundesnacks wachsen, online wird gekauft, und die junge Zielgruppe ist emotional ansprechbar. Gleichzeitig muss ein Premium-Preis durch sichtbaren Mehrwert untermauert werden<sup class="src"><a href="#q6">[6]</a></sup> – deshalb setze ich auf Transparenz bei Zutaten und auf Emotion durch die Story.</p></div>
-    </div>
-  </section>
-
-  <!-- 04 ZIELGRUPPE -->
-  <section class="section" id="zielgruppe">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">05 — ZIELGRUPPE &amp; PERSONAS</span>
-        <h2 class="sec-title">Für wen ist happy rami<span class="hl">?</span></h2>
-        <p class="sec-intro">Erst definiere ich die Zielgruppe als Segment, dann mache ich sie mit zwei Buyer Personas greifbar.</p>
-      </div>
-      <h3 class="reveal" style="font-size:20px;margin-bottom:14px">Primäre Zielgruppe: design- &amp; qualitätsbewusste Hundehalter*innen</h3>
-      <div class="seg">
-        <div class="card reveal"><h4>Demografisch</h4><p>22–40 Jahre (Gen Z &amp; Millennials), alle Geschlechter, mittleres bis höheres Einkommen, Singles &amp; Paare ohne Kinder, Stadt &amp; Speckgürtel</p></div>
-        <div class="card reveal" style="--d:.06s"><h4>Geografisch</h4><p>Start in Deutschland, später DACH</p></div>
-        <div class="card reveal" style="--d:.12s"><h4>Psychografisch</h4><p>Hund = Familienmitglied. Emotionale Aspekte wie Humanisierung beeinflussen Kaufentscheidungen<sup class="src"><a href="#q15">[15]</a></sup>. Wert auf Zutaten &amp; Ästhetik.</p></div>
-        <div class="card reveal" style="--d:.18s"><h4>Verhalten</h4><p>Kauft regelmäßig Snacks, bestellt online, offen für neue Marken, vertraut Bewertungen &amp; echten Hunde-Videos</p></div>
-      </div>
-      <div class="side">
-        <div class="card reveal"><h4>Sekundär: Geschenkkäufer*innen</h4><p style="margin:0;font-size:15px">Umfeld von Hundehalter*innen ohne eigenen Hund. Anlass-getrieben, sucht gezielt auf Pinterest &amp; Google. Kaufkriterium: Optik &amp; Geschenk-Tauglichkeit.</p></div>
-        <div class="card reveal" style="--d:.08s"><h4>Bewusst nicht im Fokus</h4><p style="margin:0;font-size:15px">Preisorientierte Käufer*innen (Discounter-Snacks) und Halter*innen mit medizinischem Spezialbedarf (Diätfutter).</p></div>
-      </div>
-      <div class="personas">
-        <article class="persona reveal">
-          <span class="tagline">„Er soll's gut haben!“</span>
-          <div class="persona__top"><span class="avatar" style="background:var(--hr-blue)">L</span><div><span class="role">Persona 1 · Hauptzielgruppe</span><h3>Lea, 28 – Hunde-Mama</h3></div></div>
-          <dl>
-            <div><dt>Alltag</dt><dd>Großstadt, Bürojob mit Homeoffice, kleiner bis mittlerer Hund – der Hund ist Familie.</dd></div>
-            <div><dt>Kanäle</dt><dd>Instagram &amp; TikTok täglich, Pinterest für Inspiration</dd></div>
-            <div><dt>Kauftreiber</dt><dd>Schöne Verpackung (sie postet sie), gute Zutaten, „ihm was gönnen“</dd></div>
-            <div><dt>Hürden</dt><dd>Preis, Misstrauen gegenüber neuen Marken</dd></div>
-            <div><dt>Überzeugt durch</dt><dd>Rami-Content, Videos echter Kundenhunde, Rabatt auf die Erstbestellung</dd></div>
-          </dl>
-        </article>
-        <article class="persona reveal" style="--d:.1s">
-          <span class="tagline">„Das perfekte Geschenk!“</span>
-          <div class="persona__top"><span class="avatar" style="background:var(--hr-blush)">S</span><div><span class="role">Persona 2 · Nebenzielgruppe</span><h3>Sophie, 31 – Geschenk-Sucherin</h3></div></div>
-          <dl>
-            <div><dt>Alltag</dt><dd>Kein eigener Hund – aber die beste Freundin hat einen.</dd></div>
-            <div><dt>Kanäle</dt><dd>Pinterest-Suche („Geschenk für Hundebesitzer“), Instagram</dd></div>
-            <div><dt>Kauftreiber</dt><dd>Die Verpackung ist das Geschenk, Geschenkbox mit Grußkarte</dd></div>
-            <div><dt>Hürden</dt><dd>Unsicher, ob der Hund die Snacks verträgt</dd></div>
-            <div><dt>Überzeugt durch</dt><dd>Fertige Geschenk-Sets, saisonale Pins (Weihnachten, Valentinstag)</dd></div>
-          </dl>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 05 POSITIONIERUNG -->
-  <section class="section" id="positionierung">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">06 — POSITIONIERUNG &amp; USP</span>
-        <h2 class="sec-title">Wo happy rami steht<span class="hl">.</span></h2>
-      </div>
-      <p class="statement reveal">Für design- und qualitätsbewusste Hundehalter*innen, die ihrem Hund Freude schenken wollen, ist <em>happy rami</em> die Premium-Snackmarke, die echte Zutaten mit verspieltem Design und einer echten Hunde-Geschichte verbindet – denn hinter jeder Packung stehen echte Hunde.</p>
-      <div class="pos">
-        <div class="reveal" style="padding:10px 10px 40px 40px">
-          <div class="matrix" role="img" aria-label="Positionierungs-Matrix: Preis gegen Tonalität. happy rami liegt bei Premium und emotional-verspielt.">
-            <span class="axis axis--y">Preis ↑</span>
-            <span class="axis axis--yt">Premium</span><span class="axis axis--yb">Günstig</span>
-            <span class="axis axis--xl">Sachlich</span><span class="axis axis--xr">Emotional</span>
-            <div class="pt" style="left:24%;top:78%"><i></i><span>Supermarkt-Snacks</span></div>
-            <div class="pt" style="left:28%;top:24%"><i></i><span>Pets Deli</span></div>
-            <div class="pt pt--hr" style="left:76%;top:22%"><i></i><span>happy rami</span></div>
-          </div>
-        </div>
-        <div class="usp reveal" style="--d:.1s">
-          <div class="card"><h4>Benchmark: Pets Deli</h4><p>Premium-Marke aus Sicht des modernen Premiumkonsumenten, stark über E-Commerce, datengetriebenes Marketing und D2C aufgebaut<sup class="src"><a href="#q11">[11]</a></sup>. Größte Stärke laut Test: Transparenz<sup class="src"><a href="#q13">[13]</a></sup>. Mein Fazit: Über Ernährungswissen gewinne ich dort nicht – über Emotion schon.</p></div>
-          <div class="card"><h4>USP</h4><p>Eine Marke wie eine Serie, nicht wie ein Katalog: Ein echter Hunde-Cast erzählt eine fortlaufende Geschichte – jeder Snack ist ein Teil davon.</p></div>
-          <div class="card"><h4>Markenwerte &amp; Tonalität</h4><div class="values"><span>Freude</span><span>Ehrlichkeit</span><span>Liebe zum Detail</span><span>Gemeinschaft</span></div><p style="margin-top:12px">Du-Ansprache, warm, verspielt, leicht frech – nie albern. In Social Media spricht Rami selbst.</p></div>
-        </div>
-      </div>
-      <div class="msgs">
-        <div class="msg reveal"><span class="n">BOTSCHAFT 01</span><h4>Echte Zutaten, keine Kompromisse</h4><p>Ohne Zucker &amp; künstliche Zusätze, Made in Germany – die volle Zutatenliste offen auf Packung &amp; Website.</p></div>
-        <div class="msg reveal" style="--d:.08s"><span class="n">BOTSCHAFT 02</span><h4>Echte Hunde, echte Story</h4><p>Rami, Kira &amp; Ray – und das Siegel „von Rami getestet“.</p></div>
-        <div class="msg reveal" style="--d:.16s"><span class="n">BOTSCHAFT 03</span><h4>Zu schön, um sie nur zu füttern</h4><p>Design zum Zeigen &amp; Verschenken – holt Persona Sophie ab.</p></div>
-      </div>
-      <div class="claim reveal">
-        <small>Claim</small>
-        <h3>Share the <span class="wiggle">happy</span>.</h3>
-        <p>Rami ist happy. Kira ist happy. Und dein Hund gleich auch.</p>
-      </div>
-      <div class="why reveal"><b>Warum dieser Claim?</b><p>„happy“ steckt im Markennamen und im Claim – das stärkt die Wiedererkennung. Gleichzeitig ist er ein Call-to-Action: teilen, verschenken, weiterempfehlen. Genau diese Mechanik ziehe ich durch den ganzen Funnel.</p></div>
-      <div class="products">
-        <div class="product reveal" style="background:var(--hr-blush)"><span class="tag">96 %</span><img class="product__img" src="hr-tuete-rind.webp" width="852" height="1400" alt="" loading="lazy"><h4>Rind</h4><p>96 % Rind, ohne Getreide, ohne Zucker</p></div>
-        <div class="product reveal" style="background:var(--hr-pouch);--d:.08s"><span class="tag">96 %</span><img class="product__img" src="hr-tuete-pferd.webp" width="852" height="1400" alt="" loading="lazy"><h4>Pferd</h4><p>96 % Pferd, ohne Getreide, ohne Zucker</p></div>
-        <div class="product reveal" style="background:var(--hr-sage);--d:.16s"><span class="tag">96 %</span><img class="product__img" src="hr-tuete-huhn.webp" width="852" height="1400" alt="" loading="lazy"><h4>Huhn</h4><p>96 % Huhn, ohne Getreide, ohne Zucker</p></div>
-        <div class="product product--box reveal" style="--d:.24s"><span class="tag">Einstieg</span><h4>Rami's Happy Box</h4><p>Probier- &amp; Geschenkset mit allen drei Sorten: der leichte Einstieg für Neukund*innen und das fertige Geschenk für Persona Sophie.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 FUNNEL -->
-  <section class="section" id="funnel">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">07 — FUNNEL &amp; KANÄLE</span>
-        <h2 class="sec-title">See – Think – Do – Care<span class="hl">.</span></h2>
-        <p class="sec-intro">Jeder Kanal bekommt eine klare Aufgabe auf dem Weg vom ersten Sehen bis zum Wiederkauf.</p>
-      </div>
-      <div class="funnel reveal">
-        <div class="stage"><div class="stage__bar"><b>SEE</b><small>Aufmerksamkeit</small></div><div class="stage__body"><div><h5>Kanäle</h5><div class="pills"><span>TikTok</span><span>Instagram Reels</span><span>Pinterest</span></div></div><div><h5>Inhalte</h5><p>Rami-Story als Serie, Trend-Sounds, Unboxing</p></div><div><h5>KPIs</h5><p>Reichweite, Views, Follower-Zuwachs</p></div></div></div>
-        <div class="stage"><div class="stage__bar" style="--d:.15s"><b>THINK</b><small>Vertrauen</small></div><div class="stage__body"><div><h5>Kanäle</h5><div class="pills"><span>Instagram</span><span>Pinterest</span><span>Website</span></div></div><div><h5>Inhalte</h5><p>Zutaten erklärt, „von Rami getestet“, Bewertungen, Behind the Scenes</p></div><div><h5>KPIs</h5><p>Saves, Shares, Profilbesuche, Link-Klicks</p></div></div></div>
-        <div class="stage"><div class="stage__bar" style="--d:.3s"><b>DO</b><small>Kauf</small></div><div class="stage__body"><div><h5>Kanäle</h5><div class="pills"><span>Onlineshop</span><span>Instagram Shopping</span><span>Retargeting</span></div></div><div><h5>Hebel</h5><p>Code SHARETHEHAPPY10, Happy Box als Einstieg, Gratis-Versand ab Mindestwert</p></div><div><h5>KPIs</h5><p>Conversion-Rate, Warenkorbwert, CPA, ROAS</p></div></div></div>
-        <div class="stage"><div class="stage__bar" style="--d:.45s"><b>CARE</b><small>Bindung</small></div><div class="stage__body"><div><h5>Kanäle</h5><div class="pills"><span>E-Mail</span><span>Community</span><span>Paket-Beileger</span></div></div><div><h5>Hebel</h5><p>Willkommens-Mails, Nachbestell-Erinnerung, Spar-Abo, Empfehlungscode</p></div><div><h5>KPIs</h5><p>Wiederkaufrate, Customer Lifetime Value, UGC-Posts</p></div></div></div>
-      </div>
-      <div class="dim reveal">
-        <div class="tbl-wrap">
-          <table class="tbl">
-            <caption>Kanal-Rollen &amp; Begründung</caption>
-            <thead><tr><th>Kanal</th><th>Aufgabe</th><th>Warum ich mich dafür entschieden habe</th></tr></thead>
-            <tbody>
-              <tr><td><b>TikTok</b></td><td>Reichweite &amp; Story-Serie</td><td>Unter 30-Jährige greifen lieber zu YouTube, Instagram oder TikTok<sup class="src"><a href="#q8">[8]</a></sup></td></tr>
-              <tr><td><b>Instagram</b></td><td>Community, Vertrauen, Shop</td><td>Instagram liegt laut ARD/ZDF-Medienstudie 2025 vor Facebook und TikTok<sup class="src"><a href="#q9">[9]</a></sup></td></tr>
-              <tr><td><b>Pinterest</b></td><td>Suche, Geschenke, Langzeit-Traffic</td><td>Pins leben ca. 4 Monate<sup class="src"><a href="#q7">[7]</a></sup>; bei Jugendlichen konnte nur Pinterest leicht zulegen<sup class="src"><a href="#q10">[10]</a></sup></td></tr>
-              <tr><td><b>Website</b></td><td>Story &amp; Kauf</td><td>Eigener D2C-Shop: volle Kontrolle über Marke, Daten &amp; Marge</td></tr>
-              <tr><td><b>E-Mail</b></td><td>Wiederkauf &amp; Bindung</td><td>Eigene Liste – unabhängig von Algorithmen</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 07 COMMUNITY -->
-  <section class="section" id="community">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">08 — COMMUNITY</span>
-        <h2 class="sec-title">The Happy Pack<span class="hl">.</span></h2>
-        <p class="sec-intro">Vorsichtige Menschen vertrauen anderen Hundehalter*innen mehr als einer Marke<sup class="src"><a href="#q5">[5]</a></sup>. Deshalb baue ich eine Community, die selbst Content produziert.</p>
-      </div>
-      <p class="hashtag reveal" aria-label="Hashtag happy rami">#happyrami</p>
-      <div class="comm">
-        <div class="card reveal"><span class="ico" style="background:var(--hr-blue)">📸</span><h4>#happyrami</h4><p>Kund*innen posten ihre Hunde, die besten werden im Profil gefeatured – mit Erlaubnis und kleiner Gratis-Probe als Dankeschön.</p></div>
-        <div class="card reveal" style="--d:.08s"><span class="ico" style="background:var(--lime)">🐾</span><h4>Happy Walks</h4><p>Community-Spaziergänge in der Stadt: Online wird offline – und daraus entsteht neuer Content.</p></div>
-        <div class="card reveal" style="--d:.16s"><span class="ico" style="background:var(--hr-blush)">📣</span><h4>Broadcast-Kanal</h4><p>„The Happy Pack“ auf Instagram: exklusive Codes und neue Sorten, bevor sie im Shop sind.</p></div>
-        <div class="card reveal"><span class="ico" style="background:var(--hr-sage)">💬</span><h4>Rami antwortet</h4><p>Kommentare werden konsequent in Ramis Stimme beantwortet – die Marke bekommt eine Persönlichkeit.</p></div>
-        <div class="card reveal" style="--d:.08s"><span class="ico" style="background:var(--accent-soft)">🗳️</span><h4>Community entscheidet</h4><p>Umfragen zu neuen Sorten oder dem Namen einer Limited Edition.</p></div>
-        <div class="card later reveal" style="--d:.16s"><span class="ico" style="background:#fff">🧢</span><h4>Merch <span class="badge">später</span></h4><p>Bandanas, Leinen &amp; Totebags im happy-rami-Design als Ausbaustufe.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 08 INSTAGRAM -->
-  <section class="section" id="instagram">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">09 — INSTAGRAM-PROFIL</span>
-        <h2 class="sec-title">Jedes Detail mit Absicht<span class="hl">.</span></h2>
-        <p class="sec-intro">So würde das Profil von happy rami aussehen – und warum ich jedes Element so gesetzt habe.</p>
-      </div>
-      <div class="ig">
-        <div class="phone-wrap reveal">
-          <div class="phone" role="img" aria-label="Mockup des Instagram-Profils von happy rami">
-            <div class="screen">
-              <div class="island"><span>9:41</span><i></i><span>●●●</span></div>
-              <div class="ig-top"><span>happyrami</span><span>☰</span></div>
-              <div class="ig-head">
-                <div class="ig-ava"><span><img src="hr-logo.webp" alt=""></span></div>
-                <div class="ig-stats"><div><b>24</b><small>Beiträge</small></div><div><b>1.208</b><small>Follower</small></div><div><b>87</b><small>Gefolgt</small></div></div>
-              </div>
-              <div class="ig-bio">
-                <div class="ig-name">happy rami Premium Hundesnacks</div>
-                <div class="ig-cat">Haustierbedarf</div>
-                <div>Premium-Hundesnacks mit echten Zutaten 🐾<br>Ohne Zucker &amp; künstliche Zusätze · Made in DE<br>Share the happy ➜ #happyrami<br>🎁 10 % für Newsletter-Fans 👇</div>
-                <div class="ig-link">🔗 10 % sichern – Newsletter und 4 weitere</div>
-              </div>
-              <div class="ig-btns"><span class="primary">Folgen</span><span>Nachricht</span><span>Shop ansehen</span></div>
-              <div class="ig-hl">
-                <div><i><span style="background:var(--hr-pouch)">📖</span></i><small>Story</small></div>
-                <div><i><span style="background:var(--hr-blush)">🦴</span></i><small>Sorten</small></div>
-                <div><i><span style="background:var(--hr-blue)">⭐</span></i><small>Rami testet</small></div>
-                <div><i><span style="background:var(--hr-sage)">🐾</span></i><small>Happy Pack</small></div>
-                <div><i><span style="background:var(--hr-sand)">📍</span></i><small>Happy Walks</small></div>
-                <div><i><span style="background:var(--accent-soft)">❓</span></i><small>Zutaten &amp; FAQ</small></div>
-                <div><i><span style="background:#fff3c4">💬</span></i><small>Bewertungen</small></div>
-              </div>
-              <div class="ig-tabs"><span>▦</span><span>▷</span><span>☺</span></div>
-              <div class="ig-grid">
-                <div class="tile" style="background:var(--hr-navy);color:#fff"><span class="pin">📌</span><span class="lbl">▶ Rami<br>vs. Ray</span></div>
-                <div class="tile" style="background:var(--hr-pouch)"><span class="pin">📌</span><span class="lbl">Unsere<br>3 Sorten →</span></div>
-                <div class="tile" style="background:var(--hr-sage)"><span class="pin">📌</span><span class="lbl">Happy Box<br>−10 %</span></div>
-                <div class="tile"><img src="polaroid-2.webp" alt="" loading="lazy"><span class="type">▶</span><span class="lbl on-img">Rami testet</span></div>
-                <div class="tile"><img src="hr-ad.webp" alt="" loading="lazy"><span class="lbl on-img">Echte Zutaten</span></div>
-                <div class="tile" style="background:var(--hr-blue)"><span class="lbl">#happyrami<br>of the week</span></div>
-                <div class="tile" style="background:var(--hr-blush)"><span class="type">▶</span><span class="lbl">Dating<br>Diaries</span></div>
-                <div class="tile" style="background:var(--hr-sand)"><span class="lbl">Zutaten<br>erklärt</span></div>
-                <div class="tile" style="background:var(--lime)"><span class="lbl">Happy Walk<br>📍 Sonntag</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="notes">
-          <div class="note reveal"><div><h4>Name-Feld als Keyword-Platz</h4><p><code>happy rami Premium Hundesnacks</code> <span class="counter">30/30 Zeichen</span></p><p>Das Name-Feld ist bis zu 30 Zeichen lang und durchsuchbar<sup class="src"><a href="#q14">[14]</a></sup>. Ich habe es genutzt, um Markennamen und das wichtigste Suchwort zu kombinieren: Wer „Premium Hundesnacks“ sucht, findet happy rami.</p></div></div>
-          <div class="note reveal"><div><h4>Bio mit klarer Struktur</h4><div class="biobox">Premium-Hundesnacks mit echten Zutaten 🐾
-Ohne Zucker &amp; künstliche Zusätze · Made in DE
-Share the happy ➜ #happyrami
-🎁 10 % für Newsletter-Fans 👇</div><p><span class="counter">144/150 Zeichen</span> – Produktversprechen → Qualitätsbelege → Claim &amp; Hashtag → Call-to-Action. Instagrams Suche nutzt Keywords aus Name und Bio<sup class="src"><a href="#q14">[14]</a></sup>, deshalb stehen konkrete Belege statt leerer Premium-Floskeln drin.</p></div></div>
-          <div class="note reveal"><div><h4>Der Code kommt per Newsletter</h4><p>Ich habe mich bewusst dagegen entschieden, den Rabattcode offen in die Bio zu schreiben. Wer ihn will, meldet sich zum Newsletter an – so baue ich eine eigene E-Mail-Liste auf, die unabhängig vom Algorithmus funktioniert.</p></div></div>
-          <div class="note reveal"><div><h4>5 Links – alle messbar</h4><p>Instagram erlaubt bis zu 5 Links<sup class="src"><a href="#q14">[14]</a></sup>: Newsletter, Shop/Happy Box, Unsere Story, Happy Walks, Bewertungen. Jeder Link bekommt UTM-Parameter (<code>?utm_source=instagram</code>), damit ich sehe, welcher Link wirklich verkauft.</p></div></div>
-          <div class="note reveal"><div><h4>Highlights entlang der Customer Journey</h4><p>Story → Sorten → Rami testet → Happy Pack → Happy Walks → Zutaten &amp; FAQ → Bewertungen. Die Reihenfolge folgt den Fragen einer neuen Besucherin: Wer seid ihr? Was gibt es? Kann ich euch vertrauen?</p></div></div>
-          <div class="note reveal"><div><h4>Grid-Rhythmus &amp; fixierte Beiträge</h4><p>Pro Reihe: Reel → Produkt → Community. Drei fixierte Beiträge beantworten die wichtigsten Fragen sofort: die Story („Rami vs. Ray“), die Sorten und die Happy Box als Einstieg.</p></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 09 NEWSLETTER -->
-  <section class="section" id="newsletter">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">10 — NEWSLETTER</span>
-        <h2 class="sec-title">Vom Follower zur Kundin<span class="hl">.</span></h2>
-        <p class="sec-intro">Die Willkommensserie erzählt die Story weiter – und führt behutsam zum ersten Kauf.</p>
-      </div>
-      <div class="flow reveal">
-        <div class="flow__step"><div class="flow__icon">🔗</div><div><span class="when">EINSTIEG</span><h4>Bio-Link</h4><p>„10 % sichern“</p></div></div>
-        <div class="flow__step"><div class="flow__icon">✍️</div><div><span class="when">ANMELDUNG</span><h4>Newsletter</h4><p>E-Mail + Name des Hundes</p></div></div>
-        <div class="flow__step"><div class="flow__icon">🎁</div><div><span class="when">MAIL 1</span><h4>Dein Code</h4><p>Rami stellt sich vor</p></div></div>
-        <div class="flow__step"><div class="flow__icon">💌</div><div><span class="when">MAIL 2</span><h4>Die Story</h4><p>Rami, Kira &amp; Ray</p></div></div>
-        <div class="flow__step"><div class="flow__icon">⭐</div><div><span class="when">MAIL 3</span><h4>Bestseller</h4><p>Sorten &amp; Bewertungen</p></div></div>
-      </div>
-      <div class="dim reveal">
-        <div class="tbl-wrap">
-          <table class="tbl">
-            <caption>KPI-Übersicht – woran ich Erfolg messe</caption>
-            <thead><tr><th>Phase</th><th>Ziel</th><th>KPIs</th></tr></thead>
-            <tbody>
-              <tr><td><b>See</b></td><td>Bekanntheit</td><td>Reichweite, Views, Follower-Zuwachs</td></tr>
-              <tr><td><b>Think</b></td><td>Vertrauen</td><td>Saves, Shares, Profilbesuche, Link-Klicks</td></tr>
-              <tr><td><b>Do</b></td><td>Erstkauf</td><td>Newsletter-Anmeldungen, Conversion-Rate, CPA, ROAS</td></tr>
-              <tr><td><b>Care</b></td><td>Wiederkauf</td><td>Öffnungsrate, Wiederkaufrate, CLV, #happyrami-Posts</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10 AUSBLICK -->
-  <section class="section" id="ausblick" style="padding-top:20px">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">11 — AUSBLICK</span>
-        <h2 class="sec-title">Was als Nächstes kommt<span class="hl">.</span></h2>
-      </div>
-      <p class="outlook__intro reveal">Das Marketingkonzept wächst weiter. Ein umfangreicheres Konzept für happy rami wird aktuell ausgearbeitet. Diese vier Bausteine kommen als Nächstes dazu.</p>
-      <ol class="outlook reveal">
-        <li class="is-wip"><span class="st">In Arbeit</span><b>Contentplan</b><p>Redaktionsplan für 4 Wochen auf TikTok, Instagram und Pinterest.</p></li>
-        <li class="is-wip"><span class="st">In Arbeit</span><b>Content-Serien</b><p>Feste Formate wie „Rami testet“ und „Dating Diaries“.</p></li>
-        <li><span class="st">Coming soon</span><b>Aktionen &amp; Influencer</b><p>Saisonale Aktionen und Kooperationen mit Hunde-Creator*innen.</p></li>
-        <li><span class="st">Coming soon</span><b>KPIs &amp; Budget</b><p>Zielwerte pro Funnel-Stufe und Budget pro Kanal.</p></li>
-      </ol>
-    </div>
-  </section>
 </div>
 
-<!-- ===== QUELLEN ===== -->
-<section class="sources" id="quellen">
-  <div class="wrap">
-    <span class="eyebrow">Quellen</span>
-    <ol>
-      <li id="q1">IVH/ZZF: Pressemitteilung „Der deutsche Heimtiermarkt 2025“ – <a href="https://www.zzf.de/fileadmin/ZZF/Pressemeldungen/2026/2026_04_27_Marktdaten_der_Heimtierbranche/IVH_ZZF_PM_Der_Deutsche_Heimtiermarkt_2025.pdf" target="_blank" rel="noopener">zzf.de</a></li>
-      <li id="q2">IVH/ZZF: Der deutsche Heimtiermarkt 2025 – Struktur &amp; Umsatzdaten – <a href="https://www.zzf.de/fileadmin/ZZF/Dokumente/Heimtiermarkt/Marktdaten_2025/ZZF_IVH_Der_deutsche_Heimtiermarkt_2025.pdf" target="_blank" rel="noopener">zzf.de</a></li>
-      <li id="q3">onlinemarktplatz.de: Pet Economy im E-Commerce – <a href="https://onlinemarktplatz.de/267337/pet-economy-im-e-commerce/" target="_blank" rel="noopener">onlinemarktplatz.de</a></li>
-      <li id="q4">Stuttgarter Zeitung: YouGov-Studie im Auftrag von ZooRoyal, 2026 – <a href="https://www.stuttgarter-zeitung.de/panorama/gen-z-vs-boomer-sind-junge-hundehalter-strenger-als-aeltere-79566161.html" target="_blank" rel="noopener">stuttgarter-zeitung.de</a></li>
-      <li id="q5">Pet Worldwide: Understanding Germany's dog owners, 2026 – <a href="https://www.petworldwide.net/content-1/news/2026/06/11/free/understanding-germanys-dog-owners.html" target="_blank" rel="noopener">petworldwide.net</a></li>
-      <li id="q6">Mintel: Tierfutter Markt Report 2026 – Deutschland – <a href="https://store.mintel.com/de/reports/deutschland-haustierfutter-markt-report" target="_blank" rel="noopener">mintel.com</a></li>
-      <li id="q7">Metricool: No country for old content – <a href="https://newsletter.metricool.com/p/no-country-for-old-content" target="_blank" rel="noopener">metricool.com</a></li>
-      <li id="q8">Utopia: ARD/ZDF-Medienstudie 2025 – <a href="https://utopia.de/utopia-insights/ardzdf-medienstudie-zwischen-podcasts-social-video-und-digitalem-wandel/" target="_blank" rel="noopener">utopia.de</a></li>
-      <li id="q9">onlinemarketing.de: ARD/ZDF-Medienstudie 2025 – <a href="https://onlinemarketing.de/cases/ard-zdf-medienstudie-2025" target="_blank" rel="noopener">onlinemarketing.de</a></li>
-      <li id="q10">Tagesspiegel: Jugend-Digitalstudie 2025 (Postbank) – <a href="https://www.tagesspiegel.de/gesellschaft/medien/jugend-digitalstudie-2025-grosse-social-media-plattformen-verlieren-jugendliche-nutzer-15040710.html" target="_blank" rel="noopener">tagesspiegel.de</a></li>
-      <li id="q11">retail-news.de: VAFO übernimmt Pets Deli – <a href="https://retail-news.de/vafo-uebernahme-pets-deli-deutschland/" target="_blank" rel="noopener">retail-news.de</a></li>
-      <li id="q12">Interzoo: Aussteller PETS DELI Tonius GmbH – <a href="https://www.interzoo.com/en/exhibitors/pets-deli-tonius-gmbh-2498547" target="_blank" rel="noopener">interzoo.com</a></li>
-      <li id="q13">hundeo.com: Pets Deli Hundefutter Test 2026 – <a href="https://www.hundeo.com/hundefutter/marken/pets-deli" target="_blank" rel="noopener">hundeo.com</a></li>
-      <li id="q14">Hootsuite: Instagram-Bio – Specs (Name-Feld, Bio, Links) und Suche – <a href="https://blog.hootsuite.com/fr/instagram-bio/" target="_blank" rel="noopener">hootsuite.com</a>, <a href="https://blog.hootsuite.com/instagram-bio-ideas/" target="_blank" rel="noopener">hootsuite.com</a></li>
-      <li id="q15">Der Rudelreport, Webinar-Folien 10/2025 – <a href="https://www.petonline.de/_Resources/Persistent/a/5/4/6/a546e044572b2a059e7d993c7ce7a184efda2385/Webinar-Rudelreport-10-2025_Folien.pdf" target="_blank" rel="noopener">petonline.de</a></li>
-    </ol>
-    <p style="font-size:13px;color:var(--muted);margin-top:20px">happy rami ist eine fiktive Marke, entwickelt als Portfolio-Projekt. Rami, Kira und Ray sind echte Hunde.</p>
-    <div class="back-cta">
-      <a class="btn" href="index.html#arbeiten">← Zurück zu allen Projekten</a>
-      <a class="btn" href="index.html#kontakt" style="background:var(--accent)">Kontakt aufnehmen</a>
+<section class="ch" id="story" aria-labelledby="h-story">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">03 · <span lang="de">Markengeschichte</span><span lang="en">Brand story</span></p><h2 class="ch__title" id="h-story"><span lang="de">Ein Cocker, eine Möpsin &amp; ein Rivale.</span><span lang="en">A cocker, a pug &amp; a rival.</span></h2></header>
+<div class="stack">
+<div class="story">
+  <div class="story__text" data-reveal>
+    <p class="big"><span lang="de">Das ist Rami. Cocker Spaniel, Herzensbrecher, Snack-Experte.</span><span lang="en">This is Rami. Cocker spaniel, heartbreaker, snack expert.</span></p>
+    <p><span lang="de">Rami hat eine Schwäche: Kira, die kleine Möpsin aus der Nachbarschaft.</span><span lang="en">Rami has a weakness: Kira, the little pug from the neighbourhood.</span></p>
+    <p><span lang="de">Das Problem: Er war nicht der Einzige. <em>Ray, der Husky</em> – groß, stark, eisblaue Augen, die ganze Straße drehte sich nach ihm um. Gegen so einen hat ein Cocker Spaniel eigentlich keine Chance.</span><span lang="en">The problem: he wasn't the only one. <em>Ray, the husky</em>. Tall, strong, ice-blue eyes, the whole street turned to look at him. Against a dog like that, a cocker spaniel doesn't really stand a chance.</span></p>
+    <p><em><span lang="de">Eigentlich.</span><span lang="en">Or does he?</span></em></p>
+    <p><span lang="de">Denn Rami hatte einen Plan: Wer Herzen erobern will, braucht die besten Snacks der Straße. Also haben wir sie gemacht – mit echten Zutaten, ohne Kompromisse und so schön verpackt, dass man sie am liebsten sofort verschenkt.</span><span lang="en">Because Rami had a plan: whoever wants to win hearts needs the best snacks on the street. So we made them. With real ingredients, no compromises, and packaged so beautifully you want to give them away right away.</span></p>
+    <p><span lang="de">Rami kam mit Snacks. Kira wurde happy. Und Ray stand zum ersten Mal im Schatten.</span><span lang="en">Rami showed up with snacks. Kira got happy. And for the first time, Ray was in the shadow.</span></p>
+    <p><span lang="de">Aber Rami ist kein Egoist. Er hat Ray eine Tüte abgegeben – und von da an war die ganze Nachbarschaft happy. Kira sowieso. Und alle anderen Hündinnen der Straße auch.</span><span lang="en">But Rami is no egoist. He gave Ray a pouch, and from then on the whole neighbourhood was happy. Kira, of course. And every other girl dog on the street too.</span></p>
+    <p class="big"><span lang="de">Ein Snack macht einen Hund happy. Geteilt macht er alle happy. <em>Share the happy.</em></span><span lang="en">One snack makes one dog happy. Shared, it makes everyone happy. <em>Share the happy.</em></span></p>
+    <p class="story__rip">Rest in Peace, Ray</p>
+    <p><span lang="de">In liebevoller Erinnerung an Ray. Der stärkste Rivale, den Rami je hatte.</span><span lang="en">In loving memory of Ray. The strongest rival Rami ever had.</span></p>
+  </div>
+  <div class="story__aside" data-reveal>
+    <div class="story__photo"><picture><source type="image/avif" srcset="assets/img/p/hr-hund-800.avif 800w, assets/img/p/hr-hund-1100.avif 1100w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 38vw, 560px"><img src="assets/img/p/hr-hund-800.webp" srcset="assets/img/p/hr-hund-800.webp 800w, hr-hund.webp 1100w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 38vw, 560px" width="1100" height="1008" alt="Fröhlicher Cocker-Spaniel-Welpe mit fliegenden Ohren" data-alt-en="Happy cocker spaniel puppy with flying ears" loading="lazy" decoding="async"></picture></div>
+    <ul class="cast">
+      <li><span class="avatar c-pouch" aria-hidden="true">R</span><div><b>Rami</b><small><span lang="de">Cocker Spaniel · der Held &amp; das Gesicht der Marke</span><span lang="en">Cocker spaniel · the hero &amp; face of the brand</span></small></div></li>
+      <li><span class="avatar c-blush" aria-hidden="true">K</span><div><b>Kira</b><small><span lang="de">Möpsin · die Angebetete</span><span lang="en">Pug · the beloved</span></small></div></li>
+      <li><span class="avatar c-blue" aria-hidden="true">R</span><div><b>Ray</b><small><span lang="de">Husky · der stärkste Rivale</span><span lang="en">Husky · the strongest rival</span></small></div></li>
+      <li><span class="avatar c-sage" aria-hidden="true">♥</span><div><b><span lang="de">Die Nachbarschaft</span><span lang="en">The neighbourhood</span></b><small><span lang="de">alle, die am Ende happy sind</span><span lang="en">everyone who ends up happy</span></small></div></li>
+    </ul>
+    <div class="note"><b><span lang="de">Warum eine Story?</span><span lang="en">Why a story?</span></b><p><span lang="de">Ich habe mich bewusst für eine Geschichte mit echten Hunden entschieden. Die Zielgruppe ist digital, aber vorsichtig – echte Charaktere wirken glaubwürdiger als Werbeversprechen, und das Produkt ist in der Story nicht Deko, sondern die Lösung.</span><span lang="en">I deliberately chose a story with real dogs. The audience is digital but cautious. Real characters feel more credible than advertising promises, and in the story the product isn't decoration, it's the solution.</span></p></div>
+  </div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="markt" aria-labelledby="h-markt">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">04 · <span lang="de">Markt &amp; Fakten</span><span lang="en">Market &amp; facts</span></p><h2 class="ch__title" id="h-markt"><span lang="de">Die Zahlen dahinter.</span><span lang="en">The numbers behind it.</span></h2><p class="ch__intro"><span lang="de">Bevor ich Maßnahmen plane, prüfe ich, ob der Markt da ist – und wo die Zielgruppe wirklich unterwegs ist.</span><span lang="en">Before planning any measures, I check whether the market is there, and where the audience really spends its time.</span></p></header>
+<div class="stack">
+<div class="kpis kpis--4">
+  <div class="kpi" data-reveal><b class="kpi__num">768<i><span lang="de">Mio. €</span><span lang="en">€ m</span></i></b><small><span lang="de">Umsatz mit Hundesnacks in Deutschland 2025, +2,1 % zum Vorjahr</span><span lang="en">Dog treat sales in Germany in 2025, +2.1 % on the previous year</span><sup class="src"><a href="#q1">[1]</a></sup></small></div>
+  <div class="kpi" data-reveal><b class="kpi__num"><span lang="de">10,0</span><span lang="en">10.0</span><i><span lang="de">Mio.</span><span lang="en">m</span></i></b><small><span lang="de">Hunde leben in deutschen Haushalten</span><span lang="en">dogs live in German households</span><sup class="src"><a href="#q2">[2]</a></sup></small></div>
+  <div class="kpi" data-reveal><b class="kpi__num"><span lang="de">1,5</span><span lang="en">1.5</span><i><span lang="de">Mrd. €</span><span lang="en">€ bn</span></i></b><small><span lang="de">Online-Umsatz mit Heimtierbedarf 2025 – gut 1,5 Mrd. €</span><span lang="en">Online sales of pet supplies in 2025, just over €1.5 bn</span><sup class="src"><a href="#q3">[3]</a></sup></small></div>
+  <div class="kpi" data-reveal><b class="kpi__num">75<i>%</i></b><small><span lang="de">der Gen-Z-Hundehalter*innen haben manchmal ein schlechtes Gewissen, ihrem Hund nicht genug zu bieten (Gen X: ca. 39 %)</span><span lang="en">of Gen Z dog owners sometimes feel guilty about not offering their dog enough (Gen X: approx. 39 %)</span><sup class="src"><a href="#q4">[4]</a></sup></small></div>
+</div>
+<div class="tbl-wrap" data-reveal>
+  <table class="tbl">
+    <caption><span lang="de">Wie lange lebt ein Post? – Plattform-Vergleich</span><span lang="en">How long does a post live? Platform comparison</span></caption>
+    <thead><tr><th><span lang="de">Plattform</span><span lang="en">Platform</span></th><th><span lang="de">Kennzahl</span><span lang="en">Metric</span></th><th><span class="sr"><span lang="de">Visualisierung</span><span lang="en">Visualisation</span></span></th><th><span lang="de">Meine Konsequenz</span><span lang="en">My conclusion</span></th></tr></thead>
+    <tbody>
+      <tr><td>TikTok</td><td><span lang="de">96 % der Impressionen in den ersten 10 Tagen</span><span lang="en">96 % of impressions in the first 10 days</span><sup class="src"><a href="#q7">[7]</a></sup></td><td><div class="meter" aria-hidden="true"><i class="w96"></i></div></td><td><span lang="de">Hohe Frequenz, schnelle Serien-Folgen</span><span lang="en">High frequency, quick series episodes</span></td></tr>
+      <tr><td>Instagram</td><td><span lang="de">65 % der Impressionen innerhalb von 3 Tagen</span><span lang="en">65 % of impressions within 3 days</span><sup class="src"><a href="#q7">[7]</a></sup></td><td><div class="meter" aria-hidden="true"><i class="w65"></i></div></td><td><span lang="de">Community &amp; Vertrauen, Karussells zum Speichern</span><span lang="en">Community &amp; trust, carousels to save</span></td></tr>
+      <tr><td>Pinterest</td><td><span lang="de">Halbwertszeit eines Pins: ca. 4 Monate</span><span lang="en">Half-life of a pin: approx. 4 months</span><sup class="src"><a href="#q7">[7]</a></sup></td><td><div class="meter" aria-hidden="true"><i class="w100"></i></div></td><td><span lang="de">Evergreen-Content &amp; Geschenkideen mit Keywords</span><span lang="en">Evergreen content &amp; gift ideas with keywords</span></td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="note" data-reveal><b><span lang="de">Meine Schlussfolgerung</span><span lang="en">My conclusion</span></b><p><span lang="de">Hundesnacks wachsen, online wird gekauft, und die junge Zielgruppe ist emotional ansprechbar. Gleichzeitig muss ein Premium-Preis durch sichtbaren Mehrwert untermauert werden<sup class="src"><a href="#q6">[6]</a></sup> – deshalb setze ich auf Transparenz bei Zutaten und auf Emotion durch die Story.</span><span lang="en">Dog treats are growing, people buy online, and the young audience responds to emotion. At the same time, a premium price has to be backed by visible added value<sup class="src"><a href="#q6">[6]</a></sup>. That's why I rely on transparency about ingredients and on emotion through the story.</span></p></div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="zielgruppe" aria-labelledby="h-zielgruppe">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">05 · <span lang="de">Zielgruppe &amp; Personas</span><span lang="en">Audience &amp; personas</span></p><h2 class="ch__title" id="h-zielgruppe"><span lang="de">Für wen ist happy rami?</span><span lang="en">Who is happy rami for?</span></h2><p class="ch__intro"><span lang="de">Erst definiere ich die Zielgruppe als Segment, dann mache ich sie mit zwei Buyer Personas greifbar.</span><span lang="en">First I define the audience as a segment, then I make it tangible with two buyer personas.</span></p></header>
+<div class="stack">
+<h3 class="sub" data-reveal><span lang="de">Primäre Zielgruppe: design- &amp; qualitätsbewusste Hundehalter*innen</span><span lang="en">Primary audience: design- and quality-conscious dog owners</span></h3>
+<div class="g4">
+  <div class="card" data-reveal><h3><span lang="de">Demografisch</span><span lang="en">Demographic</span></h3><p><span lang="de">22–40 Jahre (Gen Z &amp; Millennials), alle Geschlechter, mittleres bis höheres Einkommen, Singles &amp; Paare ohne Kinder, Stadt &amp; Speckgürtel</span><span lang="en">22–40 years (Gen Z &amp; millennials), all genders, middle to higher income, singles &amp; couples without children, city &amp; suburbs</span></p></div>
+  <div class="card" data-reveal><h3><span lang="de">Geografisch</span><span lang="en">Geographic</span></h3><p><span lang="de">Start in Deutschland, später DACH</span><span lang="en">Launch in Germany, later Germany, Austria and Switzerland</span></p></div>
+  <div class="card" data-reveal><h3><span lang="de">Psychografisch</span><span lang="en">Psychographic</span></h3><p><span lang="de">Hund = Familienmitglied. Emotionale Aspekte wie Humanisierung beeinflussen Kaufentscheidungen<sup class="src"><a href="#q15">[15]</a></sup>. Wert auf Zutaten &amp; Ästhetik.</span><span lang="en">Dog = family member. Emotional aspects such as humanisation influence buying decisions<sup class="src"><a href="#q15">[15]</a></sup>. Values ingredients &amp; aesthetics.</span></p></div>
+  <div class="card" data-reveal><h3><span lang="de">Verhalten</span><span lang="en">Behaviour</span></h3><p><span lang="de">Kauft regelmäßig Snacks, bestellt online, offen für neue Marken, vertraut Bewertungen &amp; echten Hunde-Videos</span><span lang="en">Buys treats regularly, orders online, open to new brands, trusts reviews &amp; real dog videos</span></p></div>
+</div>
+<div class="g2">
+  <div class="card" data-reveal><h3><span lang="de">Sekundär: Geschenkkäufer*innen</span><span lang="en">Secondary: gift buyers</span></h3><p><span lang="de">Umfeld von Hundehalter*innen ohne eigenen Hund. Anlass-getrieben, sucht gezielt auf Pinterest &amp; Google. Kaufkriterium: Optik &amp; Geschenk-Tauglichkeit.</span><span lang="en">Friends and family of dog owners without a dog of their own. Occasion-driven, searches specifically on Pinterest &amp; Google. Buying criteria: looks &amp; suitability as a gift.</span></p></div>
+  <div class="card card--later" data-reveal><h3><span lang="de">Bewusst nicht im Fokus</span><span lang="en">Deliberately not in focus</span></h3><p><span lang="de">Preisorientierte Käufer*innen (Discounter-Snacks) und Halter*innen mit medizinischem Spezialbedarf (Diätfutter).</span><span lang="en">Price-driven buyers (discount snacks) and owners with special medical needs (diet food).</span></p></div>
+</div>
+<div class="g2">
+  <article class="persona" data-reveal>
+    <p class="persona__quote"><span lang="de">„Er soll's gut haben!“</span><span lang="en">“He deserves the best!”</span></p>
+    <div class="persona__top"><span class="avatar c-blue" aria-hidden="true">L</span><div><span class="persona__role"><span lang="de">Persona 1 · Hauptzielgruppe</span><span lang="en">Persona 1 · main audience</span></span><h3><span lang="de">Lea, 28 – Hunde-Mama</span><span lang="en">Lea, 28, dog mum</span></h3></div></div>
+    <dl>
+      <div><dt><span lang="de">Alltag</span><span lang="en">Everyday life</span></dt><dd><span lang="de">Großstadt, Bürojob mit Homeoffice, kleiner bis mittlerer Hund – der Hund ist Familie.</span><span lang="en">Big city, office job with home office, small to medium-sized dog. The dog is family.</span></dd></div>
+      <div><dt><span lang="de">Kanäle</span><span lang="en">Channels</span></dt><dd><span lang="de">Instagram &amp; TikTok täglich, Pinterest für Inspiration</span><span lang="en">Instagram &amp; TikTok daily, Pinterest for inspiration</span></dd></div>
+      <div><dt><span lang="de">Kauftreiber</span><span lang="en">Buying drivers</span></dt><dd><span lang="de">Schöne Verpackung (sie postet sie), gute Zutaten, „ihm was gönnen“</span><span lang="en">Beautiful packaging (she posts it), good ingredients, “treating him”</span></dd></div>
+      <div><dt><span lang="de">Hürden</span><span lang="en">Hurdles</span></dt><dd><span lang="de">Preis, Misstrauen gegenüber neuen Marken</span><span lang="en">Price, distrust of new brands</span></dd></div>
+      <div><dt><span lang="de">Überzeugt durch</span><span lang="en">Convinced by</span></dt><dd><span lang="de">Rami-Content, Videos echter Kundenhunde, Rabatt auf die Erstbestellung</span><span lang="en">Rami content, videos of real customers' dogs, a discount on the first order</span></dd></div>
+    </dl>
+  </article>
+  <article class="persona" data-reveal>
+    <p class="persona__quote"><span lang="de">„Das perfekte Geschenk!“</span><span lang="en">“The perfect gift!”</span></p>
+    <div class="persona__top"><span class="avatar c-blush" aria-hidden="true">S</span><div><span class="persona__role"><span lang="de">Persona 2 · Nebenzielgruppe</span><span lang="en">Persona 2 · secondary audience</span></span><h3><span lang="de">Sophie, 31 – Geschenk-Sucherin</span><span lang="en">Sophie, 31, gift hunter</span></h3></div></div>
+    <dl>
+      <div><dt><span lang="de">Alltag</span><span lang="en">Everyday life</span></dt><dd><span lang="de">Kein eigener Hund – aber die beste Freundin hat einen.</span><span lang="en">No dog of her own, but her best friend has one.</span></dd></div>
+      <div><dt><span lang="de">Kanäle</span><span lang="en">Channels</span></dt><dd><span lang="de">Pinterest-Suche („Geschenk für Hundebesitzer“), Instagram</span><span lang="en">Pinterest search (“gift for dog owners”), Instagram</span></dd></div>
+      <div><dt><span lang="de">Kauftreiber</span><span lang="en">Buying drivers</span></dt><dd><span lang="de">Die Verpackung ist das Geschenk, Geschenkbox mit Grußkarte</span><span lang="en">The packaging is the gift, gift box with greeting card</span></dd></div>
+      <div><dt><span lang="de">Hürden</span><span lang="en">Hurdles</span></dt><dd><span lang="de">Unsicher, ob der Hund die Snacks verträgt</span><span lang="en">Unsure whether the dog will tolerate the treats</span></dd></div>
+      <div><dt><span lang="de">Überzeugt durch</span><span lang="en">Convinced by</span></dt><dd><span lang="de">Fertige Geschenk-Sets, saisonale Pins (Weihnachten, Valentinstag)</span><span lang="en">Ready-made gift sets, seasonal pins (Christmas, Valentine's Day)</span></dd></div>
+    </dl>
+  </article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="positionierung" aria-labelledby="h-positionierung">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">06 · <span lang="de">Positionierung &amp; USP</span><span lang="en">Positioning &amp; USP</span></p><h2 class="ch__title" id="h-positionierung"><span lang="de">Wo happy rami steht.</span><span lang="en">Where happy rami stands.</span></h2></header>
+<div class="stack">
+<p class="statement" data-reveal><span lang="de">Für design- und qualitätsbewusste Hundehalter*innen, die ihrem Hund Freude schenken wollen, ist <em>happy rami</em> die Premium-Snackmarke, die echte Zutaten mit verspieltem Design und einer echten Hunde-Geschichte verbindet – denn hinter jeder Packung stehen echte Hunde.</span><span lang="en">For design- and quality-conscious dog owners who want to bring their dog joy, <em>happy rami</em> is the premium treat brand that combines real ingredients with playful design and a real dog story, because there are real dogs behind every pack.</span></p>
+<div class="pos">
+  <div data-reveal>
+    <div class="matrix" role="img" aria-label="Positionierungs-Matrix: Preis gegen Tonalität. happy rami liegt bei Premium und emotional-verspielt." data-label-en="Positioning matrix: price versus tone. happy rami sits at premium and emotional-playful.">
+      <span class="ax ax--t" aria-hidden="true">Premium</span><span class="ax ax--b" aria-hidden="true"><span lang="de">Günstig</span><span lang="en">Budget</span></span>
+      <span class="ax ax--l" aria-hidden="true"><span lang="de">Sachlich</span><span lang="en">Factual</span></span><span class="ax ax--r" aria-hidden="true"><span lang="de">Emotional</span><span lang="en">Emotional</span></span>
+      <div class="pt pt--a" aria-hidden="true"><i></i><span><span lang="de">Supermarkt-Snacks</span><span lang="en">Supermarket treats</span></span></div>
+      <div class="pt pt--b" aria-hidden="true"><i></i><span>Pets Deli</span></div>
+      <div class="pt pt--hr" aria-hidden="true"><i></i><span>happy rami</span></div>
     </div>
   </div>
+  <div class="stack" data-reveal>
+    <div class="card"><h3><span lang="de">Benchmark: Pets Deli</span><span lang="en">Benchmark: Pets Deli</span></h3><p><span lang="de">Premium-Marke aus Sicht des modernen Premiumkonsumenten, stark über E-Commerce, datengetriebenes Marketing und D2C aufgebaut<sup class="src"><a href="#q11">[11]</a></sup>. Größte Stärke laut Test: Transparenz<sup class="src"><a href="#q13">[13]</a></sup>. Mein Fazit: Über Ernährungswissen gewinne ich dort nicht – über Emotion schon.</span><span lang="en">A premium brand from the point of view of the modern premium consumer, built strongly on e-commerce, data-driven marketing and D2C<sup class="src"><a href="#q11">[11]</a></sup>. Biggest strength according to a review: transparency<sup class="src"><a href="#q13">[13]</a></sup>. My takeaway: I won't win there on nutrition knowledge, but I can on emotion.</span></p></div>
+    <div class="card"><h3>USP</h3><p><span lang="de">Eine Marke wie eine Serie, nicht wie ein Katalog: Ein echter Hunde-Cast erzählt eine fortlaufende Geschichte – jeder Snack ist ein Teil davon.</span><span lang="en">A brand like a series, not a catalogue: a real cast of dogs tells an ongoing story, and every treat is part of it.</span></p></div>
+    <div class="card"><h3><span lang="de">Markenwerte &amp; Tonalität</span><span lang="en">Brand values &amp; tone</span></h3><div class="values"><span><span lang="de">Freude</span><span lang="en">Joy</span></span><span><span lang="de">Ehrlichkeit</span><span lang="en">Honesty</span></span><span><span lang="de">Liebe zum Detail</span><span lang="en">Attention to detail</span></span><span><span lang="de">Gemeinschaft</span><span lang="en">Community</span></span></div><p><span lang="de">Du-Ansprache, warm, verspielt, leicht frech – nie albern. In Social Media spricht Rami selbst.</span><span lang="en">Informal “you”, warm, playful, a little cheeky, never silly. On social media, Rami speaks for himself.</span></p></div>
+  </div>
+</div>
+<div class="g3">
+  <div class="card" data-reveal><span class="card__n"><span lang="de">Botschaft 01</span><span lang="en">Message 01</span></span><h3><span lang="de">Echte Zutaten, keine Kompromisse</span><span lang="en">Real ingredients, no compromises</span></h3><p><span lang="de">Ohne Zucker &amp; künstliche Zusätze, Made in Germany – die volle Zutatenliste offen auf Packung &amp; Website.</span><span lang="en">No sugar &amp; artificial additives, made in Germany, with the full ingredient list openly on pack &amp; website.</span></p></div>
+  <div class="card" data-reveal><span class="card__n"><span lang="de">Botschaft 02</span><span lang="en">Message 02</span></span><h3><span lang="de">Echte Hunde, echte Story</span><span lang="en">Real dogs, real story</span></h3><p><span lang="de">Rami, Kira &amp; Ray – und das Siegel „von Rami getestet“.</span><span lang="en">Rami, Kira &amp; Ray, plus the “tested by Rami” seal.</span></p></div>
+  <div class="card" data-reveal><span class="card__n"><span lang="de">Botschaft 03</span><span lang="en">Message 03</span></span><h3><span lang="de">Zu schön, um sie nur zu füttern</span><span lang="en">Too beautiful just to feed</span></h3><p><span lang="de">Design zum Zeigen &amp; Verschenken – holt Persona Sophie ab.</span><span lang="en">Design to show off &amp; give away, which wins over persona Sophie.</span></p></div>
+</div>
+<div class="claim" data-reveal>
+  <small>Claim</small>
+  <h3>Share the <span>happy</span>.</h3>
+  <p><span lang="de">Rami ist happy. Kira ist happy. Und dein Hund gleich auch.</span><span lang="en">Rami is happy. Kira is happy. And your dog will be too.</span></p>
+</div>
+<div class="note" data-reveal><b><span lang="de">Warum dieser Claim?</span><span lang="en">Why this claim?</span></b><p><span lang="de">„happy“ steckt im Markennamen und im Claim – das stärkt die Wiedererkennung. Gleichzeitig ist er ein Call-to-Action: teilen, verschenken, weiterempfehlen. Genau diese Mechanik ziehe ich durch den ganzen Funnel.</span><span lang="en">“happy” is in both the brand name and the claim, which strengthens recognition. At the same time it is a call to action: share, give, recommend. I carry exactly this mechanism through the entire funnel.</span></p></div>
+<div class="products">
+  <div class="product c-blush" data-reveal><span class="product__tag">96 %</span><img src="hr-tuete-rind.webp" width="852" height="1400" alt="" loading="lazy" decoding="async"><h3><span lang="de">Rind</span><span lang="en">Beef</span></h3><p><span lang="de">96 % Rind, ohne Getreide, ohne Zucker</span><span lang="en">96 % beef, grain-free, sugar-free</span></p></div>
+  <div class="product c-pouch" data-reveal><span class="product__tag">96 %</span><img src="hr-tuete-pferd.webp" width="852" height="1400" alt="" loading="lazy" decoding="async"><h3><span lang="de">Pferd</span><span lang="en">Horse</span></h3><p><span lang="de">96 % Pferd, ohne Getreide, ohne Zucker</span><span lang="en">96 % horse, grain-free, sugar-free</span></p></div>
+  <div class="product c-sage" data-reveal><span class="product__tag">96 %</span><img src="hr-tuete-huhn.webp" width="852" height="1400" alt="" loading="lazy" decoding="async"><h3><span lang="de">Huhn</span><span lang="en">Chicken</span></h3><p><span lang="de">96 % Huhn, ohne Getreide, ohne Zucker</span><span lang="en">96 % chicken, grain-free, sugar-free</span></p></div>
+  <div class="product product--box" data-reveal><span class="product__tag"><span lang="de">Einstieg</span><span lang="en">Entry</span></span><h3>Rami's Happy Box</h3><p><span lang="de">Probier- &amp; Geschenkset mit allen drei Sorten: der leichte Einstieg für Neukund*innen und das fertige Geschenk für Persona Sophie.</span><span lang="en">Sample &amp; gift set with all three flavours: the easy entry for new customers and the ready-made gift for persona Sophie.</span></p></div>
+</div>
+</div>
+</div>
 </section>
+
+<section class="ch" id="funnel" aria-labelledby="h-funnel">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">07 · <span lang="de">Funnel &amp; Kanäle</span><span lang="en">Funnel &amp; channels</span></p><h2 class="ch__title" id="h-funnel">See – Think – Do – Care.</h2><p class="ch__intro"><span lang="de">Jeder Kanal bekommt eine klare Aufgabe auf dem Weg vom ersten Sehen bis zum Wiederkauf.</span><span lang="en">Every channel gets a clear job on the way from first sight to repeat purchase.</span></p></header>
+<div class="stack">
+<div class="funnel" data-reveal>
+  <div class="stage"><div class="stage__bar"><b>See</b><small><span lang="de">Aufmerksamkeit</span><span lang="en">Attention</span></small></div><div class="stage__body"><div><h3><span lang="de">Kanäle</span><span lang="en">Channels</span></h3><ul class="pills"><li>TikTok</li><li>Instagram Reels</li><li>Pinterest</li></ul></div><div><h3><span lang="de">Inhalte</span><span lang="en">Content</span></h3><p><span lang="de">Rami-Story als Serie, Trend-Sounds, Unboxing</span><span lang="en">Rami story as a series, trending sounds, unboxing</span></p></div><div><h3>KPIs</h3><p><span lang="de">Reichweite, Views, Follower-Zuwachs</span><span lang="en">Reach, views, follower growth</span></p></div></div></div>
+  <div class="stage"><div class="stage__bar"><b>Think</b><small><span lang="de">Vertrauen</span><span lang="en">Trust</span></small></div><div class="stage__body"><div><h3><span lang="de">Kanäle</span><span lang="en">Channels</span></h3><ul class="pills"><li>Instagram</li><li>Pinterest</li><li>Website</li></ul></div><div><h3><span lang="de">Inhalte</span><span lang="en">Content</span></h3><p><span lang="de">Zutaten erklärt, „von Rami getestet“, Bewertungen, Behind the Scenes</span><span lang="en">Ingredients explained, “tested by Rami”, reviews, behind the scenes</span></p></div><div><h3>KPIs</h3><p><span lang="de">Saves, Shares, Profilbesuche, Link-Klicks</span><span lang="en">Saves, shares, profile visits, link clicks</span></p></div></div></div>
+  <div class="stage"><div class="stage__bar"><b>Do</b><small><span lang="de">Kauf</span><span lang="en">Purchase</span></small></div><div class="stage__body"><div><h3><span lang="de">Kanäle</span><span lang="en">Channels</span></h3><ul class="pills"><li>Onlineshop</li><li>Instagram Shopping</li><li>Retargeting</li></ul></div><div><h3><span lang="de">Hebel</span><span lang="en">Levers</span></h3><p><span lang="de">Code SHARETHEHAPPY10, Happy Box als Einstieg, Gratis-Versand ab Mindestwert</span><span lang="en">Code SHARETHEHAPPY10, Happy Box as entry, free shipping above a minimum order</span></p></div><div><h3>KPIs</h3><p><span lang="de">Conversion-Rate, Warenkorbwert, CPA, ROAS</span><span lang="en">Conversion rate, basket value, CPA, ROAS</span></p></div></div></div>
+  <div class="stage"><div class="stage__bar"><b>Care</b><small><span lang="de">Bindung</span><span lang="en">Loyalty</span></small></div><div class="stage__body"><div><h3><span lang="de">Kanäle</span><span lang="en">Channels</span></h3><ul class="pills"><li>E-Mail</li><li>Community</li><li><span lang="de">Paket-Beileger</span><span lang="en">Parcel insert</span></li></ul></div><div><h3><span lang="de">Hebel</span><span lang="en">Levers</span></h3><p><span lang="de">Willkommens-Mails, Nachbestell-Erinnerung, Spar-Abo, Empfehlungscode</span><span lang="en">Welcome emails, reorder reminder, subscribe &amp; save, referral code</span></p></div><div><h3>KPIs</h3><p><span lang="de">Wiederkaufrate, Customer Lifetime Value, UGC-Posts</span><span lang="en">Repeat purchase rate, customer lifetime value, UGC posts</span></p></div></div></div>
+</div>
+<div class="tbl-wrap" data-reveal>
+  <table class="tbl">
+    <caption><span lang="de">Kanal-Rollen &amp; Begründung</span><span lang="en">Channel roles &amp; reasoning</span></caption>
+    <thead><tr><th><span lang="de">Kanal</span><span lang="en">Channel</span></th><th><span lang="de">Aufgabe</span><span lang="en">Job</span></th><th><span lang="de">Warum ich mich dafür entschieden habe</span><span lang="en">Why I chose it</span></th></tr></thead>
+    <tbody>
+      <tr><td>TikTok</td><td><span lang="de">Reichweite &amp; Story-Serie</span><span lang="en">Reach &amp; story series</span></td><td><span lang="de">Unter 30-Jährige greifen lieber zu YouTube, Instagram oder TikTok</span><span lang="en">Under-30s prefer YouTube, Instagram or TikTok</span><sup class="src"><a href="#q8">[8]</a></sup></td></tr>
+      <tr><td>Instagram</td><td><span lang="de">Community, Vertrauen, Shop</span><span lang="en">Community, trust, shop</span></td><td><span lang="de">Instagram liegt laut ARD/ZDF-Medienstudie 2025 vor Facebook und TikTok</span><span lang="en">According to the ARD/ZDF media study 2025, Instagram is ahead of Facebook and TikTok</span><sup class="src"><a href="#q9">[9]</a></sup></td></tr>
+      <tr><td>Pinterest</td><td><span lang="de">Suche, Geschenke, Langzeit-Traffic</span><span lang="en">Search, gifts, long-term traffic</span></td><td><span lang="de">Pins leben ca. 4 Monate</span><span lang="en">Pins live approx. 4 months</span><sup class="src"><a href="#q7">[7]</a></sup><span lang="de">; bei Jugendlichen konnte nur Pinterest leicht zulegen</span><span lang="en">; among teenagers, only Pinterest grew slightly</span><sup class="src"><a href="#q10">[10]</a></sup></td></tr>
+      <tr><td>Website</td><td><span lang="de">Story &amp; Kauf</span><span lang="en">Story &amp; purchase</span></td><td><span lang="de">Eigener D2C-Shop: volle Kontrolle über Marke, Daten &amp; Marge</span><span lang="en">Own D2C shop: full control over brand, data &amp; margin</span></td></tr>
+      <tr><td>E-Mail</td><td><span lang="de">Wiederkauf &amp; Bindung</span><span lang="en">Repeat purchase &amp; loyalty</span></td><td><span lang="de">Eigene Liste – unabhängig von Algorithmen</span><span lang="en">Own list, independent of algorithms</span></td></tr>
+    </tbody>
+  </table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="community" aria-labelledby="h-community">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">08 · Community</p><h2 class="ch__title" id="h-community">The Happy Pack.</h2><p class="ch__intro"><span lang="de">Vorsichtige Menschen vertrauen anderen Hundehalter*innen mehr als einer Marke<sup class="src"><a href="#q5">[5]</a></sup>. Deshalb baue ich eine Community, die selbst Content produziert.</span><span lang="en">Cautious people trust other dog owners more than a brand<sup class="src"><a href="#q5">[5]</a></sup>. That's why I'm building a community that produces content itself.</span></p></header>
+<div class="stack">
+<p class="hashtag" data-reveal aria-label="Hashtag happy rami" data-label-en="Hashtag happy rami">#happyrami</p>
+<div class="g3">
+  <div class="card" data-reveal><span class="card__n">01</span><h3>#happyrami</h3><p><span lang="de">Kund*innen posten ihre Hunde, die besten werden im Profil gefeatured – mit Erlaubnis und kleiner Gratis-Probe als Dankeschön.</span><span lang="en">Customers post their dogs and the best ones get featured on the profile, with permission and a small free sample as a thank-you.</span></p></div>
+  <div class="card" data-reveal><span class="card__n">02</span><h3>Happy Walks</h3><p><span lang="de">Community-Spaziergänge in der Stadt: Online wird offline – und daraus entsteht neuer Content.</span><span lang="en">Community walks in the city: online becomes offline, and that creates new content.</span></p></div>
+  <div class="card" data-reveal><span class="card__n">03</span><h3><span lang="de">Broadcast-Kanal</span><span lang="en">Broadcast channel</span></h3><p><span lang="de">„The Happy Pack“ auf Instagram: exklusive Codes und neue Sorten, bevor sie im Shop sind.</span><span lang="en">“The Happy Pack” on Instagram: exclusive codes and new flavours before they're in the shop.</span></p></div>
+  <div class="card" data-reveal><span class="card__n">04</span><h3><span lang="de">Rami antwortet</span><span lang="en">Rami replies</span></h3><p><span lang="de">Kommentare werden konsequent in Ramis Stimme beantwortet – die Marke bekommt eine Persönlichkeit.</span><span lang="en">Comments are consistently answered in Rami's voice, which gives the brand a personality.</span></p></div>
+  <div class="card" data-reveal><span class="card__n">05</span><h3><span lang="de">Community entscheidet</span><span lang="en">Community decides</span></h3><p><span lang="de">Umfragen zu neuen Sorten oder dem Namen einer Limited Edition.</span><span lang="en">Polls on new flavours or the name of a limited edition.</span></p></div>
+  <div class="card card--later" data-reveal><span class="card__n">06</span><h3>Merch <span class="badge"><span lang="de">später</span><span lang="en">later</span></span></h3><p><span lang="de">Bandanas, Leinen &amp; Totebags im happy-rami-Design als Ausbaustufe.</span><span lang="en">Bandanas, leads &amp; tote bags in happy rami design as a later stage.</span></p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="instagram" aria-labelledby="h-instagram">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">09 · <span lang="de">Instagram-Profil</span><span lang="en">Instagram profile</span></p><h2 class="ch__title" id="h-instagram"><span lang="de">Jedes Detail mit Absicht.</span><span lang="en">Every detail on purpose.</span></h2><p class="ch__intro"><span lang="de">So würde das Profil von happy rami aussehen – und warum ich jedes Element so gesetzt habe.</span><span lang="en">This is what the happy rami profile would look like, and why I placed every element the way I did.</span></p></header>
+<div class="stack">
+<div class="ig">
+  <div class="ig__phone" data-reveal role="img" aria-label="Mockup des Instagram-Profils von happy rami" data-label-en="Mockup of the happy rami Instagram profile">
+    <div class="ig__screen" aria-hidden="true">
+      <div class="ig__bar"><span>9:41</span><span>●●●</span></div>
+      <div class="ig__user"><span>happyrami</span><span>☰</span></div>
+      <div class="ig__head">
+        <div class="ig__ava"><span><img src="hr-logo.webp" width="544" height="367" alt="" loading="lazy" decoding="async"></span></div>
+        <div class="ig__stats"><div><b>24</b><small><span lang="de">Beiträge</span><span lang="en">posts</span></small></div><div><b><span lang="de">1.208</span><span lang="en">1,208</span></b><small>Follower</small></div><div><b>87</b><small><span lang="de">Gefolgt</span><span lang="en">following</span></small></div></div>
+      </div>
+      <div class="ig__bio">
+        <div class="ig__name">happy rami Premium Hundesnacks</div>
+        <div class="ig__cat">Haustierbedarf</div>
+        <p>Premium-Hundesnacks mit echten Zutaten 🐾
+Ohne Zucker &amp; künstliche Zusätze · Made in DE
+Share the happy ➜ #happyrami
+🎁 10 % für Newsletter-Fans 👇</p>
+        <div class="ig__link">🔗 10 % sichern – Newsletter und 4 weitere</div>
+      </div>
+      <div class="ig__btns"><span class="is-primary">Folgen</span><span>Nachricht</span><span>Shop ansehen</span></div>
+      <ul class="ig__hl">
+        <li><i class="c-pouch">📖</i>Story</li>
+        <li><i class="c-blush">🦴</i>Sorten</li>
+        <li><i class="c-blue">⭐</i>Rami testet</li>
+        <li><i class="c-sage">🐾</i>Happy Pack</li>
+        <li><i class="c-sand">📍</i>Happy Walks</li>
+        <li><i class="c-soft">❓</i>Zutaten &amp; FAQ</li>
+        <li><i class="c-butter">💬</i>Bewertungen</li>
+      </ul>
+      <div class="ig__tabs"><span>▦</span><span>▷</span><span>☺</span></div>
+      <div class="ig__grid">
+        <div class="tile c-navy"><span class="tile__pin"></span>▶ Rami<br>vs. Ray</div>
+        <div class="tile c-pouch"><span class="tile__pin"></span>Unsere<br>3 Sorten →</div>
+        <div class="tile c-sage"><span class="tile__pin"></span>Happy Box<br>−10 %</div>
+        <div class="tile"><img src="assets/img/w/polaroid-2-400.webp" width="400" height="400" alt="" loading="lazy" decoding="async"><span class="on-img">▶ Rami testet</span></div>
+        <div class="tile"><img src="hr-ad.webp" width="620" height="1040" alt="" loading="lazy" decoding="async"><span class="on-img">Echte Zutaten</span></div>
+        <div class="tile c-blue">#happyrami<br>of the week</div>
+        <div class="tile c-blush">▶ Dating<br>Diaries</div>
+        <div class="tile c-sand">Zutaten<br>erklärt</div>
+        <div class="tile c-lime">Happy Walk<br>📍 Sonntag</div>
+      </div>
+    </div>
+  </div>
+  <div class="ig__notes">
+    <div class="note" data-reveal><b><span lang="de">Name-Feld als Keyword-Platz</span><span lang="en">Name field as keyword space</span></b><p><code>happy rami Premium Hundesnacks</code> <span class="counter"><span lang="de">30/30 Zeichen</span><span lang="en">30/30 characters</span></span></p><p><span lang="de">Das Name-Feld ist bis zu 30 Zeichen lang und durchsuchbar<sup class="src"><a href="#q14">[14]</a></sup>. Ich habe es genutzt, um Markennamen und das wichtigste Suchwort zu kombinieren: Wer „Premium Hundesnacks“ sucht, findet happy rami.</span><span lang="en">The name field is up to 30 characters long and searchable<sup class="src"><a href="#q14">[14]</a></sup>. I used it to combine the brand name with the most important search term: whoever searches for “Premium Hundesnacks” (premium dog treats) finds happy rami.</span></p></div>
+    <div class="note" data-reveal><b><span lang="de">Bio mit klarer Struktur</span><span lang="en">Bio with a clear structure</span></b><p class="biobox">Premium-Hundesnacks mit echten Zutaten 🐾
+Ohne Zucker &amp; künstliche Zusätze · Made in DE
+Share the happy ➜ #happyrami
+🎁 10 % für Newsletter-Fans 👇</p><p><span class="counter"><span lang="de">144/150 Zeichen</span><span lang="en">144/150 characters</span></span> <span lang="de">Produktversprechen → Qualitätsbelege → Claim &amp; Hashtag → Call-to-Action. Instagrams Suche nutzt Keywords aus Name und Bio<sup class="src"><a href="#q14">[14]</a></sup>, deshalb stehen konkrete Belege statt leerer Premium-Floskeln drin.</span><span lang="en">Product promise → proof of quality → claim &amp; hashtag → call to action. Instagram's search uses keywords from name and bio<sup class="src"><a href="#q14">[14]</a></sup>, so it contains concrete proof instead of empty premium phrases.</span></p></div>
+    <div class="note" data-reveal><b><span lang="de">Der Code kommt per Newsletter</span><span lang="en">The code comes via newsletter</span></b><p><span lang="de">Ich habe mich bewusst dagegen entschieden, den Rabattcode offen in die Bio zu schreiben. Wer ihn will, meldet sich zum Newsletter an – so baue ich eine eigene E-Mail-Liste auf, die unabhängig vom Algorithmus funktioniert.</span><span lang="en">I deliberately decided against putting the discount code openly in the bio. Whoever wants it signs up for the newsletter, which builds an email list of our own that works independently of the algorithm.</span></p></div>
+    <div class="note" data-reveal><b><span lang="de">5 Links – alle messbar</span><span lang="en">5 links, all measurable</span></b><p><span lang="de">Instagram erlaubt bis zu 5 Links<sup class="src"><a href="#q14">[14]</a></sup>: Newsletter, Shop/Happy Box, Unsere Story, Happy Walks, Bewertungen. Jeder Link bekommt UTM-Parameter (<code>?utm_source=instagram</code>), damit ich sehe, welcher Link wirklich verkauft.</span><span lang="en">Instagram allows up to 5 links<sup class="src"><a href="#q14">[14]</a></sup>: newsletter, shop/Happy Box, our story, Happy Walks, reviews. Every link gets UTM parameters (<code>?utm_source=instagram</code>) so I can see which link actually sells.</span></p></div>
+    <div class="note" data-reveal><b><span lang="de">Highlights entlang der Customer Journey</span><span lang="en">Highlights along the customer journey</span></b><p><span lang="de">Story → Sorten → Rami testet → Happy Pack → Happy Walks → Zutaten &amp; FAQ → Bewertungen. Die Reihenfolge folgt den Fragen einer neuen Besucherin: Wer seid ihr? Was gibt es? Kann ich euch vertrauen?</span><span lang="en">Story → flavours → Rami tests → Happy Pack → Happy Walks → ingredients &amp; FAQ → reviews. The order follows the questions of a new visitor: who are you? What do you offer? Can I trust you?</span></p></div>
+    <div class="note" data-reveal><b><span lang="de">Grid-Rhythmus &amp; fixierte Beiträge</span><span lang="en">Grid rhythm &amp; pinned posts</span></b><p><span lang="de">Pro Reihe: Reel → Produkt → Community. Drei fixierte Beiträge beantworten die wichtigsten Fragen sofort: die Story („Rami vs. Ray“), die Sorten und die Happy Box als Einstieg.</span><span lang="en">Each row: reel → product → community. Three pinned posts answer the most important questions straight away: the story (“Rami vs. Ray”), the flavours and the Happy Box as an entry point.</span></p></div>
+  </div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="newsletter" aria-labelledby="h-newsletter">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">10 · Newsletter</p><h2 class="ch__title" id="h-newsletter"><span lang="de">Vom Follower zur Kundin.</span><span lang="en">From follower to customer.</span></h2><p class="ch__intro"><span lang="de">Die Willkommensserie erzählt die Story weiter – und führt behutsam zum ersten Kauf.</span><span lang="en">The welcome series continues the story and gently leads to the first purchase.</span></p></header>
+<div class="stack">
+<ol class="nl" data-reveal>
+  <li><small><span lang="de">Einstieg</span><span lang="en">Entry</span></small><b><span lang="de">Bio-Link</span><span lang="en">Bio link</span></b><span><span lang="de">„10 % sichern“</span><span lang="en">“Get 10 %”</span></span></li>
+  <li><small><span lang="de">Anmeldung</span><span lang="en">Sign-up</span></small><b>Newsletter</b><span><span lang="de">E-Mail + Name des Hundes</span><span lang="en">Email + the dog's name</span></span></li>
+  <li><small><span lang="de">Mail 1</span><span lang="en">Email 1</span></small><b><span lang="de">Dein Code</span><span lang="en">Your code</span></b><span><span lang="de">Rami stellt sich vor</span><span lang="en">Rami introduces himself</span></span></li>
+  <li><small><span lang="de">Mail 2</span><span lang="en">Email 2</span></small><b><span lang="de">Die Story</span><span lang="en">The story</span></b><span><span lang="de">Rami, Kira &amp; Ray</span><span lang="en">Rami, Kira &amp; Ray</span></span></li>
+  <li><small><span lang="de">Mail 3</span><span lang="en">Email 3</span></small><b>Bestseller</b><span><span lang="de">Sorten &amp; Bewertungen</span><span lang="en">Flavours &amp; reviews</span></span></li>
+</ol>
+<div class="tbl-wrap" data-reveal>
+  <table class="tbl">
+    <caption><span lang="de">KPI-Übersicht – woran ich Erfolg messe</span><span lang="en">KPI overview: how I measure success</span></caption>
+    <thead><tr><th>Phase</th><th><span lang="de">Ziel</span><span lang="en">Goal</span></th><th>KPIs</th></tr></thead>
+    <tbody>
+      <tr><td>See</td><td><span lang="de">Bekanntheit</span><span lang="en">Awareness</span></td><td><span lang="de">Reichweite, Views, Follower-Zuwachs</span><span lang="en">Reach, views, follower growth</span></td></tr>
+      <tr><td>Think</td><td><span lang="de">Vertrauen</span><span lang="en">Trust</span></td><td><span lang="de">Saves, Shares, Profilbesuche, Link-Klicks</span><span lang="en">Saves, shares, profile visits, link clicks</span></td></tr>
+      <tr><td>Do</td><td><span lang="de">Erstkauf</span><span lang="en">First purchase</span></td><td><span lang="de">Newsletter-Anmeldungen, Conversion-Rate, CPA, ROAS</span><span lang="en">Newsletter sign-ups, conversion rate, CPA, ROAS</span></td></tr>
+      <tr><td>Care</td><td><span lang="de">Wiederkauf</span><span lang="en">Repeat purchase</span></td><td><span lang="de">Öffnungsrate, Wiederkaufrate, CLV, #happyrami-Posts</span><span lang="en">Open rate, repeat purchase rate, CLV, #happyrami posts</span></td></tr>
+    </tbody>
+  </table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="ausblick" aria-labelledby="h-ausblick">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">11 · <span lang="de">Ausblick</span><span lang="en">Outlook</span></p><h2 class="ch__title" id="h-ausblick"><span lang="de">Was als Nächstes kommt.</span><span lang="en">What comes next.</span></h2><p class="ch__intro"><span lang="de">Das Marketingkonzept wächst weiter. Ein umfangreicheres Konzept für happy rami wird aktuell ausgearbeitet. Diese vier Bausteine kommen als Nächstes dazu.</span><span lang="en">The marketing concept keeps growing. A more extensive concept for happy rami is currently being developed. These four building blocks come next.</span></p></header>
+<div class="stack">
+<ol class="outlook" data-reveal>
+  <li class="is-wip"><span class="st"><span lang="de">In Arbeit</span><span lang="en">In progress</span></span><b><span lang="de">Contentplan</span><span lang="en">Content plan</span></b><p><span lang="de">Redaktionsplan für 4 Wochen auf TikTok, Instagram und Pinterest.</span><span lang="en">Editorial plan for 4 weeks on TikTok, Instagram and Pinterest.</span></p></li>
+  <li class="is-wip"><span class="st"><span lang="de">In Arbeit</span><span lang="en">In progress</span></span><b><span lang="de">Content-Serien</span><span lang="en">Content series</span></b><p><span lang="de">Feste Formate wie „Rami testet“ und „Dating Diaries“.</span><span lang="en">Regular formats such as “Rami tests” and “Dating Diaries”.</span></p></li>
+  <li><span class="st">Coming soon</span><b><span lang="de">Aktionen &amp; Influencer</span><span lang="en">Promotions &amp; influencers</span></b><p><span lang="de">Saisonale Aktionen und Kooperationen mit Hunde-Creator*innen.</span><span lang="en">Seasonal promotions and collaborations with dog creators.</span></p></li>
+  <li><span class="st">Coming soon</span><b><span lang="de">KPIs &amp; Budget</span><span lang="en">KPIs &amp; budget</span></b><p><span lang="de">Zielwerte pro Funnel-Stufe und Budget pro Kanal.</span><span lang="en">Target values per funnel stage and budget per channel.</span></p></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="sources" id="quellen" aria-labelledby="h-quellen">
+  <div class="wrap">
+    <h2 id="h-quellen"><span lang="de">Quellen</span><span lang="en">Sources</span></h2>
+    <ol>
+      <li id="q1"><span lang="de">IVH/ZZF: Pressemitteilung „Der deutsche Heimtiermarkt 2025“</span><span lang="en">IVH/ZZF: press release “Der deutsche Heimtiermarkt 2025” (German pet market 2025)</span> – <a href="https://www.zzf.de/fileadmin/ZZF/Pressemeldungen/2026/2026_04_27_Marktdaten_der_Heimtierbranche/IVH_ZZF_PM_Der_Deutsche_Heimtiermarkt_2025.pdf" target="_blank" rel="noopener noreferrer">zzf.de</a></li>
+      <li id="q2"><span lang="de">IVH/ZZF: Der deutsche Heimtiermarkt 2025 – Struktur &amp; Umsatzdaten</span><span lang="en">IVH/ZZF: Der deutsche Heimtiermarkt 2025, structure &amp; sales data</span> – <a href="https://www.zzf.de/fileadmin/ZZF/Dokumente/Heimtiermarkt/Marktdaten_2025/ZZF_IVH_Der_deutsche_Heimtiermarkt_2025.pdf" target="_blank" rel="noopener noreferrer">zzf.de</a></li>
+      <li id="q3">onlinemarktplatz.de: Pet Economy im E-Commerce – <a href="https://onlinemarktplatz.de/267337/pet-economy-im-e-commerce/" target="_blank" rel="noopener noreferrer">onlinemarktplatz.de</a></li>
+      <li id="q4"><span lang="de">Stuttgarter Zeitung: YouGov-Studie im Auftrag von ZooRoyal, 2026</span><span lang="en">Stuttgarter Zeitung: YouGov study commissioned by ZooRoyal, 2026</span> – <a href="https://www.stuttgarter-zeitung.de/panorama/gen-z-vs-boomer-sind-junge-hundehalter-strenger-als-aeltere-79566161.html" target="_blank" rel="noopener noreferrer">stuttgarter-zeitung.de</a></li>
+      <li id="q5">Pet Worldwide: Understanding Germany's dog owners, 2026 – <a href="https://www.petworldwide.net/content-1/news/2026/06/11/free/understanding-germanys-dog-owners.html" target="_blank" rel="noopener noreferrer">petworldwide.net</a></li>
+      <li id="q6"><span lang="de">Mintel: Tierfutter Markt Report 2026 – Deutschland</span><span lang="en">Mintel: pet food market report 2026, Germany</span> – <a href="https://store.mintel.com/de/reports/deutschland-haustierfutter-markt-report" target="_blank" rel="noopener noreferrer">mintel.com</a></li>
+      <li id="q7">Metricool: No country for old content – <a href="https://newsletter.metricool.com/p/no-country-for-old-content" target="_blank" rel="noopener noreferrer">metricool.com</a></li>
+      <li id="q8"><span lang="de">Utopia: ARD/ZDF-Medienstudie 2025</span><span lang="en">Utopia: ARD/ZDF media study 2025</span> – <a href="https://utopia.de/utopia-insights/ardzdf-medienstudie-zwischen-podcasts-social-video-und-digitalem-wandel/" target="_blank" rel="noopener noreferrer">utopia.de</a></li>
+      <li id="q9"><span lang="de">onlinemarketing.de: ARD/ZDF-Medienstudie 2025</span><span lang="en">onlinemarketing.de: ARD/ZDF media study 2025</span> – <a href="https://onlinemarketing.de/cases/ard-zdf-medienstudie-2025" target="_blank" rel="noopener noreferrer">onlinemarketing.de</a></li>
+      <li id="q10"><span lang="de">Tagesspiegel: Jugend-Digitalstudie 2025 (Postbank)</span><span lang="en">Tagesspiegel: youth digital study 2025 (Postbank)</span> – <a href="https://www.tagesspiegel.de/gesellschaft/medien/jugend-digitalstudie-2025-grosse-social-media-plattformen-verlieren-jugendliche-nutzer-15040710.html" target="_blank" rel="noopener noreferrer">tagesspiegel.de</a></li>
+      <li id="q11"><span lang="de">retail-news.de: VAFO übernimmt Pets Deli</span><span lang="en">retail-news.de: VAFO acquires Pets Deli</span> – <a href="https://retail-news.de/vafo-uebernahme-pets-deli-deutschland/" target="_blank" rel="noopener noreferrer">retail-news.de</a></li>
+      <li id="q12"><span lang="de">Interzoo: Aussteller PETS DELI Tonius GmbH</span><span lang="en">Interzoo: exhibitor PETS DELI Tonius GmbH</span> – <a href="https://www.interzoo.com/en/exhibitors/pets-deli-tonius-gmbh-2498547" target="_blank" rel="noopener noreferrer">interzoo.com</a></li>
+      <li id="q13"><span lang="de">hundeo.com: Pets Deli Hundefutter Test 2026</span><span lang="en">hundeo.com: Pets Deli dog food review 2026</span> – <a href="https://www.hundeo.com/hundefutter/marken/pets-deli" target="_blank" rel="noopener noreferrer">hundeo.com</a></li>
+      <li id="q14"><span lang="de">Hootsuite: Instagram-Bio – Specs (Name-Feld, Bio, Links) und Suche</span><span lang="en">Hootsuite: Instagram bio specs (name field, bio, links) and search</span> – <a href="https://blog.hootsuite.com/fr/instagram-bio/" target="_blank" rel="noopener noreferrer">hootsuite.com</a>, <a href="https://blog.hootsuite.com/instagram-bio-ideas/" target="_blank" rel="noopener noreferrer">hootsuite.com</a></li>
+      <li id="q15"><span lang="de">Der Rudelreport, Webinar-Folien 10/2025</span><span lang="en">Der Rudelreport, webinar slides 10/2025</span> – <a href="https://www.petonline.de/_Resources/Persistent/a/5/4/6/a546e044572b2a059e7d993c7ce7a184efda2385/Webinar-Rudelreport-10-2025_Folien.pdf" target="_blank" rel="noopener noreferrer">petonline.de</a></li>
+    </ol>
+    <p class="disclaimer"><span lang="de">happy rami ist eine fiktive Marke, entwickelt als Portfolio-Projekt. Rami, Kira und Ray sind echte Hunde.</span><span lang="en">happy rami is a fictional brand, developed as a portfolio project. Rami, Kira and Ray are real dogs.</span></p>
+  </div>
+</section>
+
+
+  <section class="pnext" aria-labelledby="t-next">
+    <div class="wrap pnext__in">
+      <div>
+        <p class="pnext__label"><span lang="de">Nächstes Projekt</span><span lang="en">Next project</span></p>
+        <h2 class="pnext__title" id="t-next"><a href="knetae.html">knetä</a></h2>
+        <p class="pnext__text"><span lang="de">Packaging für eine vegane Spielknete, plus Vorschlag für eine neue Markenrichtung.</span><span lang="en">Packaging for a vegan play dough, plus a proposal for a new brand direction.</span></p>
+        <div class="pnext__cta">
+          <a class="btn btn--solid" href="knetae.html"><span lang="de">Projekt ansehen</span><span lang="en">View project</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <a class="btn" href="index.html#arbeiten"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+          <a class="btn" href="index.html#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span></a>
+        </div>
+      </div>
+      <a class="pnext__card" href="knetae.html" tabindex="-1" aria-hidden="true"><span class="pnext__media vt-knetae"><picture><source type="image/avif" srcset="assets/img/w/knetae-neu-480.avif 480w, assets/img/w/knetae-neu-640.avif 640w, assets/img/w/knetae-neu-960.avif 960w, assets/img/w/knetae-neu-1440.avif 1440w" sizes="(max-width: 860px) 92vw, 520px"><img src="assets/img/w/knetae-neu-960.webp" srcset="assets/img/w/knetae-neu-480.webp 480w, assets/img/w/knetae-neu-640.webp 640w, assets/img/w/knetae-neu-960.webp 960w, assets/img/w/knetae-neu-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 520px" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture></span></a>
+    </div>
+  </section>
 </main>
 
-<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Großansicht"><button type="button" aria-label="Schließen">×</button><img alt=""></div>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© <span data-year>2026</span> Nikol Leer</span>
+    <nav aria-label="Fußzeile" data-label-en="Footer">
+      <a href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" type="application/pdf"><span lang="de">Lebenslauf (PDF)</span><span lang="en">CV (PDF, German)</span></a>
+      <a href="#top"><span lang="de">Nach oben</span><span lang="en">Back to top</span></a>
+    </nav>
+  </div>
+</footer>
 
-<footer class="footer"><div class="wrap"><span>© <span id="year"></span> Nikol Leer</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">nach oben ↑</a></div></footer>
-
-<script>
-(function () {
-  "use strict";
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  /* Farbcodes kopieren */
-  document.querySelectorAll(".swatch").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var hex = b.getAttribute("data-hex");
-      function done() { b.classList.add("copied"); setTimeout(function () { b.classList.remove("copied"); }, 1600); }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(hex).then(done, done); else done();
-    });
-  });
-
-  /* Zähler */
-  function countUp(el) {
-    var end = parseFloat(el.getAttribute("data-count")), dec = +(el.getAttribute("data-dec") || 0);
-    if (isNaN(end) || reduce) return;
-    var t0 = null, dur = 1400;
-    function fmt(v) { return v.toFixed(dec).replace(".", ","); }
-    function tick(t) { if (!t0) t0 = t; var k = Math.min((t - t0) / dur, 1); k = 1 - Math.pow(1 - k, 3);
-      el.textContent = fmt(end * k); if (k < 1) requestAnimationFrame(tick); else el.textContent = fmt(end); }
-    requestAnimationFrame(tick);
-  }
-
-  /* Scroll-Reveal */
-  var els = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduce) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        en.target.classList.add("is-visible");
-        en.target.querySelectorAll("[data-count]").forEach(countUp);
-        io.unobserve(en.target);
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    els.forEach(function (el) { io.observe(el); });
-  } else {
-    els.forEach(function (el) { el.classList.add("is-visible"); });
-  }
-
-  /* Ads vergrößern */
-  var lbx=document.getElementById("lbx"),lbi=lbx.querySelector("img");
-  document.querySelectorAll(".ad__btn").forEach(function(b){b.addEventListener("click",function(){lbi.src=b.getAttribute("data-src");lbi.alt=b.querySelector("img").alt;lbx.classList.add("is-open");lbx.querySelector("button").focus();});});
-  lbx.addEventListener("click",function(e){if(e.target!==lbi)lbx.classList.remove("is-open");});
-  document.addEventListener("keydown",function(e){if(e.key==="Escape")lbx.classList.remove("is-open");});
-})();
-</script>
+<dialog class="lb lb--img" id="zoom" aria-label="Großansicht" data-label-en="Large view">
+  <button class="lb__close" type="button" data-close aria-label="Schließen" data-label-en="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <img alt="">
+</dialog>
 </body>
 </html>

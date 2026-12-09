@@ -1,496 +1,253 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-title-de="REPLAB – Neukunden-Kampagne | Nikol Leer" data-title-en="REPLAB – New-customer campaign | Nikol Leer">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
 <title>REPLAB – Neukunden-Kampagne | Nikol Leer</title>
-<meta name="description" content="REPLAB: fiktive Sportnahrungsmarke und Neukunden-Kampagne für ein Protein-Probierset – Story-Ads, A/B-Varianten, Motion und Webshop-Banner von Nikol Leer.">
-<meta name="theme-color" content="#0e0e10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e10'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='40' fill='%23d4ff3a'%3ER%3C/text%3E%3C/svg%3E">
-<style>
-@font-face{font-family:"Poppins";src:url("poppins-bold.woff") format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"Poppins";src:url("poppins-medium.woff") format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"DM Sans";src:url("dmsans.woff") format("woff");font-weight:100 1000;font-display:swap}
-@font-face{font-family:"Typewriter";src:url("libmono-bold.woff") format("woff");font-weight:700;font-display:swap}
-
-:root{
-  --ink:#0e0e10; --ink-2:#17171c; --paper:#f6f4f0; --paper-2:#ece8e1;
-  --text:#18181b; --muted:#6b6b73; --line:rgba(0,0,0,.1);
-  --accent:#8c60e8; --accent-soft:#e9e1fb; --lime:#d6f26a;
-  /* REPLAB Markenfarben */
-  --rl-black:#0e0e10; --rl-neon:#d4ff3a; --rl-vanilla:#f2cea0; --rl-cream:#fae0c1; --rl-light:#fef3da;
-  --radius:22px; --ease:cubic-bezier(.2,.8,.2,1);
-  --wrap:min(1180px, 100% - 48px);
-  --mono:"Typewriter","Courier New",monospace;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{max-width:100%;height:auto;display:block}
-a{color:inherit}
-button{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{width:var(--wrap);margin-inline:auto}
-h1,h2,h3,h4{font-family:"Poppins",sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0}
-p{margin:0 0 14px}
-.hl{color:var(--accent)}
-
-/* ---------- Nav ---------- */
-.nav{position:fixed;inset:16px 0 auto;z-index:50;pointer-events:none}
-.nav__inner{width:var(--wrap);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 22px;border-radius:999px;pointer-events:auto;background:rgba(246,244,240,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.08)}
-.logo{font-family:"Poppins",sans-serif;font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.03em}
-.logo .k,.logo .dot{color:var(--accent)}
-.nav__links{display:flex;gap:6px;list-style:none;margin:0;padding:0}
-.nav__links a{display:block;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;transition:background .25s}
-.nav__links a:hover{background:rgba(140,96,232,.15)}
-.nav__links a.back{background:var(--ink);color:#fff}
-.nav__links a.back:hover{background:var(--accent)}
-
-/* ---------- Hero ---------- */
-.hero{background:radial-gradient(110% 90% at 70% 30%,var(--rl-light) 0%,var(--rl-cream) 45%,var(--rl-vanilla) 100%);padding:150px 0 80px;position:relative;overflow:hidden}
-.hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
-.hero__tag{display:inline-flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.chip{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1.5px solid var(--rl-black);color:var(--rl-black);background:rgba(255,255,255,.5)}
-.chip--fill{background:var(--rl-black);color:var(--rl-neon)}
-.chip--neon{background:var(--rl-neon);border-color:var(--rl-neon)}
-.hero__brand{width:min(100%,300px);margin-bottom:22px}
-.hero h1{font-size:clamp(40px,5.6vw,72px);letter-spacing:-.04em;color:var(--rl-black)}
-.hero h1 em{font-style:normal;background:var(--rl-black);color:var(--rl-neon);padding:0 .18em;border-radius:.12em;display:inline-block}
-.hero__lead{font-size:clamp(18px,1.6vw,21px);color:#3d3326;max-width:44ch;margin:22px 0 28px}
-.meta{display:grid;grid-template-columns:repeat(3,auto);gap:14px 34px;justify-content:start;margin:0}
-.meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7a6650}
-.meta dd{margin:2px 0 0;font-weight:600;color:var(--rl-black)}
-.hero__phone{display:grid;place-items:center}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:46px;position:relative;z-index:1}
-.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid rgba(14,14,16,.15);color:var(--rl-black);transition:all .25s var(--ease)}
-.toc a:hover{background:var(--rl-black);color:var(--rl-neon);transform:translateY(-2px)}
-
-/* Handy-Rahmen */
-.phone{position:relative;width:min(100%,300px);aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 0 0 9px var(--rl-black),0 40px 80px rgba(90,55,15,.28)}
-.phone img,.phone video{width:100%;height:100%;object-fit:cover}
-.hero .phone{transform:rotate(3deg);animation:bob 6s ease-in-out infinite}
-@keyframes bob{50%{transform:rotate(1.5deg) translateY(-10px)}}
-
-/* ---------- Sections ---------- */
-.section{padding:clamp(80px,10vw,130px) 0;position:relative}
-.section--white{background:#fff}
-.section--dark{background:var(--ink);color:#e9e9ee}
-.section--dark .sec-intro,.section--dark p{color:#c3c3cc}
-.section--dark .sec-num{color:var(--rl-neon)}
-.sec-head{margin-bottom:44px;max-width:760px}
-.sec-num{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.1em}
-.sec-title{font-size:clamp(34px,5vw,58px);margin:10px 0 16px}
-.sec-intro{font-size:18px;color:#3c3c44}
-.why{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin-top:26px;font-size:16px}
-.why b{font-family:"Poppins",sans-serif;display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
-.why p:last-child{margin:0}
-.section--dark .why{background:rgba(212,255,58,.08);border-left-color:var(--rl-neon);color:#e9e9ee}
-.section--dark .why b{color:var(--rl-neon)}
-
-/* 01 Idee */
-.idea{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.idea__card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.04);transition:transform .35s var(--ease),box-shadow .35s}
-.idea__card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.08)}
-.idea__card .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--rl-black);color:var(--rl-neon);font-family:"Poppins",sans-serif;font-weight:700;margin-bottom:16px}
-.idea__card h3{font-size:21px;margin-bottom:8px}
-.idea__card p{margin:0;color:#3c3c44;font-size:16px}
-.target{display:flex;gap:14px;align-items:flex-start;margin-top:18px;background:var(--rl-black);color:#fff;border-radius:var(--radius);padding:22px 26px}
-.target b{flex:none;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:6px 12px;border-radius:999px;margin-top:2px}
-.target p{margin:0;color:#e9e9ee}
-
-/* 02 Marke */
-.brand{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.brand__logo{position:relative;background-color:#fff;background-image:linear-gradient(rgba(14,14,16,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(14,14,16,.07) 1px,transparent 1px);background-size:24px 24px;background-position:center;border-radius:var(--radius);box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;padding:50px 30px;min-height:300px}
-.brand__logo img{width:min(100%,360px);filter:drop-shadow(0 14px 22px rgba(0,0,0,.18))}
-.brand__logo .label{position:absolute;left:18px;bottom:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.brand__info{background:var(--paper);border-radius:var(--radius);padding:30px}
-.brand__info h3{font-size:20px;margin-bottom:10px}
-.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 24px}
-.swatch{border:0;padding:0;text-align:left;cursor:pointer;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s}
-.swatch:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
-.swatch i{display:block;height:62px}
-.swatch span{display:block;padding:8px 10px 10px}
-.swatch b{display:block;font-size:13px}
-.swatch code{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.swatch.copied code::after{content:" ✓";color:var(--accent)}
-.type{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.type li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font-size:15px}
-.type li span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-
-.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.reason{background:var(--rl-black);color:#fff;border-radius:18px;padding:22px}
-.reason__who{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:4px 10px;border-radius:999px;margin-bottom:12px;font-weight:700}
-.reason h3{font-size:18px;margin-bottom:6px}
-.reason p{font-size:14.5px;color:#c9c9d1;margin:0}
-
-/* 03 KI-Workflow */
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.ba__pair{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:22px}
-.ba__pair h3{font-size:18px;color:#fff;margin-bottom:14px}
-.ba__imgs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}
-.ba__imgs figure{margin:0}
-.ba__imgs img{border-radius:14px;aspect-ratio:9/16;object-fit:cover;width:100%;cursor:zoom-in}
-.ba__imgs figcaption{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--rl-neon);margin-top:8px;text-align:center}
-.ba__arrow{font-size:26px;color:var(--rl-neon)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;counter-reset:s}
-.step{border:1.5px dashed rgba(255,255,255,.22);border-radius:16px;padding:20px;transition:border-color .3s,background .3s}
-.step:hover{border-color:var(--rl-neon);background:rgba(212,255,58,.05)}
-.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:var(--mono);font-size:12px;color:var(--rl-neon);margin-bottom:8px}
-.step h4{font-size:16px;color:#fff;margin-bottom:6px}
-.step p{font-size:14px;margin:0}
-
-/* 04 Ads */
-.motif{margin-top:10px}
-.motif + .motif{margin-top:60px}
-.motif__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:22px}
-.motif__head h3{font-size:24px}
-.motif__head span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.ad{margin:0}
-.ad__btn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;border-radius:22px;overflow:hidden;box-shadow:0 0 0 7px var(--rl-black),0 24px 50px rgba(0,0,0,.18);transition:transform .45s var(--ease)}
-.ad__btn:hover{transform:translateY(-8px) rotate(-1deg)}
-.ad__btn img{width:100%;aspect-ratio:9/16;object-fit:cover}
-.ad figcaption{margin-top:22px}
-.ad .tag{display:inline-block;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:var(--rl-neon);color:var(--rl-black);padding:5px 11px;border-radius:999px;font-weight:700}
-.ad .tag i{font-style:normal;opacity:.6;margin-right:6px}
-.ad h4{font-size:18px;margin:10px 0 6px}
-.ad p{font-size:15px;color:#3c3c44;margin:0}
-.ad p b{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);display:block;margin-bottom:2px}
-.swipe{display:none;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:-8px 0 12px}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:60px}
-.kpi{background:var(--paper);border-radius:18px;padding:20px 22px}
-.kpi b{display:block;font-family:"Poppins",sans-serif;font-size:20px;color:var(--rl-black)}
-.kpi small{color:var(--muted);font-size:14px}
-
-/* 05 Motion */
-.motion{display:grid;grid-template-columns:1fr 1fr;gap:40px;justify-items:center}
-.motion figure{margin:0;display:grid;justify-items:center;gap:22px}
-.motion .phone{width:min(100%,320px);box-shadow:0 0 0 9px #2a2a31,0 30px 70px rgba(0,0,0,.5)}
-.motion figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--rl-neon);text-align:center}
-.timeline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:44px}
-.timeline span{font-family:var(--mono);font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 12px;color:#e9e9ee}
-.timeline span b{color:var(--rl-neon);margin-right:6px}
-
-/* 06 Banner */
-.banner{margin:0}
-.banner + .banner{margin-top:28px}
-.banner img{width:100%;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.12);cursor:zoom-in}
-.banner figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:12px}
-.banner-row{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:center;margin-top:28px}
-.banner-row .banner + .banner{margin-top:0}
-.banner-row .note{background:#fff;border-radius:var(--radius);padding:28px}
-.banner-row .note h3{font-size:20px;margin-bottom:8px}
-.banner-row .note p:last-child{margin:0}
-
-/* Abschluss */
-.back-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:40px 0 70px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;background:var(--ink);color:#fff;transition:transform .3s var(--ease),background .3s}
-.btn:hover{transform:translateY(-2px);background:var(--accent)}
-.btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn--ghost:hover{color:#fff}
-.footer{background:var(--ink);color:rgba(255,255,255,.5);font-size:14px}
-.footer .wrap{display:flex;justify-content:space-between;gap:12px;padding:26px 0;flex-wrap:wrap}
-.footer a{text-decoration:none}.footer a:hover{color:#fff}
-
-/* Lightbox */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,18,.9);display:none;place-items:center;padding:24px}
-.lb.is-open{display:grid}
-.lb img{max-width:min(100%,1600px);max-height:90vh;width:auto;border-radius:14px}
-.lb__close{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
-
-.hero__grid>*,.brand>*,.ba>*,.motion>*,.banner-row>*{min-width:0}
-/* Reveal */
-.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
-.reveal.is-visible{opacity:1;transform:none}
-
-/* Responsive */
-@media (max-width:1000px){
-  .hero__grid,.brand,.ba,.banner-row{grid-template-columns:1fr}
-  .hero__phone{order:-1}
-  .hero .phone{width:min(70%,260px)}
-  .steps,.reasons{grid-template-columns:1fr 1fr}
-}
-@media (max-width:760px){
-  :root{--wrap:min(1180px, 100% - 32px)}
-  body{font-size:16px}
-  .nav__links li:not(:last-child){display:none}
-  .hero{padding-top:120px}
-  .meta{grid-template-columns:1fr 1fr}
-  .idea,.kpis{grid-template-columns:1fr}
-  .ads{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 16px 18px;margin:0 -16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .ads::-webkit-scrollbar{display:none}
-  .ad{flex:0 0 74%;scroll-snap-align:center}
-  .ad__btn:hover{transform:none}
-  .swipe{display:block}
-  .steps,.reasons{grid-template-columns:1fr}
-  .motion{grid-template-columns:1fr;gap:50px}
-  .target{flex-direction:column}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none}
-}
-</style>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="projekt.css">
+<meta name="description" content="REPLAB: Neukunden-Kampagne für eine fiktive Sportnahrungsmarke. Story-Ads mit A/B-Tests, Motion und Webshop-Banner, Produktbilder per KI-Bildgenerierung. Ein Projekt von Nikol Leer." data-en="REPLAB: new-customer campaign for a fictional sports nutrition brand. Story ads with A/B tests, motion and web shop banners, product shots made with AI image generation. A project by Nikol Leer.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="REPLAB – Neukunden-Kampagne | Nikol Leer">
+<meta property="og:description" content="REPLAB: Neukunden-Kampagne für eine fiktive Sportnahrungsmarke. Story-Ads mit A/B-Tests, Motion und Webshop-Banner, Produktbilder per KI-Bildgenerierung. Ein Projekt von Nikol Leer.">
+<meta property="og:url" content="https://nikolleer.github.io/Nikolleer/replab.html">
+<meta property="og:image" content="https://nikolleer.github.io/Nikolleer/assets/img/og.jpg">
+<meta name="theme-color" content="#F4EFE7">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/p/replab-ad-a-360.avif 360w, assets/img/p/replab-ad-a-720.avif 720w" imagesizes="calc(min(92vw, 1020px) * 0.230)" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/project.css">
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/fx.js" defer></script>
+<script src="assets/js/scene.js" defer></script>
+<script src="assets/js/project.js" defer></script>
 </head>
-<body>
+<body class="p-replab">
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
 <header class="nav">
-  <div class="nav__inner">
-    <a href="index.html" class="logo" aria-label="Nikol Leer – Startseite">Nikol <em>Leer</em></a>
-    <ul class="nav__links">
-      <li><a href="#ads">Ads</a></li>
-      <li><a href="#motion">Motion</a></li>
-      <li><a href="index.html#arbeiten" class="back">← Alle Projekte</a></li>
-    </ul>
+  <div class="wrap nav__in">
+    <a class="nav__mark" href="index.html">Nikol Leer</a>
+    <nav class="nav__links" aria-label="Hauptnavigation" data-label-en="Main navigation">
+      <a href="index.html#arbeiten"><span lang="de">Arbeiten</span><span lang="en">Work</span></a>
+      <a href="index.html#ueber"><span lang="de">Über mich</span><span lang="en">About</span></a>
+      <a href="index.html#werdegang"><span lang="de">Werdegang</span><span lang="en">Experience</span></a>
+      <a href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Sprache" data-label-en="Language">
+        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--warm btn--sm nav__cv" href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" type="application/pdf">
+        <span lang="de">Lebenslauf</span><span lang="en">CV</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v9M4.5 7.5 8 11l3.5-3.5M3 14h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
   </div>
 </header>
 
-<main id="top">
-
-<!-- ===== HERO ===== -->
-<section class="hero">
-  <div class="wrap hero__grid">
-    <div class="reveal">
-      <div class="hero__tag"><span class="chip chip--fill">Kampagne</span><span class="chip chip--neon">Fiktive Marke</span><span class="chip">Social Ads</span><span class="chip">Motion</span><span class="chip">KI-Bildgenerierung</span></div>
-      <img class="hero__brand" src="replab-logo.webp" width="885" height="288" alt="REPLAB Performance Nutrition – Logo">
-      <h1>Erst probieren.<br><em>Dann lieben.</em></h1>
-      <p class="hero__lead">Eine fiktive Sportnahrungsmarke und eine Kampagne mit einem klaren Ziel: Menschen, die den Geschmack noch nicht kennen, über ein Probierset zum ersten Kauf bringen.</p>
-      <dl class="meta">
-        <div><dt>Projekt</dt><dd>Neukunden-Kampagne</dd></div>
-        <div><dt>Meine Rolle</dt><dd>Konzept, Bildidee, Ad-Design</dd></div>
-        <div><dt>Formate</dt><dd>Story, Motion, Banner</dd></div>
-      </dl>
-    </div>
-    <div class="hero__phone reveal" style="--d:.15s">
-      <div class="phone"><video src="replab-motion-a.mp4" poster="replab-motion-a-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animierte Story-Ad: Schmeckt wie Dessert. 25 g Protein."></video></div>
-    </div>
-  </div>
-  <nav class="wrap toc" aria-label="Inhalt">
-    <a href="#idee">01 Idee</a><a href="#marke">02 Marke</a><a href="#ki">03 KI-Workflow</a><a href="#ads">04 Story-Ads &amp; Tests</a><a href="#motion">05 Motion</a><a href="#banner">06 Webshop-Banner</a>
-  </nav>
-</section>
-
-<!-- ===== 01 IDEE ===== -->
-<section class="section" id="idee">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">01 — DIE IDEE</span>
-      <h2 class="sec-title">Die Hürde heißt Geschmack<span class="hl">.</span></h2>
-      <p class="sec-intro">Bei Proteinpulver kauft niemand gern eine ganze Packung einer Sorte, die er noch nie probiert hat. Genau hier setzt die Kampagne an.</p>
-    </div>
-    <div class="idea">
-      <div class="idea__card reveal"><span class="n">1</span><h3>Das Problem</h3><p>Neue Sorte, unbekannter Geschmack: Für Neukund:innen ist eine große Packung ein Risiko. Viele kaufen deshalb gar nicht erst.</p></div>
-      <div class="idea__card reveal" style="--d:.08s"><span class="n">2</span><h3>Die Lösung</h3><p>Ein Probierset mit drei Portionen à 30&nbsp;g. Kleiner Einstieg, kleines Risiko und trotzdem ein echter Geschmackseindruck.</p></div>
-      <div class="idea__card reveal" style="--d:.16s"><span class="n">3</span><h3>Das Ziel</h3><p>Neukund:innen gewinnen und den ersten Kauf auslösen. Wer überzeugt ist, greift danach zur großen Packung.</p></div>
-    </div>
-    <div class="target reveal"><b>Zielgruppe</b><p>Sportbegeisterte Menschen, die Lust auf Süßes haben und ihren Proteinshake nicht als Pflichtprogramm sehen wollen.</p></div>
-    <div class="why reveal"><b>Warum Vanilla Sprinkle?</b><p>Die Sorte verkauft ein Gefühl: Dessert, Geburtstagskuchen, Belohnung nach dem Training. Das macht neugierig und bricht mit dem Bild vom langweiligen Eiweißshake.</p></div>
-  </div>
-</section>
-
-<!-- ===== 02 MARKE ===== -->
-<section class="section section--white" id="marke">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">02 — DIE MARKE</span>
-      <h2 class="sec-title">REP + LAB<span class="hl">.</span></h2>
-      <p class="sec-intro">„REP“ wie die Wiederholung im Training, „LAB“ wie Labor: Leistung trifft auf durchdachte Rezepturen. Im Logo wird „LAB“ in Neongelb hervorgehoben, denn das Labor steht für das Versprechen der Marke.</p>
-    </div>
-    <div class="brand">
-      <div class="brand__logo reveal"><img src="replab-logo.webp" width="885" height="288" alt="REPLAB Logo: REP in Weiß, LAB in Neongelb auf schwarzem Grund"><span class="label">Logo · Primärversion</span></div>
-      <div class="brand__info reveal" style="--d:.1s">
-        <h3>Farben</h3>
-        <div class="palette">
-          <button class="swatch" type="button" data-hex="#0E0E10"><i style="background:#0e0e10"></i><span><b>Schwarz</b><code>#0E0E10</code></span></button>
-          <button class="swatch" type="button" data-hex="#D4FF3A"><i style="background:#d4ff3a"></i><span><b>Neongelb</b><code>#D4FF3A</code></span></button>
-          <button class="swatch" type="button" data-hex="#FFFFFF"><i style="background:#fff;box-shadow:inset 0 -1px 0 var(--line)"></i><span><b>Weiß</b><code>#FFFFFF</code></span></button>
-        </div>
-        <h3>Typografie</h3>
-        <ul class="type">
-          <li>Anton <span>Headlines</span></li>
-          <li>Inter Display Black Italic <span>Logo</span></li>
-          <li>Montserrat ExtraBold <span>CTA &amp; Claims</span></li>
-        </ul>
+<main id="inhalt">
+  <section class="phero" id="top" aria-labelledby="t-title">
+    <div class="wrap phero__in">
+      <a class="crumb" href="index.html#arbeiten"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+      <ul class="chips"><li><span lang="de">Kampagne</span><span lang="en">Campaign</span></li><li><span lang="de">Fiktive Marke</span><span lang="en">Fictional brand</span></li><li>Social Ads</li><li>Motion</li><li><span lang="de">KI-Bildgenerierung</span><span lang="en">AI image generation</span></li></ul>
+      <h1 class="phero__title" id="t-title"><span><span lang="de">Erst probieren.</span><span lang="en">Try it first.</span></span><span class="acc"><span lang="de">Dann lieben.</span><span lang="en">Then love it.</span></span></h1>
+      <div class="phero__row">
+        <p class="phero__lead"><span lang="de">Eine fiktive Sportnahrungsmarke und eine Kampagne mit einem klaren Ziel: Menschen, die den Geschmack noch nicht kennen, über ein Probierset zum ersten Kauf bringen.</span><span lang="en">A fictional sports nutrition brand and a campaign with one clear goal: getting people who have never tasted the flavour to make a first purchase through a sample set.</span></p>
+        <dl class="pfacts"><div><dt><span lang="de">Projekt</span><span lang="en">Project</span></dt><dd><span lang="de">Neukunden-Kampagne</span><span lang="en">New-customer campaign</span></dd></div><div><dt><span lang="de">Meine Rolle</span><span lang="en">My role</span></dt><dd><span lang="de">Konzept, Bildidee, Ad-Design</span><span lang="en">Concept, visual idea, ad design</span></dd></div><div><dt><span lang="de">Formate</span><span lang="en">Formats</span></dt><dd><span lang="de">Story, Motion, Banner</span><span lang="en">Story, motion, banner</span></dd></div></dl>
       </div>
     </div>
-    <div class="reasons">
-      <div class="reason reveal"><span class="reason__who">Grafik</span><h3>Maximaler Kontrast</h3><p>Neongelb auf Schwarz erreicht ein Kontrastverhältnis von 16,7&nbsp;:&nbsp;1. Das Logo bleibt dadurch auch winzig lesbar: im Feed, auf der Tüte, im Shop.</p></div>
-      <div class="reason reveal" style="--d:.08s"><span class="reason__who">Psychologie</span><h3>Kraft trifft Energie</h3><p>Schwarz wirkt stark, hochwertig und fokussiert. Neongelb ist eine Signalfarbe: Sie zieht den Blick an und steht für Tempo und Energie. Zusammen fühlt sich das an wie ein gutes Training.</p></div>
-      <div class="reason reveal" style="--d:.16s"><span class="reason__who">Marketing</span><h3>Eine Farbe als Erkennungszeichen</h3><p>Neongelb wird sparsam, aber konsequent eingesetzt: im Logo, auf jedem Button, in der Pointe jeder Ad. So wird die Farbe selbst zum Absender, noch bevor man den Namen liest.</p></div>
-      <div class="reason reveal" style="--d:.24s"><span class="reason__who">Typo</span><h3>Kursiv nach vorn</h3><p>Die fette, nach rechts geneigte Schrift wirkt wie in Bewegung. Das passt zu einer Marke, die für Leistung und Fortschritt steht.</p></div>
+    <div class="wrap">
+      <figure class="cover vt-replab" role="img" aria-label="REPLAB Kampagne: Story-Ads und Probierset Vanilla Sprinkle" data-label-en="REPLAB campaign: story ads and the Vanilla Sprinkle sample set"><span class="scene st-replab" aria-hidden="true"><span class="scene__set"><span class="ly ly--phone l1"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-b-360.avif 360w, assets/img/p/replab-ad-b-720.avif 720w" sizes="calc(min(92vw, 1020px) * 0.210)"><img src="replab-ad-b.webp" width="720" height="1280" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--phone l2"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-c-360.avif 360w, assets/img/p/replab-ad-c-720.avif 720w" sizes="calc(min(92vw, 1020px) * 0.210)"><img src="replab-ad-c.webp" width="720" height="1280" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--phone l3"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-a-360.avif 360w, assets/img/p/replab-ad-a-720.avif 720w" sizes="calc(min(92vw, 1020px) * 0.230)"><img src="replab-ad-a.webp" width="720" height="1280" alt="" decoding="async" fetchpriority="high"></picture></span><span class="ly ly--cut l4 ly--float"><picture><source type="image/avif" srcset="assets/img/p/replab-logo-600.avif 600w" sizes="calc(min(92vw, 1020px) * 0.160)"><img src="replab-logo.webp" width="885" height="288" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span></span></span></figure>
+      <nav class="toc" aria-label="Kapitel" data-label-en="Chapters"><a href="#idee"><i>01</i><span lang="de">Idee</span><span lang="en">Idea</span></a><a href="#marke"><i>02</i><span lang="de">Marke</span><span lang="en">Brand</span></a><a href="#ki"><i>03</i><span lang="de">KI-Workflow</span><span lang="en">AI workflow</span></a><a href="#ads"><i>04</i><span lang="de">Story-Ads &amp; Tests</span><span lang="en">Story ads &amp; tests</span></a><a href="#motion"><i>05</i>Motion</a><a href="#banner"><i>06</i><span lang="de">Webshop-Banner</span><span lang="en">Web shop banner</span></a></nav>
     </div>
-  </div>
-</section>
-
-<!-- ===== 03 KI-WORKFLOW ===== -->
-<section class="section section--dark" id="ki">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">03 — VOM PROMPT ZUM MOTIV</span>
-      <h2 class="sec-title">Fotoshooting per Prompt<span class="hl">.</span></h2>
-      <p class="sec-intro">Die Produktbilder sind mit KI-Bildgenerierung entstanden. Statt eines Shootings: präzise Prompts und mehrere Runden Feinschliff, bis Perspektive, Licht, Verpackung und Food-Styling gepasst haben.</p>
-    </div>
-    <div class="ba">
-      <div class="ba__pair reveal">
-        <h3>Motiv 1: Shake</h3>
-        <div class="ba__imgs">
-          <figure><img src="replab-ki-shake.webp" width="720" height="1279" alt="KI-generiertes Rohbild: Vanilla-Sprinkle-Shake mit drei Probiertüten" data-zoom loading="lazy"><figcaption>KI-Rohbild</figcaption></figure>
-          <span class="ba__arrow" aria-hidden="true">→</span>
-          <figure><img src="replab-ad-a.webp" width="720" height="1280" alt="Fertige Story-Ad mit Logo, Headline und Button" data-zoom loading="lazy"><figcaption>Fertige Ad</figcaption></figure>
-        </div>
-      </div>
-      <div class="ba__pair reveal" style="--d:.1s">
-        <h3>Motiv 2: Swirl</h3>
-        <div class="ba__imgs">
-          <figure><img src="replab-ki-swirl.webp" width="720" height="1279" alt="KI-generiertes Rohbild: Vanillecreme-Swirl von oben mit Probiertüten" data-zoom loading="lazy"><figcaption>KI-Rohbild</figcaption></figure>
-          <span class="ba__arrow" aria-hidden="true">→</span>
-          <figure><img src="replab-ad-d.webp" width="720" height="1280" alt="Fertige Story-Ad: Dessert oder Protein? Beides." data-zoom loading="lazy"><figcaption>Fertige Ad</figcaption></figure>
-        </div>
-      </div>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><h4>Prompt &amp; Iteration</h4><p>Sorte, Glas, Streusel, Probiertüten, Licht und Kamera-Perspektive Schritt für Schritt geschärft.</p></div>
-      <div class="step reveal" style="--d:.06s"><h4>Composing &amp; Format</h4><p>Bild auf das Story-Format 9:16 erweitert und ruhige Fläche für den Text geschaffen.</p></div>
-      <div class="step reveal" style="--d:.12s"><h4>Typo, CTA, Logo</h4><p>Klare Hierarchie: Headline zuerst, dann der Button als stärkster Kontrast im Bild.</p></div>
-      <div class="step reveal" style="--d:.18s"><h4>Safe Zones</h4><p>Text und Button liegen außerhalb der Bereiche, die Instagram mit Profil, Antwortfeld &amp; Co. überdeckt.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 04 STORY-ADS ===== -->
-<section class="section section--white" id="ads">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">04 — STORY-ADS &amp; A/B-TESTS</span>
-      <h2 class="sec-title">Sechs Varianten. Zwei Tests<span class="hl">.</span></h2>
-      <p class="sec-intro">Im Performance-Marketing wird nicht geraten, sondern getestet: gleiche Zielgruppe, gleiches Budget, und pro Test ändert sich nur eine Sache, zum Beispiel die Headline. Die Variante mit den besten Zahlen bekommt danach das Budget. Jede Variante hier steht für eine eigene Hypothese.</p>
-    </div>
-
-    <div class="motif">
-      <div class="motif__head reveal"><h3>Motiv 1: Shake</h3><span>Test: Welche Botschaft zieht?</span></div>
-      <p class="swipe" aria-hidden="true">← wischen →</p>
-      <div class="ads">
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="replab-ad-a.webp" aria-label="Variante A vergrößern"><img src="replab-ad-a.webp" width="720" height="1280" alt="Story-Ad A: Schmeckt wie Dessert. 25 g Protein. – Probierset sichern" loading="lazy"></button>
-          <figcaption><span class="tag"><i>A</i>Genuss + Fakt</span><h4>„Schmeckt wie Dessert. 25 g Protein.“</h4><p><b>Hypothese</b>Dessert-Gefühl plus harter Fakt überzeugt am schnellsten: Genuss ohne schlechtes Gewissen.</p></figcaption></figure>
-        <figure class="ad reveal" style="--d:.08s"><button class="ad__btn" type="button" data-src="replab-ad-b.webp" aria-label="Variante B vergrößern"><img src="replab-ad-b.webp" width="720" height="1280" alt="Story-Ad B: 3x probieren. 1x verlieben. – Jetzt probieren" loading="lazy"></button>
-          <figcaption><span class="tag"><i>B</i>Probier-Hook</span><h4>„3x probieren. 1x verlieben.“</h4><p><b>Hypothese</b>Der Fokus aufs Probieren senkt die Hemmschwelle am stärksten, weil das Risiko klein wirkt.</p></figcaption></figure>
-        <figure class="ad reveal" style="--d:.16s"><button class="ad__btn" type="button" data-src="replab-ad-c.webp" aria-label="Variante C vergrößern"><img src="replab-ad-c.webp" width="720" height="1280" alt="Story-Ad C: 25 g Protein in jedem Vanilla-Sprinkle-Shake – Zum Probierset" loading="lazy"></button>
-          <figcaption><span class="tag"><i>C</i>Zahl im Fokus</span><h4>„25 g Protein“</h4><p><b>Hypothese</b>Wer auf Nährwerte achtet, reagiert auf die große Zahl schneller als auf jedes Wortspiel.</p></figcaption></figure>
-      </div>
-    </div>
-
-    <div class="motif">
-      <div class="motif__head reveal"><h3>Motiv 2: Swirl</h3><span>Test: Welcher Einstieg stoppt den Daumen?</span></div>
-      <p class="swipe" aria-hidden="true">← wischen →</p>
-      <div class="ads">
-        <figure class="ad reveal"><button class="ad__btn" type="button" data-src="replab-ad-d.webp" aria-label="Variante D vergrößern"><img src="replab-ad-d.webp" width="720" height="1280" alt="Story-Ad D: Dessert oder Protein? Beides. – 3 Shakes testen" loading="lazy"></button>
-          <figcaption><span class="tag"><i>D</i>Frage</span><h4>„Dessert oder Protein? Beides.“</h4><p><b>Hypothese</b>Eine Frage stoppt beim Scrollen, die Antwort im Neon-Kasten liefert sofort die Pointe.</p></figcaption></figure>
-        <figure class="ad reveal" style="--d:.08s"><button class="ad__btn" type="button" data-src="replab-ad-e.webp" aria-label="Variante E vergrößern"><img src="replab-ad-e.webp" width="720" height="1280" alt="Story-Ad E: Sieht aus wie Eis. Ist Protein. – Probierset bestellen" loading="lazy"></button>
-          <figcaption><span class="tag"><i>E</i>Überraschung</span><h4>„Sieht aus wie Eis. Ist Protein.“</h4><p><b>Hypothese</b>Der Widerspruch zwischen Bild und Aussage macht neugierig und bleibt im Kopf.</p></figcaption></figure>
-        <figure class="ad reveal" style="--d:.16s"><button class="ad__btn" type="button" data-src="replab-ad-f.webp" aria-label="Variante F vergrößern"><img src="replab-ad-f.webp" width="720" height="1280" alt="Story-Ad F: Neu im Probierset – Vanilla Sprinkle – 20 % auf dein erstes Probierset" loading="lazy"></button>
-          <figcaption><span class="tag"><i>F</i>Angebot</span><h4>„−20 % auf dein erstes Probierset“</h4><p><b>Hypothese</b>Ein konkreter Rabatt gibt Unentschlossenen den letzten Anstoß zum Kauf.</p></figcaption></figure>
-      </div>
-    </div>
-
-    <div class="why reveal"><b>Zwei Motive, ein Produkt</b><p>Shake und Swirl zeigen dasselbe Produkt in unterschiedlicher Bildsprache. So lässt sich zusätzlich testen, welches Bild besser performt: das klassische Produktfoto oder die Textur von oben.</p></div>
-
-    <div class="kpis">
-      <div class="kpi reveal"><b>Klickrate (CTR)</b><small>Welche Variante macht neugierig genug für den Klick?</small></div>
-      <div class="kpi reveal" style="--d:.08s"><b>Kosten pro Klick</b><small>Was kostet ein interessierter Besuch im Shop?</small></div>
-      <div class="kpi reveal" style="--d:.16s"><b>Conversion-Rate</b><small>Wie viele kaufen am Ende wirklich das Probierset?</small></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 05 MOTION ===== -->
-<section class="section section--dark" id="motion">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">05 — MOTION</span>
-      <h2 class="sec-title">Bewegung stoppt den Daumen<span class="hl">.</span></h2>
-      <p class="sec-intro">Im Feed zieht Bewegung zuerst die Aufmerksamkeit. Beide Motive gibt es deshalb auch animiert: sieben Sekunden, klare Reihenfolge, am Ende pulsiert der Button.</p>
-    </div>
-    <div class="motion">
-      <figure class="reveal"><div class="phone"><video src="replab-motion-a.mp4" poster="replab-motion-a-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animierte Story-Ad Motiv Shake"></video></div><figcaption>Motiv Shake · 7 s · 9:16</figcaption></figure>
-      <figure class="reveal" style="--d:.1s"><div class="phone"><video src="replab-motion-d.mp4" poster="replab-motion-d-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animierte Story-Ad Motiv Swirl"></video></div><figcaption>Motiv Swirl · 7 s · 9:16</figcaption></figure>
-    </div>
-    <div class="timeline reveal">
-      <span><b>0,3 s</b>Logo</span><span><b>0,75 s</b>Headline</span><span><b>1,7 s</b>Pointe</span><span><b>2,5 s</b>Button</span><span><b>ab 3,3 s</b>Button pulsiert</span>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 06 BANNER ===== -->
-<section class="section" id="banner">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">06 — WEBSHOP-BANNER</span>
-      <h2 class="sec-title">Ein Motiv, alle Formate<span class="hl">.</span></h2>
-      <p class="sec-intro">Die Kampagne endet nicht in der Story. Wer klickt, landet im Shop, und dort soll sie wiedererkannt werden. Deshalb gibt es das Motiv auch als Banner für die Shop-Startseite.</p>
-    </div>
-    <figure class="banner reveal"><img src="replab-banner-desktop.webp" width="1920" height="640" alt="Webshop-Banner Desktop: Schmeckt wie Dessert. 25 g Protein. Neu: Vanilla Sprinkle im Probierset" data-zoom loading="lazy"><figcaption>Desktop · 1920 × 640 px</figcaption></figure>
-    <div class="banner-row">
-      <figure class="banner reveal"><img src="replab-banner-mobile.webp" width="1080" height="1350" alt="Webshop-Banner Mobile: gleiche Botschaft im Hochformat" data-zoom loading="lazy"><figcaption>Mobile · 1080 × 1350 px</figcaption></figure>
-      <div class="note reveal" style="--d:.1s"><h3>Wiedererkennung von der Ad bis zum Shop</h3><p>Gleiche Headline, gleicher Button, gleiche Farben: Wer auf die Story klickt, findet im Shop sofort wieder, was ihn neugierig gemacht hat. Für Mobile ist das Motiv neu aufgebaut, nicht einfach verkleinert.</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="wrap back-cta">
-  <a class="btn btn--ghost" href="index.html#arbeiten">← Alle Projekte</a>
-  <a class="btn" href="index.html#kontakt">Kontakt aufnehmen →</a>
+    <span data-nav-sentinel aria-hidden="true"></span>
+  </section>
+<section class="ch" id="idee" aria-labelledby="h-idee">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">01 · <span lang="de">Die Idee</span><span lang="en">The idea</span></p><h2 class="ch__title" id="h-idee"><span lang="de">Die Hürde heißt Geschmack.</span><span lang="en">The hurdle is taste.</span></h2><p class="ch__intro"><span lang="de">Bei Proteinpulver kauft niemand gern eine ganze Packung einer Sorte, die er noch nie probiert hat. Genau hier setzt die Kampagne an.</span><span lang="en">Nobody likes buying a full pack of protein powder in a flavour they have never tried. That is exactly where the campaign comes in.</span></p></header>
+<div class="stack">
+<div class="g3">
+  <div class="card" data-reveal><span class="card__n">01</span><h3><span lang="de">Das Problem</span><span lang="en">The problem</span></h3><p><span lang="de">Neue Sorte, unbekannter Geschmack: Für Neukund:innen ist eine große Packung ein Risiko. Viele kaufen deshalb gar nicht erst.</span><span lang="en">New flavour, unknown taste: for new customers a large pack is a risk. Many simply don't buy.</span></p></div>
+  <div class="card" data-reveal><span class="card__n">02</span><h3><span lang="de">Die Lösung</span><span lang="en">The solution</span></h3><p><span lang="de">Ein Probierset mit drei Portionen à 30&nbsp;g. Kleiner Einstieg, kleines Risiko und trotzdem ein echter Geschmackseindruck.</span><span lang="en">A sample set with three 30&nbsp;g servings. A small entry point, a small risk and still a real impression of the taste.</span></p></div>
+  <div class="card" data-reveal><span class="card__n">03</span><h3><span lang="de">Das Ziel</span><span lang="en">The goal</span></h3><p><span lang="de">Neukund:innen gewinnen und den ersten Kauf auslösen. Wer überzeugt ist, greift danach zur großen Packung.</span><span lang="en">Win new customers and trigger the first purchase. Once convinced, they move on to the large pack.</span></p></div>
 </div>
+<div class="notes">
+  <div class="note" data-reveal><b><span lang="de">Zielgruppe</span><span lang="en">Target group</span></b><p><span lang="de">Sportbegeisterte Menschen, die Lust auf Süßes haben und ihren Proteinshake nicht als Pflichtprogramm sehen wollen.</span><span lang="en">Sporty people with a sweet tooth who don't want their protein shake to feel like a chore.</span></p></div>
+  <div class="note" data-reveal><b><span lang="de">Warum Vanilla Sprinkle?</span><span lang="en">Why Vanilla Sprinkle?</span></b><p><span lang="de">Die Sorte verkauft ein Gefühl: Dessert, Geburtstagskuchen, Belohnung nach dem Training. Das macht neugierig und bricht mit dem Bild vom langweiligen Eiweißshake.</span><span lang="en">The flavour sells a feeling: dessert, birthday cake, a reward after training. That sparks curiosity and breaks with the image of the boring protein shake.</span></p></div>
+</div>
+</div>
+</div>
+</section>
 
+<section class="ch" id="marke" aria-labelledby="h-marke">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">02 · <span lang="de">Die Marke</span><span lang="en">The brand</span></p><h2 class="ch__title" id="h-marke">REP + LAB.</h2><p class="ch__intro"><span lang="de">„REP“ wie die Wiederholung im Training, „LAB“ wie Labor: Leistung trifft auf durchdachte Rezepturen. Im Logo wird „LAB“ in Neongelb hervorgehoben, denn das Labor steht für das Versprechen der Marke.</span><span lang="en">“REP” as in a repetition in training, “LAB” as in laboratory: performance meets well-designed recipes. In the logo, “LAB” is highlighted in neon yellow, because the lab stands for the brand's promise.</span></p></header>
+<div class="stack">
+<div class="brand">
+  <figure class="brand__logo bg-black" data-reveal><img src="replab-logo.webp" width="885" height="288" alt="REPLAB Logo: REP in Weiß, LAB in Neongelb auf schwarzem Grund" data-alt-en="REPLAB logo: REP in white, LAB in neon yellow on black" loading="lazy" decoding="async"><figcaption><span lang="de">Logo · Primärversion</span><span lang="en">Logo · primary version</span></figcaption></figure>
+  <div class="brand__info" data-reveal>
+    <div><h3><span lang="de">Farben</span><span lang="en">Colours</span></h3>
+      <ul class="swatches">
+        <li class="sw"><i class="c-0e0e10"></i><span><b><span lang="de">Schwarz</span><span lang="en">Black</span></b><code>#0E0E10</code></span></li>
+        <li class="sw"><i class="c-d4ff3a"></i><span><b><span lang="de">Neongelb</span><span lang="en">Neon yellow</span></b><code>#D4FF3A</code></span></li>
+        <li class="sw"><i class="c-ffffff"></i><span><b><span lang="de">Weiß</span><span lang="en">White</span></b><code>#FFFFFF</code></span></li>
+      </ul></div>
+    <div><h3><span lang="de">Typografie</span><span lang="en">Typography</span></h3>
+      <ul class="types">
+        <li>Anton <span>Headlines</span></li>
+        <li>Inter Display Black Italic <span>Logo</span></li>
+        <li>Montserrat ExtraBold <span><span lang="de">CTA &amp; Claims</span><span lang="en">CTA &amp; claims</span></span></li>
+      </ul></div>
+  </div>
+</div>
+<div class="reasons">
+  <div class="reason" data-reveal><span class="reason__who"><span lang="de">Grafik</span><span lang="en">Graphic</span></span><h3><span lang="de">Maximaler Kontrast</span><span lang="en">Maximum contrast</span></h3><p><span lang="de">Neongelb auf Schwarz erreicht ein Kontrastverhältnis von 16,7&nbsp;:&nbsp;1. Das Logo bleibt dadurch auch winzig lesbar: im Feed, auf der Tüte, im Shop.</span><span lang="en">Neon yellow on black reaches a contrast ratio of 16.7&nbsp;:&nbsp;1. That keeps the logo legible even at a tiny size: in the feed, on the pouch, in the shop.</span></p></div>
+  <div class="reason" data-reveal><span class="reason__who"><span lang="de">Psychologie</span><span lang="en">Psychology</span></span><h3><span lang="de">Kraft trifft Energie</span><span lang="en">Strength meets energy</span></h3><p><span lang="de">Schwarz wirkt stark, hochwertig und fokussiert. Neongelb ist eine Signalfarbe: Sie zieht den Blick an und steht für Tempo und Energie. Zusammen fühlt sich das an wie ein gutes Training.</span><span lang="en">Black feels strong, premium and focused. Neon yellow is a signal colour: it draws the eye and stands for speed and energy. Together it feels like a good workout.</span></p></div>
+  <div class="reason" data-reveal><span class="reason__who">Marketing</span><h3><span lang="de">Eine Farbe als Erkennungszeichen</span><span lang="en">One colour as a signature</span></h3><p><span lang="de">Neongelb wird sparsam, aber konsequent eingesetzt: im Logo, auf jedem Button, in der Pointe jeder Ad. So wird die Farbe selbst zum Absender, noch bevor man den Namen liest.</span><span lang="en">Neon yellow is used sparingly but consistently: in the logo, on every button, in the punchline of every ad. The colour itself becomes the sender before anyone reads the name.</span></p></div>
+  <div class="reason" data-reveal><span class="reason__who">Typo</span><h3><span lang="de">Kursiv nach vorn</span><span lang="en">Italic, leaning forward</span></h3><p><span lang="de">Die fette, nach rechts geneigte Schrift wirkt wie in Bewegung. Das passt zu einer Marke, die für Leistung und Fortschritt steht.</span><span lang="en">The bold, right-leaning type looks like it is in motion. That suits a brand that stands for performance and progress.</span></p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="ki" aria-labelledby="h-ki">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">03 · <span lang="de">Vom Prompt zum Motiv</span><span lang="en">From prompt to visual</span></p><h2 class="ch__title" id="h-ki"><span lang="de">Fotoshooting per Prompt.</span><span lang="en">A photo shoot by prompt.</span></h2><p class="ch__intro"><span lang="de">Die Produktbilder sind mit KI-Bildgenerierung entstanden. Statt eines Shootings: präzise Prompts und mehrere Runden Feinschliff, bis Perspektive, Licht, Verpackung und Food-Styling gepasst haben.</span><span lang="en">The product shots were made with AI image generation. Instead of a shoot: precise prompts and several rounds of refinement until perspective, light, packaging and food styling were right.</span></p></header>
+<div class="stack">
+<div class="pairs">
+  <div class="pair" data-reveal>
+    <h3><span lang="de">Motiv 1: Shake</span><span lang="en">Visual 1: shake</span></h3>
+    <div class="pair__imgs">
+      <figure class="fig"><button type="button" class="zoom" data-full="replab-ki-shake.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ki-shake-720.avif"><img src="replab-ki-shake.webp" width="720" height="1279" alt="KI-generiertes Rohbild: Vanilla-Sprinkle-Shake mit drei Probiertüten" data-alt-en="AI-generated raw image: Vanilla Sprinkle shake with three sample pouches" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">KI-Rohbild</span><span lang="en">AI raw image</span></figcaption></figure>
+      <span class="pair__arrow" aria-hidden="true">→</span>
+      <figure class="fig"><button type="button" class="zoom" data-full="replab-ad-a.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-a-720.avif"><img src="replab-ad-a.webp" width="720" height="1280" alt="Fertige Story-Ad mit Logo, Headline und Button" data-alt-en="Finished story ad with logo, headline and button" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Fertige Ad</span><span lang="en">Finished ad</span></figcaption></figure>
+    </div>
+  </div>
+  <div class="pair" data-reveal>
+    <h3><span lang="de">Motiv 2: Swirl</span><span lang="en">Visual 2: swirl</span></h3>
+    <div class="pair__imgs">
+      <figure class="fig"><button type="button" class="zoom" data-full="replab-ki-swirl.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ki-swirl-720.avif"><img src="replab-ki-swirl.webp" width="720" height="1279" alt="KI-generiertes Rohbild: Vanillecreme-Swirl von oben mit Probiertüten" data-alt-en="AI-generated raw image: vanilla cream swirl from above with sample pouches" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">KI-Rohbild</span><span lang="en">AI raw image</span></figcaption></figure>
+      <span class="pair__arrow" aria-hidden="true">→</span>
+      <figure class="fig"><button type="button" class="zoom" data-full="replab-ad-d.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-d-720.avif"><img src="replab-ad-d.webp" width="720" height="1280" alt="Fertige Story-Ad: Dessert oder Protein? Beides." data-alt-en="Finished story ad: Dessert or protein? Both." loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Fertige Ad</span><span lang="en">Finished ad</span></figcaption></figure>
+    </div>
+  </div>
+</div>
+<ol class="steps">
+  <li class="step" data-reveal><h3><span lang="de">Prompt &amp; Iteration</span><span lang="en">Prompt &amp; iteration</span></h3><p><span lang="de">Sorte, Glas, Streusel, Probiertüten, Licht und Kamera-Perspektive Schritt für Schritt geschärft.</span><span lang="en">Flavour, glass, sprinkles, sample pouches, light and camera angle sharpened step by step.</span></p></li>
+  <li class="step" data-reveal><h3><span lang="de">Composing &amp; Format</span><span lang="en">Compositing &amp; format</span></h3><p><span lang="de">Bild auf das Story-Format 9:16 erweitert und ruhige Fläche für den Text geschaffen.</span><span lang="en">Image extended to the 9:16 story format, with calm space created for the copy.</span></p></li>
+  <li class="step" data-reveal><h3><span lang="de">Typo, CTA, Logo</span><span lang="en">Type, CTA, logo</span></h3><p><span lang="de">Klare Hierarchie: Headline zuerst, dann der Button als stärkster Kontrast im Bild.</span><span lang="en">Clear hierarchy: headline first, then the button as the strongest contrast in the image.</span></p></li>
+  <li class="step" data-reveal><h3>Safe Zones</h3><p><span lang="de">Text und Button liegen außerhalb der Bereiche, die Instagram mit Profil, Antwortfeld &amp; Co. überdeckt.</span><span lang="en">Copy and button sit outside the areas Instagram covers with the profile, reply field and so on.</span></p></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="ch" id="ads" aria-labelledby="h-ads">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">04 · <span lang="de">Story-Ads &amp; A/B-Tests</span><span lang="en">Story ads &amp; A/B tests</span></p><h2 class="ch__title" id="h-ads"><span lang="de">Sechs Varianten. Zwei Tests.</span><span lang="en">Six variants. Two tests.</span></h2><p class="ch__intro"><span lang="de">Im Performance-Marketing wird nicht geraten, sondern getestet: gleiche Zielgruppe, gleiches Budget, und pro Test ändert sich nur eine Sache, zum Beispiel die Headline. Die Variante mit den besten Zahlen bekommt danach das Budget. Jede Variante hier steht für eine eigene Hypothese.</span><span lang="en">Performance marketing doesn't guess, it tests: same audience, same budget, and only one thing changes per test, the headline for example. The variant with the best numbers then gets the budget. Every variant here stands for its own hypothesis.</span></p></header>
+<div class="stack">
+<div>
+  <div class="motif__head" data-reveal><h3><span lang="de">Motiv 1: Shake</span><span lang="en">Visual 1: shake</span></h3><p><span lang="de">Test: Welche Botschaft zieht?</span><span lang="en">Test: which message works?</span></p></div>
+  <p class="swipe" aria-hidden="true"><span lang="de">← wischen →</span><span lang="en">← swipe →</span></p>
+  <div class="ads">
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="replab-ad-a.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-a-720.avif"><img src="replab-ad-a.webp" width="720" height="1280" alt="Story-Ad A: Schmeckt wie Dessert. 25 g Protein. – Probierset sichern" data-alt-en="Story ad A (German): Tastes like dessert. 25 g protein. Get the sample set" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>A</i><span lang="de">Genuss + Fakt</span><span lang="en">Indulgence + fact</span></span><h4><span lang="de">„Schmeckt wie Dessert. 25 g Protein.“</span><span lang="en">“Tastes like dessert. 25 g protein.”</span></h4><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Dessert-Gefühl plus harter Fakt überzeugt am schnellsten: Genuss ohne schlechtes Gewissen.</span><span lang="en">A dessert feeling plus a hard fact convinces fastest: indulgence without a guilty conscience.</span></p></figcaption></figure>
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="replab-ad-b.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-b-720.avif"><img src="replab-ad-b.webp" width="720" height="1280" alt="Story-Ad B: 3x probieren. 1x verlieben. – Jetzt probieren" data-alt-en="Story ad B (German): Try it 3 times. Fall in love once. Try now" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>B</i><span lang="de">Probier-Hook</span><span lang="en">Trial hook</span></span><h4><span lang="de">„3x probieren. 1x verlieben.“</span><span lang="en">“Try it 3 times. Fall in love once.”</span></h4><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Der Fokus aufs Probieren senkt die Hemmschwelle am stärksten, weil das Risiko klein wirkt.</span><span lang="en">Focusing on trying lowers the barrier the most, because the risk feels small.</span></p></figcaption></figure>
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="replab-ad-c.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-c-720.avif"><img src="replab-ad-c.webp" width="720" height="1280" alt="Story-Ad C: 25 g Protein in jedem Vanilla-Sprinkle-Shake – Zum Probierset" data-alt-en="Story ad C (German): 25 g protein in every Vanilla Sprinkle shake. To the sample set" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>C</i><span lang="de">Zahl im Fokus</span><span lang="en">Number first</span></span><h4><span lang="de">„25 g Protein“</span><span lang="en">“25 g protein”</span></h4><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Wer auf Nährwerte achtet, reagiert auf die große Zahl schneller als auf jedes Wortspiel.</span><span lang="en">People who watch their macros react to the big number faster than to any wordplay.</span></p></figcaption></figure>
+  </div>
+</div>
+<div>
+  <div class="motif__head" data-reveal><h3><span lang="de">Motiv 2: Swirl</span><span lang="en">Visual 2: swirl</span></h3><p><span lang="de">Test: Welcher Einstieg stoppt den Daumen?</span><span lang="en">Test: which opener stops the thumb?</span></p></div>
+  <p class="swipe" aria-hidden="true"><span lang="de">← wischen →</span><span lang="en">← swipe →</span></p>
+  <div class="ads">
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="replab-ad-d.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-d-720.avif"><img src="replab-ad-d.webp" width="720" height="1280" alt="Story-Ad D: Dessert oder Protein? Beides. – 3 Shakes testen" data-alt-en="Story ad D (German): Dessert or protein? Both. Test 3 shakes" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>D</i><span lang="de">Frage</span><span lang="en">Question</span></span><h4><span lang="de">„Dessert oder Protein? Beides.“</span><span lang="en">“Dessert or protein? Both.”</span></h4><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Eine Frage stoppt beim Scrollen, die Antwort im Neon-Kasten liefert sofort die Pointe.</span><span lang="en">A question stops the scroll, and the answer in the neon box delivers the punchline straight away.</span></p></figcaption></figure>
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="replab-ad-e.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-e-720.avif"><img src="replab-ad-e.webp" width="720" height="1280" alt="Story-Ad E: Sieht aus wie Eis. Ist Protein. – Probierset bestellen" data-alt-en="Story ad E (German): Looks like ice cream. Is protein. Order the sample set" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>E</i><span lang="de">Überraschung</span><span lang="en">Surprise</span></span><h4><span lang="de">„Sieht aus wie Eis. Ist Protein.“</span><span lang="en">“Looks like ice cream. Is protein.”</span></h4><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Der Widerspruch zwischen Bild und Aussage macht neugierig und bleibt im Kopf.</span><span lang="en">The contradiction between image and message sparks curiosity and sticks in the mind.</span></p></figcaption></figure>
+    <figure class="ad" data-reveal><button type="button" class="zoom" data-full="replab-ad-f.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-ad-f-720.avif"><img src="replab-ad-f.webp" width="720" height="1280" alt="Story-Ad F: Neu im Probierset – Vanilla Sprinkle – 20 % auf dein erstes Probierset" data-alt-en="Story ad F (German): New in the sample set, Vanilla Sprinkle, 20 % off your first sample set" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button>
+      <figcaption class="ad__body"><span class="ad__tag"><i>F</i><span lang="de">Angebot</span><span lang="en">Offer</span></span><h4><span lang="de">„−20 % auf dein erstes Probierset“</span><span lang="en">“−20 % on your first sample set”</span></h4><p><b><span lang="de">Hypothese</span><span lang="en">Hypothesis</span></b><span lang="de">Ein konkreter Rabatt gibt Unentschlossenen den letzten Anstoß zum Kauf.</span><span lang="en">A concrete discount gives undecided people the final push to buy.</span></p></figcaption></figure>
+  </div>
+</div>
+<div class="note" data-reveal><b><span lang="de">Zwei Motive, ein Produkt</span><span lang="en">Two visuals, one product</span></b><p><span lang="de">Shake und Swirl zeigen dasselbe Produkt in unterschiedlicher Bildsprache. So lässt sich zusätzlich testen, welches Bild besser performt: das klassische Produktfoto oder die Textur von oben.</span><span lang="en">Shake and swirl show the same product in different visual languages. That makes it possible to also test which image performs better: the classic product shot or the texture from above.</span></p></div>
+<div class="kpis">
+  <div class="kpi" data-reveal><b><span lang="de">Klickrate (CTR)</span><span lang="en">Click-through rate (CTR)</span></b><small><span lang="de">Welche Variante macht neugierig genug für den Klick?</span><span lang="en">Which variant makes people curious enough to click?</span></small></div>
+  <div class="kpi" data-reveal><b><span lang="de">Kosten pro Klick</span><span lang="en">Cost per click</span></b><small><span lang="de">Was kostet ein interessierter Besuch im Shop?</span><span lang="en">What does an interested visit to the shop cost?</span></small></div>
+  <div class="kpi" data-reveal><b>Conversion-Rate</b><small><span lang="de">Wie viele kaufen am Ende wirklich das Probierset?</span><span lang="en">How many actually end up buying the sample set?</span></small></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="motion" aria-labelledby="h-motion">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">05 · Motion</p><h2 class="ch__title" id="h-motion"><span lang="de">Bewegung stoppt den Daumen.</span><span lang="en">Motion stops the thumb.</span></h2><p class="ch__intro"><span lang="de">Im Feed zieht Bewegung zuerst die Aufmerksamkeit. Beide Motive gibt es deshalb auch animiert: sieben Sekunden, klare Reihenfolge, am Ende pulsiert der Button.</span><span lang="en">In the feed, motion grabs attention first. That's why both visuals also exist as animations: seven seconds, a clear sequence, and the button pulses at the end.</span></p></header>
+<div class="stack">
+<div class="phones" data-reveal>
+  <figure class="phone"><div class="phone__frame"><video data-auto muted playsinline loop controls preload="none" poster="replab-motion-a-poster.webp" width="720" height="1280" aria-label="Animierte Story-Ad Motiv Shake: Schmeckt wie Dessert. 25 g Protein." data-label-en="Animated story ad, shake visual: Tastes like dessert. 25 g protein."><source src="replab-motion-a.mp4" type="video/mp4"></video></div><figcaption class="cap"><span lang="de">Motiv Shake · 7 s · 9:16</span><span lang="en">Shake visual · 7 s · 9:16</span></figcaption></figure>
+  <figure class="phone"><div class="phone__frame"><video data-auto muted playsinline loop controls preload="none" poster="replab-motion-d-poster.webp" width="720" height="1280" aria-label="Animierte Story-Ad Motiv Swirl" data-label-en="Animated story ad, swirl visual"><source src="replab-motion-d.mp4" type="video/mp4"></video></div><figcaption class="cap"><span lang="de">Motiv Swirl · 7 s · 9:16</span><span lang="en">Swirl visual · 7 s · 9:16</span></figcaption></figure>
+</div>
+<ol class="timeline" data-reveal aria-label="Ablauf der Animation" data-label-en="Animation sequence">
+  <li><b><span lang="de">0,3 s</span><span lang="en">0.3 s</span></b>Logo</li>
+  <li><b><span lang="de">0,75 s</span><span lang="en">0.75 s</span></b>Headline</li>
+  <li><b><span lang="de">1,7 s</span><span lang="en">1.7 s</span></b><span lang="de">Pointe</span><span lang="en">Punchline</span></li>
+  <li><b><span lang="de">2,5 s</span><span lang="en">2.5 s</span></b>Button</li>
+  <li><b><span lang="de">ab 3,3 s</span><span lang="en">from 3.3 s</span></b><span lang="de">Button pulsiert</span><span lang="en">Button pulses</span></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="ch" id="banner" aria-labelledby="h-banner">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">06 · <span lang="de">Webshop-Banner</span><span lang="en">Web shop banner</span></p><h2 class="ch__title" id="h-banner"><span lang="de">Ein Motiv, alle Formate.</span><span lang="en">One visual, every format.</span></h2><p class="ch__intro"><span lang="de">Die Kampagne endet nicht in der Story. Wer klickt, landet im Shop, und dort soll sie wiedererkannt werden. Deshalb gibt es das Motiv auch als Banner für die Shop-Startseite.</span><span lang="en">The campaign doesn't end in the story. Whoever clicks lands in the shop, and that is where it should be recognised. That's why the visual also exists as a banner for the shop's home page.</span></p></header>
+<div class="stack">
+<figure class="fig" data-reveal><button type="button" class="zoom" data-full="assets/img/p/replab-banner-desktop-1600.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-banner-desktop-800.avif 800w, assets/img/p/replab-banner-desktop-1600.avif 1600w" sizes="(max-width: 1440px) 92vw, 1360px"><img src="assets/img/p/replab-banner-desktop-800.webp" srcset="assets/img/p/replab-banner-desktop-800.webp 800w, assets/img/p/replab-banner-desktop-1600.webp 1600w" sizes="(max-width: 1440px) 92vw, 1360px" width="1920" height="640" alt="Webshop-Banner Desktop: Schmeckt wie Dessert. 25 g Protein. Neu: Vanilla Sprinkle im Probierset" data-alt-en="Web shop banner, desktop (German): Tastes like dessert. 25 g protein. New: Vanilla Sprinkle in the sample set" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption>Desktop · 1920 × 640 px</figcaption></figure>
+<div class="split">
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="replab-banner-mobile.webp"><picture><source type="image/avif" srcset="assets/img/p/replab-banner-mobile-800.avif 800w, assets/img/p/replab-banner-mobile-1080.avif 1080w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 38vw, 560px"><img src="assets/img/p/replab-banner-mobile-800.webp" srcset="assets/img/p/replab-banner-mobile-800.webp 800w, replab-banner-mobile.webp 1080w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 38vw, 560px" width="1080" height="1350" alt="Webshop-Banner Mobile: gleiche Botschaft im Hochformat" data-alt-en="Web shop banner, mobile: the same message in portrait format" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption>Mobile · 1080 × 1350 px</figcaption></figure>
+  <div class="note" data-reveal><b><span lang="de">Wiedererkennung von der Ad bis zum Shop</span><span lang="en">Recognition from ad to shop</span></b><p><span lang="de">Gleiche Headline, gleicher Button, gleiche Farben: Wer auf die Story klickt, findet im Shop sofort wieder, was ihn neugierig gemacht hat. Für Mobile ist das Motiv neu aufgebaut, nicht einfach verkleinert.</span><span lang="en">Same headline, same button, same colours: whoever clicks the story immediately finds in the shop what made them curious. For mobile, the visual is rebuilt, not just scaled down.</span></p></div>
+</div>
+</div>
+</div>
+</section>
+
+
+  <section class="pnext" aria-labelledby="t-next">
+    <div class="wrap pnext__in">
+      <div>
+        <p class="pnext__label"><span lang="de">Nächstes Projekt</span><span lang="en">Next project</span></p>
+        <h2 class="pnext__title" id="t-next"><a href="limo-plus.html">LIMO⁺</a></h2>
+        <p class="pnext__text"><span lang="de">Launch-Kampagne für eine fiktive Limo: Dose, Plakat, Story-Ads, Motion und A/B/C-Tests.</span><span lang="en">Launch campaign for a fictional lemonade: can, poster, story ads, motion and A/B/C tests.</span></p>
+        <div class="pnext__cta">
+          <a class="btn btn--solid" href="limo-plus.html"><span lang="de">Projekt ansehen</span><span lang="en">View project</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <a class="btn" href="index.html#arbeiten"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+          <a class="btn" href="index.html#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span></a>
+        </div>
+      </div>
+      <a class="pnext__card" href="limo-plus.html" tabindex="-1" aria-hidden="true"><span class="pnext__media vt-limo"><picture><source type="image/avif" srcset="assets/img/w/limo-plus-640.avif 640w, assets/img/w/limo-plus-960.avif 960w, assets/img/w/limo-plus-1440.avif 1440w" sizes="(max-width: 860px) 92vw, 520px"><img src="assets/img/w/limo-plus-960.webp" srcset="assets/img/w/limo-plus-640.webp 640w, assets/img/w/limo-plus-960.webp 960w, assets/img/w/limo-plus-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 520px" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture></span></a>
+    </div>
+  </section>
 </main>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Großansicht"><button class="lb__close" type="button" aria-label="Schließen">×</button><img alt=""></div>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© <span data-year>2026</span> Nikol Leer</span>
+    <nav aria-label="Fußzeile" data-label-en="Footer">
+      <a href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" type="application/pdf"><span lang="de">Lebenslauf (PDF)</span><span lang="en">CV (PDF, German)</span></a>
+      <a href="#top"><span lang="de">Nach oben</span><span lang="en">Back to top</span></a>
+    </nav>
+  </div>
+</footer>
 
-<footer class="footer"><div class="wrap"><span>© <span id="year"></span> Nikol Leer</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">nach oben ↑</a></div></footer>
-
-<script>
-(function () {
-  "use strict";
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  /* Farbcodes kopieren */
-  document.querySelectorAll(".swatch").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var hex = b.getAttribute("data-hex");
-      function done() { b.classList.add("copied"); setTimeout(function () { b.classList.remove("copied"); }, 1600); }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(hex).then(done, done); else done();
-    });
-  });
-
-  /* Großansicht */
-  var lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lastFocus = null;
-  function openLb(src, alt) { lastFocus = document.activeElement; lbImg.src = src; lbImg.alt = alt || ""; lb.classList.add("is-open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb__close").focus(); }
-  function closeLb() { lb.classList.remove("is-open"); document.body.style.overflow = ""; lbImg.src = ""; if (lastFocus) lastFocus.focus(); }
-  document.querySelectorAll(".ad__btn").forEach(function (b) { b.addEventListener("click", function () { var i = b.querySelector("img"); openLb(b.getAttribute("data-src"), i ? i.alt : ""); }); });
-  document.querySelectorAll("img[data-zoom]").forEach(function (i) { i.addEventListener("click", function () { openLb(i.getAttribute("src"), i.alt); }); });
-  lb.addEventListener("click", function (e) { if (e.target === lb || e.target.classList.contains("lb__close")) closeLb(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && lb.classList.contains("is-open")) closeLb(); });
-
-  /* Videos bei reduzierter Bewegung anhalten */
-  if (reduce) document.querySelectorAll("video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
-
-  /* Scroll-Reveal */
-  var els = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduce) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        en.target.classList.add("is-visible");
-        io.unobserve(en.target);
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    els.forEach(function (el) { io.observe(el); });
-  } else {
-    els.forEach(function (el) { el.classList.add("is-visible"); });
-  }
-})();
-</script>
+<dialog class="lb lb--img" id="zoom" aria-label="Großansicht" data-label-en="Large view">
+  <button class="lb__close" type="button" data-close aria-label="Schließen" data-label-en="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <img alt="">
+</dialog>
 </body>
 </html>

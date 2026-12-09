@@ -1,447 +1,172 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-title-de="Marcel Vogt Immobilien – Plakate &amp; Banner | Nikol Leer" data-title-en="Marcel Vogt Immobilien – Posters &amp; banners | Nikol Leer">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marcel Vogt Immobilien – Plakat- &amp; Printkampagne | Nikol Leer</title>
-<meta name="description" content="Marcel Vogt Immobilien: Plakate, Bauzaunbanner und Gutschein-Flyer nach Corporate Design – Gestaltung und Druckdaten von Nikol Leer.">
-<meta name="theme-color" content="#0e0e10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e10'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='40' fill='%23c8b99a'%3EM%3C/text%3E%3C/svg%3E">
-<style>
-@font-face{font-family:"Poppins";src:url("poppins-bold.woff") format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"Poppins";src:url("poppins-medium.woff") format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"DM Sans";src:url("dmsans.woff") format("woff");font-weight:100 1000;font-display:swap}
-@font-face{font-family:"Typewriter";src:url("libmono-bold.woff") format("woff");font-weight:700;font-display:swap}
-
-:root{
-  --ink:#0e0e10; --ink-2:#17171c; --paper:#f6f4f0; --paper-2:#ece8e1;
-  --text:#18181b; --muted:#6b6b73; --line:rgba(0,0,0,.1);
-  --accent:#8c60e8; --accent-soft:#e9e1fb; --lime:#d6f26a;
-  /* REPLAB Markenfarben */
-  --rl-black:#0e0e10; --rl-neon:#c9a646; --rl-vanilla:#f2cea0; --rl-cream:#fae0c1; --rl-light:#fef3da;
-  --radius:22px; --ease:cubic-bezier(.2,.8,.2,1);
-  --wrap:min(1180px, 100% - 48px);
-  --mono:"Typewriter","Courier New",monospace;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{max-width:100%;height:auto;display:block}
-a{color:inherit}
-button{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{width:var(--wrap);margin-inline:auto}
-h1,h2,h3,h4{font-family:"Poppins",sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0}
-p{margin:0 0 14px}
-.hl{color:var(--accent)}
-
-/* ---------- Nav ---------- */
-.nav{position:fixed;inset:16px 0 auto;z-index:50;pointer-events:none}
-.nav__inner{width:var(--wrap);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 22px;border-radius:999px;pointer-events:auto;background:rgba(246,244,240,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.08)}
-.logo{font-family:"Poppins",sans-serif;font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.03em}
-.logo .k,.logo .dot{color:var(--accent)}
-.nav__links{display:flex;gap:6px;list-style:none;margin:0;padding:0}
-.nav__links a{display:block;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;transition:background .25s}
-.nav__links a:hover{background:rgba(140,96,232,.15)}
-.nav__links a.back{background:var(--ink);color:#fff}
-.nav__links a.back:hover{background:var(--accent)}
-
-/* ---------- Hero ---------- */
-.hero{background:radial-gradient(110% 90% at 70% 30%,var(--rl-light) 0%,var(--rl-cream) 45%,var(--rl-vanilla) 100%);padding:150px 0 80px;position:relative;overflow:hidden}
-.hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
-.hero__tag{display:inline-flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.chip{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1.5px solid var(--rl-black);color:var(--rl-black);background:rgba(255,255,255,.5)}
-.chip--fill{background:var(--rl-black);color:var(--rl-neon)}
-.chip--neon{background:var(--rl-neon);border-color:var(--rl-neon)}
-.hero__brand{width:min(100%,300px);margin-bottom:22px}
-.hero h1{font-size:clamp(40px,5.6vw,72px);letter-spacing:-.04em;color:var(--rl-black)}
-.hero h1 em{font-style:normal;background:var(--rl-black);color:var(--rl-neon);padding:0 .18em;border-radius:.12em;display:inline-block}
-.hero__lead{font-size:clamp(18px,1.6vw,21px);color:#3d3326;max-width:44ch;margin:22px 0 28px}
-.meta{display:grid;grid-template-columns:repeat(3,auto);gap:14px 34px;justify-content:start;margin:0}
-.meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7a6650}
-.meta dd{margin:2px 0 0;font-weight:600;color:var(--rl-black)}
-.hero__phone{display:grid;place-items:center}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:46px;position:relative;z-index:1}
-.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid rgba(14,14,16,.15);color:var(--rl-black);transition:all .25s var(--ease)}
-.toc a:hover{background:var(--rl-black);color:var(--rl-neon);transform:translateY(-2px)}
-
-/* Handy-Rahmen */
-.phone{position:relative;width:min(100%,300px);aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 0 0 9px var(--rl-black),0 40px 80px rgba(90,55,15,.28)}
-.phone img,.phone video{width:100%;height:100%;object-fit:cover}
-.hero .phone{transform:rotate(3deg);animation:bob 6s ease-in-out infinite}
-@keyframes bob{50%{transform:rotate(1.5deg) translateY(-10px)}}
-
-/* ---------- Sections ---------- */
-.section{padding:clamp(80px,10vw,130px) 0;position:relative}
-.section--white{background:#fff}
-.section--dark{background:var(--ink);color:#e9e9ee}
-.section--dark .sec-intro,.section--dark p{color:#c3c3cc}
-.section--dark .sec-num{color:var(--rl-neon)}
-.sec-head{margin-bottom:44px;max-width:760px}
-.sec-num{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.1em}
-.sec-title{font-size:clamp(34px,5vw,58px);margin:10px 0 16px}
-.sec-intro{font-size:18px;color:#3c3c44}
-.why{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin-top:26px;font-size:16px}
-.why b{font-family:"Poppins",sans-serif;display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
-.why p:last-child{margin:0}
-.section--dark .why{background:rgba(212,255,58,.08);border-left-color:var(--rl-neon);color:#e9e9ee}
-.section--dark .why b{color:var(--rl-neon)}
-
-/* 01 Idee */
-.idea{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.idea__card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.04);transition:transform .35s var(--ease),box-shadow .35s}
-.idea__card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.08)}
-.idea__card .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--rl-black);color:var(--rl-neon);font-family:"Poppins",sans-serif;font-weight:700;margin-bottom:16px}
-.idea__card h3{font-size:21px;margin-bottom:8px}
-.idea__card p{margin:0;color:#3c3c44;font-size:16px}
-.target{display:flex;gap:14px;align-items:flex-start;margin-top:18px;background:var(--rl-black);color:#fff;border-radius:var(--radius);padding:22px 26px}
-.target b{flex:none;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:6px 12px;border-radius:999px;margin-top:2px}
-.target p{margin:0;color:#e9e9ee}
-
-/* 02 Marke */
-.brand{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.brand__logo{position:relative;background-color:#fff;background-image:linear-gradient(rgba(14,14,16,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(14,14,16,.07) 1px,transparent 1px);background-size:24px 24px;background-position:center;border-radius:var(--radius);box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;padding:50px 30px;min-height:300px}
-.brand__logo img{width:min(100%,360px);filter:drop-shadow(0 14px 22px rgba(0,0,0,.18))}
-.brand__logo .label{position:absolute;left:18px;bottom:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.brand__info{background:var(--paper);border-radius:var(--radius);padding:30px}
-.brand__info h3{font-size:20px;margin-bottom:10px}
-.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 24px}
-.swatch{border:0;padding:0;text-align:left;cursor:pointer;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s}
-.swatch:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
-.swatch i{display:block;height:62px}
-.swatch span{display:block;padding:8px 10px 10px}
-.swatch b{display:block;font-size:13px}
-.swatch code{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.swatch.copied code::after{content:" ✓";color:var(--accent)}
-.type{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.type li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font-size:15px}
-.type li span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-
-.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.reason{background:var(--rl-black);color:#fff;border-radius:18px;padding:22px}
-.reason__who{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--rl-neon);color:var(--rl-black);padding:4px 10px;border-radius:999px;margin-bottom:12px;font-weight:700}
-.reason h3{font-size:18px;margin-bottom:6px}
-.reason p{font-size:14.5px;color:#c9c9d1;margin:0}
-
-/* 03 KI-Workflow */
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.ba__pair{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:22px}
-.ba__pair h3{font-size:18px;color:#fff;margin-bottom:14px}
-.ba__imgs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}
-.ba__imgs figure{margin:0}
-.ba__imgs img{border-radius:14px;aspect-ratio:9/16;object-fit:cover;width:100%;cursor:zoom-in}
-.ba__imgs figcaption{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--rl-neon);margin-top:8px;text-align:center}
-.ba__arrow{font-size:26px;color:var(--rl-neon)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;counter-reset:s}
-.step{border:1.5px dashed rgba(255,255,255,.22);border-radius:16px;padding:20px;transition:border-color .3s,background .3s}
-.step:hover{border-color:var(--rl-neon);background:rgba(212,255,58,.05)}
-.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:var(--mono);font-size:12px;color:var(--rl-neon);margin-bottom:8px}
-.step h4{font-size:16px;color:#fff;margin-bottom:6px}
-.step p{font-size:14px;margin:0}
-
-/* 04 Ads */
-.motif{margin-top:10px}
-.motif + .motif{margin-top:60px}
-.motif__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:22px}
-.motif__head h3{font-size:24px}
-.motif__head span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.ad{margin:0}
-.ad__btn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;border-radius:22px;overflow:hidden;box-shadow:0 0 0 7px var(--rl-black),0 24px 50px rgba(0,0,0,.18);transition:transform .45s var(--ease)}
-.ad__btn:hover{transform:translateY(-8px) rotate(-1deg)}
-.ad__btn img{width:100%;aspect-ratio:9/16;object-fit:cover}
-.ad figcaption{margin-top:22px}
-.ad .tag{display:inline-block;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:var(--rl-neon);color:var(--rl-black);padding:5px 11px;border-radius:999px;font-weight:700}
-.ad .tag i{font-style:normal;opacity:.6;margin-right:6px}
-.ad h4{font-size:18px;margin:10px 0 6px}
-.ad p{font-size:15px;color:#3c3c44;margin:0}
-.ad p b{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);display:block;margin-bottom:2px}
-.swipe{display:none;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:-8px 0 12px}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:60px}
-.kpi{background:var(--paper);border-radius:18px;padding:20px 22px}
-.kpi b{display:block;font-family:"Poppins",sans-serif;font-size:20px;color:var(--rl-black)}
-.kpi small{color:var(--muted);font-size:14px}
-
-/* 05 Motion */
-.motion{display:grid;grid-template-columns:1fr 1fr;gap:40px;justify-items:center}
-.motion figure{margin:0;display:grid;justify-items:center;gap:22px}
-.motion .phone{width:min(100%,320px);box-shadow:0 0 0 9px #2a2a31,0 30px 70px rgba(0,0,0,.5)}
-.motion figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--rl-neon);text-align:center}
-.timeline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:44px}
-.timeline span{font-family:var(--mono);font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 12px;color:#e9e9ee}
-.timeline span b{color:var(--rl-neon);margin-right:6px}
-
-/* 06 Banner */
-.banner{margin:0}
-.banner + .banner{margin-top:28px}
-.banner img{width:100%;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.12);cursor:zoom-in}
-.banner figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:12px}
-.banner-row{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:center;margin-top:28px}
-.banner-row .banner + .banner{margin-top:0}
-.banner-row .note{background:#fff;border-radius:var(--radius);padding:28px}
-.banner-row .note h3{font-size:20px;margin-bottom:8px}
-.banner-row .note p:last-child{margin:0}
-
-/* Abschluss */
-.back-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:40px 0 70px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;background:var(--ink);color:#fff;transition:transform .3s var(--ease),background .3s}
-.btn:hover{transform:translateY(-2px);background:var(--accent)}
-.btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn--ghost:hover{color:#fff}
-.footer{background:var(--ink);color:rgba(255,255,255,.5);font-size:14px}
-.footer .wrap{display:flex;justify-content:space-between;gap:12px;padding:26px 0;flex-wrap:wrap}
-.footer a{text-decoration:none}.footer a:hover{color:#fff}
-
-/* Lightbox */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,18,.9);display:none;place-items:center;padding:24px}
-.lb.is-open{display:grid}
-.lb img{max-width:min(100%,1600px);max-height:90vh;width:auto;border-radius:14px}
-.lb__close{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
-
-.hero__grid>*,.brand>*,.ba>*,.motion>*,.banner-row>*{min-width:0}
-/* Reveal */
-.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
-.reveal.is-visible{opacity:1;transform:none}
-
-/* Responsive */
-@media (max-width:1000px){
-  .hero__grid,.brand,.ba,.banner-row{grid-template-columns:1fr}
-  .hero__phone{order:-1}
-  .hero .phone{width:min(70%,260px)}
-  .steps,.reasons{grid-template-columns:1fr 1fr}
-}
-@media (max-width:760px){
-  :root{--wrap:min(1180px, 100% - 32px)}
-  body{font-size:16px}
-  .nav__links li:not(:last-child){display:none}
-  .hero{padding-top:120px}
-  .meta{grid-template-columns:1fr 1fr}
-  .idea,.kpis{grid-template-columns:1fr}
-  .ads{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 16px 18px;margin:0 -16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .ads::-webkit-scrollbar{display:none}
-  .ad{flex:0 0 74%;scroll-snap-align:center}
-  .ad__btn:hover{transform:none}
-  .swipe{display:block}
-  .steps,.reasons{grid-template-columns:1fr}
-  .motion{grid-template-columns:1fr;gap:50px}
-  .target{flex-direction:column}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none}
-}
-
-/* Buch-Ergänzungen */
-.hero{background:radial-gradient(110% 90% at 70% 30%,#1c5153 0%,#0f3f41 55%,#072a2c 100%);color:#fff}
-.hero h1{color:#fff}
-.hero h1 em{background:#c8b99a;color:#0f3f41}
-.hero__lead{color:#cfcfd6}
-.meta dt{color:#a4a4ad}.meta dd{color:#fff}
-.chip{border-color:#c8b99a;color:#e6dcc6;background:rgba(255,255,255,.04)}
-.chip--fill{background:#c8b99a;color:#0f3f41}
-.toc a{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.15)}
-.toc a:hover{background:#c8b99a;color:#0f3f41}
-.hero__img img{width:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
-.books{display:grid;gap:28px}
-.book{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center;background:#fff;border-radius:var(--radius);padding:26px}
-.book img{width:100%;cursor:zoom-in;filter:drop-shadow(0 24px 28px rgba(0,0,0,.28))}
-.book--main{grid-template-columns:1.6fr 1fr;background:radial-gradient(80% 90% at 35% 50%,#fff 0%,#efece6 100%)}
-.book--side{grid-template-columns:1fr 1fr;background:var(--paper)}
-.book--side .book__img{max-width:420px;justify-self:center;width:100%}
-.book h3{font-size:26px;margin-bottom:4px}
-.book .by{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
-.book ul{margin:0;padding-left:18px;color:#3c3c44}
-.book li{margin-bottom:8px}
-.book li::marker{color:#c9a646}
-.sw{display:flex;gap:8px;margin-top:16px}
-.sw i{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
-.reason{background:#0f3f41}
-.reason__who{background:#c8b99a;color:#0f3f41}
-.print{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.print .step{border-color:rgba(200,185,154,.4)}
-.print .step::before{color:#c8b99a}
-.section--dark{background:#0f3f41}.section--dark .sec-num{color:#c8b99a}
-@media (max-width:1000px){.book{grid-template-columns:1fr}.print{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.print{grid-template-columns:1fr}.book{padding:18px}}
-.hero__img img{width:100%;border-radius:22px;filter:none;box-shadow:0 30px 60px rgba(0,0,0,.4)}
-.posters4{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.posters4 figure,.banners figure{margin:0}
-.posters4 img,.banners img{width:100%;border-radius:18px;cursor:zoom-in;box-shadow:0 14px 34px rgba(0,0,0,.12)}
-.posters4 figcaption,.banners figcaption{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:10px}
-.banners{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.section--grey{background:#e0e0e0}
-.flyer{display:grid;grid-template-columns:1.6fr 1fr;gap:30px;align-items:center}
-.flyer img{width:100%;cursor:zoom-in}
-.flyer ul{margin:0;padding-left:18px;color:#3c3c44}.flyer li{margin-bottom:10px}.flyer li::marker{color:#0f4a4c}
-.given{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.given span{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
-.given span::before{content:"✓ ";color:#0f4a4c;font-weight:700}
-@media (max-width:1000px){.flyer{grid-template-columns:1fr}}
-@media (max-width:760px){.posters4,.banners{grid-template-columns:1fr}}
-</style>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="projekt.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Marcel Vogt Immobilien – Plakate &amp; Banner | Nikol Leer</title>
+<meta name="description" content="Plakate, Bauzaunbanner und ein Gutschein-Flyer für das Maklerbüro Marcel Vogt Immobilien, gestaltet im bestehenden Corporate Design. Ein Projekt von Nikol Leer." data-en="Posters, construction fence banners and a voucher flyer for the estate agency Marcel Vogt Immobilien, designed within the existing corporate design. A project by Nikol Leer.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Marcel Vogt Immobilien – Plakate &amp; Banner | Nikol Leer">
+<meta property="og:description" content="Plakate, Bauzaunbanner und ein Gutschein-Flyer für das Maklerbüro Marcel Vogt Immobilien, gestaltet im bestehenden Corporate Design. Ein Projekt von Nikol Leer.">
+<meta property="og:url" content="https://nikolleer.github.io/Nikolleer/mvogt.html">
+<meta property="og:image" content="https://nikolleer.github.io/Nikolleer/assets/img/og.jpg">
+<meta name="theme-color" content="#F4EFE7">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/p/mvogt-flyer-800.avif 800w, assets/img/p/mvogt-flyer-1400.avif 1400w" imagesizes="calc(min(92vw, 1020px) * 0.340)" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/project.css">
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/fx.js" defer></script>
+<script src="assets/js/scene.js" defer></script>
+<script src="assets/js/project.js" defer></script>
 </head>
-<body>
+<body class="p-mvogt">
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
 <header class="nav">
-  <div class="nav__inner">
-    <a href="index.html" class="logo" aria-label="Nikol Leer – Startseite">Nikol <em>Leer</em></a>
-    <ul class="nav__links">
-      <li><a href="#plakate">Plakate</a></li>
-      <li><a href="#flyer">Flyer</a></li>
-      <li><a href="index.html#arbeiten" class="back">← Alle Projekte</a></li>
-    </ul>
+  <div class="wrap nav__in">
+    <a class="nav__mark" href="index.html">Nikol Leer</a>
+    <nav class="nav__links" aria-label="Hauptnavigation" data-label-en="Main navigation">
+      <a href="index.html#arbeiten"><span lang="de">Arbeiten</span><span lang="en">Work</span></a>
+      <a href="index.html#ueber"><span lang="de">Über mich</span><span lang="en">About</span></a>
+      <a href="index.html#werdegang"><span lang="de">Werdegang</span><span lang="en">Experience</span></a>
+      <a href="index.html#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Sprache" data-label-en="Language">
+        <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--warm btn--sm nav__cv" href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" type="application/pdf">
+        <span lang="de">Lebenslauf</span><span lang="en">CV</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v9M4.5 7.5 8 11l3.5-3.5M3 14h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
   </div>
 </header>
 
-<main id="top">
-
-<section class="hero">
-  <div class="wrap hero__grid">
-    <div class="reveal">
-      <div class="hero__tag"><span class="chip chip--fill">Kampagne</span><span class="chip">Kundenauftrag</span><span class="chip">Print</span><span class="chip">Druckdaten</span></div>
-      <h1>Vorgaben treffen.<br><em>Sichtbar werden.</em></h1>
-      <p class="hero__lead">Plakate, Bauzaunbanner und ein Gutschein-Flyer für das Maklerbüro Marcel Vogt Immobilien, gestaltet im bestehenden Corporate Design.</p>
-      <dl class="meta">
-        <div><dt>Kunde</dt><dd>Marcel Vogt Immobilien</dd></div>
-        <div><dt>Meine Rolle</dt><dd>Gestaltung &amp; Druckdaten</dd></div>
-        <div><dt>Formate</dt><dd>Plakat, Banner, Flyer</dd></div>
-      </dl>
+<main id="inhalt">
+  <section class="phero" id="top" aria-labelledby="t-title">
+    <div class="wrap phero__in">
+      <a class="crumb" href="index.html#arbeiten"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+      <ul class="chips"><li><span lang="de">Kampagne</span><span lang="en">Campaign</span></li><li><span lang="de">Kundenauftrag</span><span lang="en">Client work</span></li><li>Print</li><li><span lang="de">Druckdaten</span><span lang="en">Print files</span></li></ul>
+      <h1 class="phero__title" id="t-title"><span><span lang="de">Vorgaben treffen.</span><span lang="en">Meet the brief.</span></span><span class="acc"><span lang="de">Sichtbar werden.</span><span lang="en">Get seen.</span></span></h1>
+      <div class="phero__row">
+        <p class="phero__lead"><span lang="de">Plakate, Bauzaunbanner und ein Gutschein-Flyer für das Maklerbüro Marcel Vogt Immobilien, gestaltet im bestehenden Corporate Design.</span><span lang="en">Posters, construction fence banners and a voucher flyer for the estate agency Marcel Vogt Immobilien, designed within the existing corporate design.</span></p>
+        <dl class="pfacts"><div><dt><span lang="de">Kunde</span><span lang="en">Client</span></dt><dd>Marcel Vogt Immobilien</dd></div><div><dt><span lang="de">Meine Rolle</span><span lang="en">My role</span></dt><dd><span lang="de">Gestaltung &amp; Druckdaten</span><span lang="en">Design &amp; print files</span></dd></div><div><dt><span lang="de">Formate</span><span lang="en">Formats</span></dt><dd><span lang="de">Plakat, Banner, Flyer</span><span lang="en">Poster, banner, flyer</span></dd></div></dl>
+      </div>
     </div>
-    <div class="hero__img reveal" style="--d:.15s"><img src="mvogt-plakat-schluessel.webp" width="1600" height="1067" alt="Plakat an einer Hauswand: Ihr Schlüssel zum erfolgreichen Verkauf!"></div>
-  </div>
-  <nav class="wrap toc" aria-label="Inhalt">
-    <a href="#auftrag">01 Auftrag</a><a href="#plakate">02 Plakate</a><a href="#banner">03 Bauzaun</a><a href="#flyer">04 Flyer</a><a href="#druck">05 Druckdaten</a>
-  </nav>
-</section>
-
-<section class="section" id="auftrag">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">01 — DER AUFTRAG</span>
-      <h2 class="sec-title">Im Rahmen gestalten<span class="hl">.</span></h2>
-      <p class="sec-intro">Ich habe eng mit dem Geschäftsführer zusammengearbeitet. Er hatte eine grobe Vorstellung, und Schrift, Logo und Farben waren fest vorgegeben. Viel gestalterischer Spielraum blieb dadurch nicht, und das ist völlig in Ordnung: Die Vorgaben eines Kunden genau zu treffen, gehört genauso zum Job wie freie Gestaltung.</p>
-      <div class="given"><span>Schrift vorgegeben</span><span>Logo vorgegeben</span><span>Farben vorgegeben</span><span>Idee vom Kunden</span></div>
+    <div class="wrap">
+      <figure class="cover vt-mvogt" role="img" aria-label="Marcel Vogt Immobilien: Plakat und Bauzaunbanner" data-label-en="Marcel Vogt Immobilien: poster and construction fence banner"><span class="scene st-mvogt" aria-hidden="true"><span class="scene__set"><span class="ly ly--card l1"><picture><source type="image/avif" srcset="assets/img/p/mvogt-banner-a-800.avif 800w, assets/img/p/mvogt-banner-a-1600.avif 1600w" sizes="calc(min(92vw, 1020px) * 0.380)"><img src="assets/img/p/mvogt-banner-a-800.webp" width="800" height="534" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--card l2"><picture><source type="image/avif" srcset="assets/img/p/mvogt-plakat-hund-800.avif 800w, assets/img/p/mvogt-plakat-hund-1600.avif 1600w" sizes="calc(min(92vw, 1020px) * 0.560)"><img src="assets/img/p/mvogt-plakat-hund-800.webp" width="800" height="534" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><span class="ly ly--card l3"><picture><source type="image/avif" srcset="assets/img/p/mvogt-flyer-800.avif 800w, assets/img/p/mvogt-flyer-1400.avif 1400w" sizes="calc(min(92vw, 1020px) * 0.340)"><img src="assets/img/p/mvogt-flyer-800.webp" width="800" height="656" alt="" decoding="async" fetchpriority="high"></picture></span></span></span></figure>
+      <nav class="toc" aria-label="Kapitel" data-label-en="Chapters"><a href="#auftrag"><i>01</i><span lang="de">Auftrag</span><span lang="en">Brief</span></a><a href="#plakate"><i>02</i><span lang="de">Plakate</span><span lang="en">Posters</span></a><a href="#banner"><i>03</i><span lang="de">Bauzaun</span><span lang="en">Fence banners</span></a><a href="#flyer"><i>04</i>Flyer</a><a href="#druck"><i>05</i><span lang="de">Druckdaten</span><span lang="en">Print files</span></a></nav>
     </div>
-  </div>
-</section>
-
-<section class="section section--white" id="plakate">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">02 — PLAKATE</span>
-      <h2 class="sec-title">Vier Motive, ein Auftritt<span class="hl">.</span></h2>
-      <p class="sec-intro">Gleicher Aufbau auf jedem Plakat: Bild links, Headline rechts, ein Schlüsselwort hervorgehoben, darunter der Call to Action und das Logo.</p>
-    </div>
-    <div class="posters4">
-      <figure class="reveal"><img src="mvogt-plakat-hund.webp" width="1600" height="1067" alt="Plakat: Auch dein Vierbeiner verdient ein neues Zuhause!" data-zoom loading="lazy"><figcaption>Auch dein Vierbeiner verdient ein neues Zuhause!</figcaption></figure>
-      <figure class="reveal" style="--d:.08s"><img src="mvogt-plakat-schluessel.webp" width="1600" height="1067" alt="Plakat: Ihr Schlüssel zum erfolgreichen Verkauf!" data-zoom loading="lazy"><figcaption>Ihr Schlüssel zum erfolgreichen Verkauf!</figcaption></figure>
-      <figure class="reveal"><img src="mvogt-plakat-haus.webp" width="1600" height="1067" alt="Plakat: Ihre Immobilie verdient den besten Käufer!" data-zoom loading="lazy"><figcaption>Ihre Immobilie verdient den besten Käufer!</figcaption></figure>
-      <figure class="reveal" style="--d:.08s"><img src="mvogt-plakat-familie.webp" width="1600" height="1067" alt="Plakat: Ankommen. Wohlfühlen. Zuhause sein." data-zoom loading="lazy"><figcaption>Ankommen. Wohlfühlen. Zuhause sein.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="banner">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">03 — BAUZAUNBANNER</span>
-      <h2 class="sec-title">Lesbar im Vorbeifahren<span class="hl">.</span></h2>
-      <p class="sec-intro">Ein Banner am Straßenrand hat nur Sekunden. Deshalb eine große Headline mit Augenzwinkern, ein klares Foto und die Webadresse. In der zweiten Variante kommen QR-Code und Call to Action dazu.</p>
-    </div>
-    <div class="banners">
-      <figure class="reveal"><img src="mvogt-banner-a.webp" width="1600" height="1067" alt="Bauzaunbanner: Wir verkaufen Ihre Immobilie schneller, als Sie parken können!" data-zoom loading="lazy"><figcaption>Variante mit Webadresse</figcaption></figure>
-      <figure class="reveal" style="--d:.08s"><img src="mvogt-banner-b.webp" width="1600" height="1067" alt="Bauzaunbanner mit QR-Code und Button: Jetzt unverbindlich beraten lassen" data-zoom loading="lazy"><figcaption>Variante mit QR-Code &amp; CTA</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="section section--grey" id="flyer">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">04 — GUTSCHEIN-FLYER</span>
-      <h2 class="sec-title">Ein Gutschein als Türöffner<span class="hl">.</span></h2>
-    </div>
-    <div class="flyer">
-      <img class="reveal" src="mvogt-flyer.webp" width="1400" height="1148" alt="Gutschein-Flyer: Wie viel ist meine Immobilie tatsächlich wert? Rückseite mit Antwortkarte" data-zoom loading="lazy">
-      <ul class="reveal" style="--d:.1s">
-        <li><b>Vorderseite:</b> Geschenk und „GUTSCHEIN“ wecken Neugier, die Frage nach dem Wert der Immobilie holt Eigentümer direkt ab.</li>
-        <li><b>Rückseite:</b> Team mit Foto für Vertrauen, die wichtigsten Argumente und ein QR-Code.</li>
-        <li><b>Antwortkarte:</b> Ankreuzen, ausfüllen, zurückschicken. Der Weg zur Kontaktaufnahme ist so einfach wie möglich.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section section--dark" id="druck">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">05 — DRUCKDATEN</span>
-      <h2 class="sec-title">Vom Entwurf in jedes Format<span class="hl" style="color:#c8b99a">.</span></h2>
-      <p class="sec-intro">Nach der Freigabe des Entwurfs habe ich die Druckdaten für die verschiedenen Größen angelegt, vom Flyer bis zum großformatigen Banner.</p>
-    </div>
-    <div class="steps print">
-      <div class="step reveal"><h4>Abstimmung</h4><p>Entwürfe direkt mit dem Geschäftsführer abgestimmt, bis der finale Entwurf stand.</p></div>
-      <div class="step reveal" style="--d:.06s"><h4>Formate</h4><p>Das Layout auf alle benötigten Größen übertragen, von klein bis großformatig.</p></div>
-      <div class="step reveal" style="--d:.12s"><h4>Druckdaten</h4><p>Druckfertige Dateien für jedes Format angelegt.</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="wrap back-cta">
-  <a class="btn btn--ghost" href="index.html#arbeiten">← Alle Projekte</a>
-  <a class="btn" href="index.html#kontakt">Kontakt aufnehmen →</a>
+    <span data-nav-sentinel aria-hidden="true"></span>
+  </section>
+<section class="ch" id="auftrag" aria-labelledby="h-auftrag">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">01 · <span lang="de">Der Auftrag</span><span lang="en">The brief</span></p><h2 class="ch__title" id="h-auftrag"><span lang="de">Im Rahmen gestalten.</span><span lang="en">Designing within the frame.</span></h2><p class="ch__intro"><span lang="de">Ich habe eng mit dem Geschäftsführer zusammengearbeitet. Er hatte eine grobe Vorstellung, und Schrift, Logo und Farben waren fest vorgegeben. Viel gestalterischer Spielraum blieb dadurch nicht, und das ist völlig in Ordnung: Die Vorgaben eines Kunden genau zu treffen, gehört genauso zum Job wie freie Gestaltung.</span><span lang="en">I worked closely with the managing director. He had a rough idea, and typeface, logo and colours were fixed. That left little creative freedom, and that's completely fine: meeting a client's requirements precisely is as much part of the job as free design.</span></p></header>
+<div class="stack">
+<ul class="chips chips--plain" data-reveal>
+  <li><span lang="de">Schrift vorgegeben</span><span lang="en">Typeface given</span></li>
+  <li><span lang="de">Logo vorgegeben</span><span lang="en">Logo given</span></li>
+  <li><span lang="de">Farben vorgegeben</span><span lang="en">Colours given</span></li>
+  <li><span lang="de">Idee vom Kunden</span><span lang="en">Idea from the client</span></li>
+</ul>
 </div>
+</div>
+</section>
 
+<section class="ch" id="plakate" aria-labelledby="h-plakate">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">02 · <span lang="de">Plakate</span><span lang="en">Posters</span></p><h2 class="ch__title" id="h-plakate"><span lang="de">Vier Motive, ein Auftritt.</span><span lang="en">Four motifs, one look.</span></h2><p class="ch__intro"><span lang="de">Gleicher Aufbau auf jedem Plakat: Bild links, Headline rechts, ein Schlüsselwort hervorgehoben, darunter der Call to Action und das Logo.</span><span lang="en">The same structure on every poster: image on the left, headline on the right, one key word highlighted, with the call to action and logo below.</span></p></header>
+<div class="stack">
+<div class="figs">
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="mvogt-plakat-hund.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-plakat-hund-800.avif 800w, assets/img/p/mvogt-plakat-hund-1600.avif 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px"><img src="assets/img/p/mvogt-plakat-hund-800.webp" srcset="assets/img/p/mvogt-plakat-hund-800.webp 800w, mvogt-plakat-hund.webp 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px" width="1600" height="1067" alt="Plakat: Auch dein Vierbeiner verdient ein neues Zuhause!" data-alt-en="Poster (German): Your four-legged friend deserves a new home too!" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Auch dein Vierbeiner verdient ein neues Zuhause!</span><span lang="en">“Your four-legged friend deserves a new home too!”</span></figcaption></figure>
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="mvogt-plakat-schluessel.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-plakat-schluessel-800.avif 800w, assets/img/p/mvogt-plakat-schluessel-1600.avif 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px"><img src="assets/img/p/mvogt-plakat-schluessel-800.webp" srcset="assets/img/p/mvogt-plakat-schluessel-800.webp 800w, mvogt-plakat-schluessel.webp 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px" width="1600" height="1067" alt="Plakat: Ihr Schlüssel zum erfolgreichen Verkauf!" data-alt-en="Poster (German): Your key to a successful sale!" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Ihr Schlüssel zum erfolgreichen Verkauf!</span><span lang="en">“Your key to a successful sale!”</span></figcaption></figure>
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="mvogt-plakat-haus.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-plakat-haus-800.avif 800w, assets/img/p/mvogt-plakat-haus-1600.avif 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px"><img src="assets/img/p/mvogt-plakat-haus-800.webp" srcset="assets/img/p/mvogt-plakat-haus-800.webp 800w, mvogt-plakat-haus.webp 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px" width="1600" height="1067" alt="Plakat: Ihre Immobilie verdient den besten Käufer!" data-alt-en="Poster (German): Your property deserves the best buyer!" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Ihre Immobilie verdient den besten Käufer!</span><span lang="en">“Your property deserves the best buyer!”</span></figcaption></figure>
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="mvogt-plakat-familie.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-plakat-familie-800.avif 800w, assets/img/p/mvogt-plakat-familie-1600.avif 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px"><img src="assets/img/p/mvogt-plakat-familie-800.webp" srcset="assets/img/p/mvogt-plakat-familie-800.webp 800w, mvogt-plakat-familie.webp 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px" width="1600" height="1067" alt="Plakat: Ankommen. Wohlfühlen. Zuhause sein." data-alt-en="Poster (German): Arrive. Feel good. Be at home." loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Ankommen. Wohlfühlen. Zuhause sein.</span><span lang="en">“Arrive. Feel good. Be at home.”</span></figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="banner" aria-labelledby="h-banner">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">03 · <span lang="de">Bauzaunbanner</span><span lang="en">Construction fence banners</span></p><h2 class="ch__title" id="h-banner"><span lang="de">Lesbar im Vorbeifahren.</span><span lang="en">Legible while driving past.</span></h2><p class="ch__intro"><span lang="de">Ein Banner am Straßenrand hat nur Sekunden. Deshalb eine große Headline mit Augenzwinkern, ein klares Foto und die Webadresse. In der zweiten Variante kommen QR-Code und Call to Action dazu.</span><span lang="en">A roadside banner only has seconds. Hence a large headline with a wink, a clear photo and the web address. The second variant adds a QR code and a call to action.</span></p></header>
+<div class="stack">
+<div class="figs">
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="mvogt-banner-a.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-banner-a-800.avif 800w, assets/img/p/mvogt-banner-a-1600.avif 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px"><img src="assets/img/p/mvogt-banner-a-800.webp" srcset="assets/img/p/mvogt-banner-a-800.webp 800w, mvogt-banner-a.webp 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px" width="1600" height="1067" alt="Bauzaunbanner: Wir verkaufen Ihre Immobilie schneller, als Sie parken können!" data-alt-en="Construction fence banner (German): We sell your property faster than you can park!" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Variante mit Webadresse</span><span lang="en">Variant with web address</span></figcaption></figure>
+  <figure class="fig" data-reveal><button type="button" class="zoom" data-full="mvogt-banner-b.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-banner-b-800.avif 800w, assets/img/p/mvogt-banner-b-1600.avif 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px"><img src="assets/img/p/mvogt-banner-b-800.webp" srcset="assets/img/p/mvogt-banner-b-800.webp 800w, mvogt-banner-b.webp 1600w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 46vw, 660px" width="1600" height="1067" alt="Bauzaunbanner mit QR-Code und Button: Jetzt unverbindlich beraten lassen" data-alt-en="Construction fence banner with QR code and button (German): Get free, no-obligation advice now" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button><figcaption><span lang="de">Variante mit QR-Code &amp; CTA</span><span lang="en">Variant with QR code &amp; CTA</span></figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="flyer" aria-labelledby="h-flyer">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">04 · <span lang="de">Gutschein-Flyer</span><span lang="en">Voucher flyer</span></p><h2 class="ch__title" id="h-flyer"><span lang="de">Ein Gutschein als Türöffner.</span><span lang="en">A voucher as a door opener.</span></h2></header>
+<div class="stack">
+<div class="split split--rev">
+  <div data-reveal><button type="button" class="zoom" data-full="mvogt-flyer.webp"><picture><source type="image/avif" srcset="assets/img/p/mvogt-flyer-800.avif 800w, assets/img/p/mvogt-flyer-1400.avif 1400w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 54vw, 780px"><img src="assets/img/p/mvogt-flyer-800.webp" srcset="assets/img/p/mvogt-flyer-800.webp 800w, mvogt-flyer.webp 1400w" sizes="(max-width: 860px) 92vw, (max-width: 1440px) 54vw, 780px" width="1400" height="1148" alt="Gutschein-Flyer: Wie viel ist meine Immobilie tatsächlich wert? Rückseite mit Antwortkarte" data-alt-en="Voucher flyer (German): How much is my property really worth? Back with reply card" loading="lazy" decoding="async"></picture><span class="sr"><span lang="de">Großansicht öffnen</span><span lang="en">Open large view</span></span></button></div>
+  <ul class="feat" data-reveal>
+    <li><b><span lang="de">Vorderseite</span><span lang="en">Front</span></b><span><span lang="de">Geschenk und „GUTSCHEIN“ wecken Neugier, die Frage nach dem Wert der Immobilie holt Eigentümer direkt ab.</span><span lang="en">A gift and “GUTSCHEIN” (voucher) spark curiosity, and the question about the property's value speaks directly to owners.</span></span></li>
+    <li><b><span lang="de">Rückseite</span><span lang="en">Back</span></b><span><span lang="de">Team mit Foto für Vertrauen, die wichtigsten Argumente und ein QR-Code.</span><span lang="en">The team with a photo for trust, the key arguments and a QR code.</span></span></li>
+    <li><b><span lang="de">Antwortkarte</span><span lang="en">Reply card</span></b><span><span lang="de">Ankreuzen, ausfüllen, zurückschicken. Der Weg zur Kontaktaufnahme ist so einfach wie möglich.</span><span lang="en">Tick, fill in, send back. Getting in touch is as easy as possible.</span></span></li>
+  </ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ch" id="druck" aria-labelledby="h-druck">
+<div class="wrap">
+<header class="ch__head" data-reveal><p class="ch__num">05 · <span lang="de">Druckdaten</span><span lang="en">Print files</span></p><h2 class="ch__title" id="h-druck"><span lang="de">Vom Entwurf in jedes Format.</span><span lang="en">From draft to every format.</span></h2><p class="ch__intro"><span lang="de">Nach der Freigabe des Entwurfs habe ich die Druckdaten für die verschiedenen Größen angelegt, vom Flyer bis zum großformatigen Banner.</span><span lang="en">Once the draft was approved, I set up the print files for the different sizes, from the flyer to the large-format banner.</span></p></header>
+<div class="stack">
+<ol class="steps steps--3">
+  <li class="step" data-reveal><h3><span lang="de">Abstimmung</span><span lang="en">Coordination</span></h3><p><span lang="de">Entwürfe direkt mit dem Geschäftsführer abgestimmt, bis der finale Entwurf stand.</span><span lang="en">Drafts agreed directly with the managing director until the final design was set.</span></p></li>
+  <li class="step" data-reveal><h3><span lang="de">Formate</span><span lang="en">Formats</span></h3><p><span lang="de">Das Layout auf alle benötigten Größen übertragen, von klein bis großformatig.</span><span lang="en">The layout transferred to every size needed, from small to large format.</span></p></li>
+  <li class="step" data-reveal><h3><span lang="de">Druckdaten</span><span lang="en">Print files</span></h3><p><span lang="de">Druckfertige Dateien für jedes Format angelegt.</span><span lang="en">Print-ready files set up for every format.</span></p></li>
+</ol>
+</div>
+</div>
+</section>
+
+
+  <section class="pnext" aria-labelledby="t-next">
+    <div class="wrap pnext__in">
+      <div>
+        <p class="pnext__label"><span lang="de">Nächstes Projekt</span><span lang="en">Next project</span></p>
+        <h2 class="pnext__title" id="t-next"><a href="replab.html">REPLAB</a></h2>
+        <p class="pnext__text"><span lang="de">Neukunden-Kampagne für ein Protein-Probierset: Story-Ads, Motion und Webshop-Banner.</span><span lang="en">New-customer campaign for a protein sample set: story ads, motion and web shop banners.</span></p>
+        <div class="pnext__cta">
+          <a class="btn btn--solid" href="replab.html"><span lang="de">Projekt ansehen</span><span lang="en">View project</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <a class="btn" href="index.html#arbeiten"><span lang="de">Alle Projekte</span><span lang="en">All projects</span></a>
+          <a class="btn" href="index.html#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span></a>
+        </div>
+      </div>
+      <a class="pnext__card" href="replab.html" tabindex="-1" aria-hidden="true"><span class="pnext__media vt-replab"><picture><source type="image/avif" srcset="assets/img/w/replab-640.avif 640w, assets/img/w/replab-960.avif 960w, assets/img/w/replab-1440.avif 1440w" sizes="(max-width: 860px) 92vw, 520px"><img src="assets/img/w/replab-960.webp" srcset="assets/img/w/replab-640.webp 640w, assets/img/w/replab-960.webp 960w, assets/img/w/replab-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 520px" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture></span></a>
+    </div>
+  </section>
 </main>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Großansicht"><button class="lb__close" type="button" aria-label="Schließen">×</button><img alt=""></div>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© <span data-year>2026</span> Nikol Leer</span>
+    <nav aria-label="Fußzeile" data-label-en="Footer">
+      <a href="lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf" type="application/pdf"><span lang="de">Lebenslauf (PDF)</span><span lang="en">CV (PDF, German)</span></a>
+      <a href="#top"><span lang="de">Nach oben</span><span lang="en">Back to top</span></a>
+    </nav>
+  </div>
+</footer>
 
-<footer class="footer"><div class="wrap"><span>© <span id="year"></span> Nikol Leer</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">nach oben ↑</a></div></footer>
-
-<script>
-(function () {
-  "use strict";
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  /* Farbcodes kopieren */
-  document.querySelectorAll(".swatch").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var hex = b.getAttribute("data-hex");
-      function done() { b.classList.add("copied"); setTimeout(function () { b.classList.remove("copied"); }, 1600); }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(hex).then(done, done); else done();
-    });
-  });
-
-  /* Großansicht */
-  var lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lastFocus = null;
-  function openLb(src, alt) { lastFocus = document.activeElement; lbImg.src = src; lbImg.alt = alt || ""; lb.classList.add("is-open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb__close").focus(); }
-  function closeLb() { lb.classList.remove("is-open"); document.body.style.overflow = ""; lbImg.src = ""; if (lastFocus) lastFocus.focus(); }
-  document.querySelectorAll(".ad__btn").forEach(function (b) { b.addEventListener("click", function () { var i = b.querySelector("img"); openLb(b.getAttribute("data-src"), i ? i.alt : ""); }); });
-  document.querySelectorAll("img[data-zoom]").forEach(function (i) { i.addEventListener("click", function () { openLb(i.getAttribute("src"), i.alt); }); });
-  lb.addEventListener("click", function (e) { if (e.target === lb || e.target.classList.contains("lb__close")) closeLb(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && lb.classList.contains("is-open")) closeLb(); });
-
-  /* Videos bei reduzierter Bewegung anhalten */
-  if (reduce) document.querySelectorAll("video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
-
-  /* Scroll-Reveal */
-  var els = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduce) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        en.target.classList.add("is-visible");
-        io.unobserve(en.target);
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    els.forEach(function (el) { io.observe(el); });
-  } else {
-    els.forEach(function (el) { el.classList.add("is-visible"); });
-  }
-})();
-</script>
+<dialog class="lb lb--img" id="zoom" aria-label="Großansicht" data-label-en="Large view">
+  <button class="lb__close" type="button" data-close aria-label="Schließen" data-label-en="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <img alt="">
+</dialog>
 </body>
 </html>
