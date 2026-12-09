@@ -4,7 +4,7 @@
 Ausgebildete Mediengestalterin Digital und Print aus Schweinfurt, mit über zehn Jahren Erfahrung.
 KI ist mein Werkzeug: ChatGPT, Claude, Firefly, Magnific.
 
-**[→ Zum Portfolio](https://nikolleer.github.io/Nikolleer/)** · [Lebenslauf (PDF)](lebenslauf/Nikol_Leer_Lebenslauf_Grafik_Kundenbetreuerin.pdf)
+**[→ Zum Portfolio](https://nikolleer.github.io/Nikolleer/)**
 
 ---
 
