@@ -241,6 +241,9 @@ picture { display: contents; }
 .about__media { grid-column: 1 / 6; position: relative; }
 .about__photo { border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 5; background: var(--tint, #B7A8FF); transition: background-color 1.2s var(--ease); box-shadow: 0 50px 90px -50px rgba(60, 30, 90, .55); }
 .about__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 40%; mix-blend-mode: multiply; filter: grayscale(1) contrast(1.12) brightness(1.06); }
+/* Über mich: Foto mit Rami, quadratisch, ohne Polaroid-Rahmen */
+.about__photo--rami { aspect-ratio: 1 / 1; }
+.about__photo--rami img { object-position: 50% 50%; }
 .about__polaroid { position: absolute; right: -6%; bottom: -8%; width: 42%; padding: 8px 8px 30px; background: #fff; border-radius: 4px; transform: rotate(4deg); box-shadow: 0 30px 60px -24px rgba(40, 30, 70, .45); }
 .about__polaroid img { aspect-ratio: 1; object-fit: cover; }
 .about__text { grid-column: 7 / 13; display: grid; gap: 28px; }
